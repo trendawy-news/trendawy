@@ -1,0 +1,22 @@
+name: IndexNow ping
+on:
+  push:
+    branches: [main]
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for Cloudflare Pages deploy
+        run: sleep 90
+      - name: Submit URLs to IndexNow
+        run: |
+          python3 - <<'PY' > /tmp/payload.json
+          import json, re, pathlib
+          xml = pathlib.Path("out/sitemap.xml").read_text(encoding="utf-8")
+          urls = re.findall(r"<loc>([^<]+)</loc>", xml)
+          print(json.dumps({"host": "trendawy.pages.dev", "key": "3c1617088ed4ca3c50fa570894d5bb20",
+                            "keyLocation": "https://trendawy.pages.dev/3c1617088ed4ca3c50fa570894d5bb20.txt",
+                            "urlList": urls}))
+          PY
+          curl -sS -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" --data-binary @/tmp/payload.json

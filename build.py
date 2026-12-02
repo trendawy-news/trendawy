@@ -111,9 +111,9 @@ def header(active=""):
     return f'''<header class="site-head">
   <div class="topbar"><div class="wrap"><span>{ar_date(now)}</span><span class="topbar-note">محتوى أصلي بمصادر معلنة</span></div></div>
   <div class="wrap masthead">
-    <a class="brand" href="/index.html"><span class="brand-name">{esc(CFG["name"])}</span><span class="brand-dot"></span></a>
+    <a class="brand" href="/"><span class="brand-name">{esc(CFG["name"])}</span><span class="brand-dot"></span></a>
     <p class="tagline">{esc(CFG["tagline"])}</p>
-    <form class="search" action="/index.html" method="get"><input type="search" name="q" placeholder="ابحث في الموقع" aria-label="بحث"><button type="submit" aria-label="بحث">⌕</button></form>
+    <form class="search" action="/" method="get"><input type="search" name="q" placeholder="ابحث في الموقع" aria-label="بحث"><button type="submit" aria-label="بحث">⌕</button></form>
   </div>
   <nav class="nav"><div class="wrap">{items}</div></nav>
   <div class="ticker"><div class="wrap ticker-inner"><span class="ticker-label">ترند دلوقتي</span><div class="ticker-track">{ticker}{ticker}</div></div></div>
@@ -153,7 +153,7 @@ def build_index(posts, now):
     top = rest[:2]; latest = rest[2:] or rest
     side = "".join(
         f'<li><a href="#">{esc(t["title"])}</a><span>{esc(t.get("traffic",""))}</span></li>' for t in trends[:8])
-    body = f'''{head(CFG["name"] + " | " + CFG["tagline"], "ترندات السوشيال ميديا وأخبار الفن والكورة والاقتصاد في مصر، بصياغة أصلية ومصادر معلنة.", "/index.html")}
+    body = f'''{head(CFG["name"] + " | " + CFG["tagline"], "ترندات السوشيال ميديا وأخبار الفن والكورة والاقتصاد في مصر، بصياغة أصلية ومصادر معلنة.", "/")}
 {header("/index.html")}
 <main class="wrap">
   <section class="hero">
@@ -201,7 +201,7 @@ def build_article(p, posts, now):
         elif b["t"] == "quote": blocks.append(f'<blockquote>{esc(b["x"])}</blockquote>')
         elif b["t"] == "note": blocks.append(f'<p class="note">{esc(b["x"])}</p>')
     sources = "".join(f'<li><a href="{esc(s["url"])}" rel="nofollow noopener" target="_blank">{esc(s["name"])}</a></li>' for s in p.get("sources", []))
-    tags = "".join(f'<a class="tag" href="/index.html">{esc(t)}</a>' for t in p.get("tags", []))
+    tags = "".join(f'<a class="tag" href="/">{esc(t)}</a>' for t in p.get("tags", []))
     ld = json.dumps({
         "@context": "https://schema.org", "@type": "NewsArticle",
         "headline": p["title"], "description": p["summary"],
@@ -215,7 +215,7 @@ def build_article(p, posts, now):
 {header(f'/category/{p["category"]}.html')}
 <main class="wrap article-wrap">
   <article class="article">
-    <nav class="crumbs"><a href="/index.html">الرئيسية</a><span>/</span><a href="/category/{p["category"]}.html">{esc(c["name"])}</a></nav>
+    <nav class="crumbs"><a href="/">الرئيسية</a><span>/</span><a href="/category/{p["category"]}.html">{esc(c["name"])}</a></nav>
     {chip(p)}
     <h1 class="article-title">{esc(p["title"])}</h1>
     <p class="article-sum">{esc(p["summary"])}</p>
@@ -304,6 +304,7 @@ def build_feeds(posts):
         sm += f'<url><loc>{loc}</loc><lastmod>{datetime.datetime.now(CAIRO).date().isoformat()}</lastmod></url>'
     sm += "</urlset>"
     (OUT / "sitemap.xml").write_text(sm, encoding="utf-8")
+    (OUT / "3c1617088ed4ca3c50fa570894d5bb20.txt").write_text("3c1617088ed4ca3c50fa570894d5bb20", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {CFG['base']}/sitemap.xml\n", encoding="utf-8")
 
 def main():
