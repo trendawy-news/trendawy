@@ -2,13 +2,13 @@
  {
   "title": "قرار جمهوري",
   "traffic": "5000+",
-  "score": 9047.5,
+  "score": 8881.4,
   "published": "2026-12-01T14:30:00-08:00",
   "news": [
    {
-    "title": "قرار جمهوري بتشكيل لجنة للوقاية من الفساد وتحديد اختصاصاتها",
-    "url": "https://www.youm7.com/story/2026/12/1/%D9%82%D8%B1%D8%A7%D8%B1-%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A-%D8%A8%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D9%84%D8%AC%D9%86%D8%A9-%D9%84%D9%84%D9%88%D9%82%D8%A7%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF-%D9%88%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%D8%A7%D8%AA%D9%87%D8%A7/7639264",
-    "source": "اليوم السابع"
+    "title": "قرار جمهوري بتشكيل لجنة الوقاية من الفساد",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=01122026&id=5293ae93-6f6e-4859-99a5-fc225c62bd3d",
+    "source": "بوابة الشروق"
    },
    {
     "title": "اعتبارًا من اليوم الأربعاء.. 4 قرارات جديدة من الرئيس السيسي تدخل حيز التنفيذ",
@@ -16,91 +16,68 @@
     "source": "المصري اليوم"
    },
    {
-    "title": "قرار جمهوري بتشكيل لجنة الوقاية من الفساد وتحديد اختصاصاتها",
-    "url": "https://www.almasdar.com/176602",
-    "source": "المصدر"
+    "title": "هل تنجح لجنة الوقاية من الفساد في ضبط تعارض المصالح؟ خبراء يجيبون لمصراوي",
+    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/1/3087681/%D9%87%D9%84-%D8%AA%D9%86%D8%AC%D8%AD-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%88%D9%82%D8%A7%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF-%D9%81%D9%8A-%D8%B6%D8%A8%D8%B7-%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%84%D8%AD-%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1-%D9%8A%D8%AC%D9%8A%D8%A8%D9%88%D9%86-%D9%84%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A",
+    "source": "Masrawy"
    }
   ],
   "status": "needs_draft",
-  "brief": "قرار جمهوري بتشكيل لجنة للوقاية من الفساد وتحديد اختصاصاتها"
- },
- {
-  "title": "بيراميدز ومودرن سبورت",
-  "traffic": "5000+",
-  "score": 7487.1,
-  "published": "2026-12-01T11:40:00-08:00",
-  "news": [
-   {
-    "title": "اشتباكات قوية بين لاعبي بيراميدز ومودرن سبورت بعد مواجهة كأس الرابطة (فيديو)",
-    "url": "https://www.yallakora.com/egyptian-league-cup/3055/news/575978/%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83%D8%A7%D8%AA-%D9%82%D9%88%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%88%D9%85%D9%88%D8%AF%D8%B1%D9%86-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-%D8%A8%D8%B9%D8%AF-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-",
-    "source": "يلاكورة"
-   },
-   {
-    "title": "إعلان حكام مباريات الأربعاء فى الجولة الثالثة من كأس عاصمة مصر",
-    "url": "https://www.youm7.com/story/2026/12/1/%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-%D9%81%D9%89-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%85%D9%86-%D9%83%D8%A3%D8%B3-%D8%B9%D8%A7%D8%B5%D9%85%D8%A9/7639960",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "دودو الجباس يقود هجوم بيراميدز أمام مودرن سبورت في كأس العاصمة",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=01122026&id=140eb884-884b-4573-9748-ae1fcb6d0a3e",
-    "source": "بوابة الشروق"
-   }
-  ]
+  "brief": "قرار جمهوري بتشكيل لجنة الوقاية من الفساد"
  },
  {
   "title": "سبيكة ذهب",
   "traffic": "1000+",
-  "score": 1497.4,
+  "score": 1474.6,
   "published": "2026-12-01T11:40:00-08:00",
   "news": [
    {
-    "title": "سعر الذهب في مصر يواصل التراجع",
-    "url": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/01/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9",
-    "source": "العربية"
-   },
-   {
-    "title": "سعر الذهب عيار 14 اليوم الأربعاء 2 ديسمبر يصل إلى 3870 جنيهًا",
-    "url": "https://www.youm7.com/story/2026/12/2/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%B9%D9%8A%D8%A7%D8%B1-14-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-2-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%8A%D8%B5%D9%84-%D8%A5%D9%84%D9%89/7639617",
+    "title": "أسعار الذهب فى مصر اليوم الإثنين 30 نوفمبر 2026.. عيار 21 يرتفع 20 جنيها",
+    "url": "https://www.youm7.com/story/2026/11/30/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-30-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-2026-%D8%B9%D9%8A%D8%A7%D8%B1/7637449",
     "source": "اليوم السابع"
    },
    {
-    "title": "تراجع أسعار الذهب اليوم الثلاثاء 1- 12- 2026 في مصر",
-    "url": "https://gate.ahram.org.eg/News/6015355.aspx",
-    "source": "بوابة الأهرام"
+    "title": "سعر الذهب اليوم في مصر ينخفض مع بداية تعاملات الثلاثاء",
+    "url": "https://www.masrawy.com/news/news_economy/details/2026/12/1/3087222/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D9%86%D8%AE%D9%81%D8%B6-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-",
+    "source": "Masrawy"
+   },
+   {
+    "title": "سعر الذهب اليوم عيار 21 الآن 2026 في مصر.. ماذا قال ساويرس؟",
+    "url": "https://al-ain.com/article/gold-price-egypt-today-december-1-2026",
+    "source": "العين الإخبارية"
    }
   ],
   "status": "needs_draft",
-  "brief": "سعر الذهب في مصر يواصل التراجع"
+  "brief": "أسعار الذهب فى مصر اليوم الإثنين 30 نوفمبر 2026.. عيار 21 يرتفع 20 جنيها"
  },
  {
   "title": "warren buffett",
   "traffic": "500+",
-  "score": 963.8,
+  "score": 945.0,
   "published": "2026-12-01T15:20:00-08:00",
   "news": [
+   {
+    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "source": "CNBC"
+   },
    {
     "title": "Urgent: U.S. legendary investor Warren Buffett dies at age 96",
     "url": "https://english.news.cn/20261202/29393153127a4aa2b0ca7919464fbb33/c.html",
     "source": "Xinhua"
    },
    {
-    "title": "Warren Buffett's America in 1956: Then and Now in Finance History",
-    "url": "https://www.globalbankingandfinance.com/warren-buffetts-america-1956/",
-    "source": "Global Banking & Finance Review"
-   },
-   {
-    "title": "Warren Buffett's road to investing glory",
-    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C1W1:0-warren-buffett-s-road-to-investing-glory/",
-    "source": "TradingView"
+    "title": "Jamie Dimon on the 'Boy From Omaha With an Entrepreneurial Instinct'",
+    "url": "https://www.wsj.com/livecoverage/warren-buffett-dead/card/jamie-dimon-on-the-boy-from-omaha-with-an-entrepreneurial-instinct--QNhb0MQEYEL2645OHqoM",
+    "source": "WSJ"
    }
   ],
   "status": "needs_draft",
-  "brief": "Urgent: U.S. legendary investor Warren Buffett dies at age 96"
+  "brief": "Warren Buffett, the billionaire sage of investing, dies at age 96"
  },
  {
   "title": "بيت بابا الجزء الثاني",
   "traffic": "500+",
-  "score": 772.2,
+  "score": 760.1,
   "published": "2026-12-01T12:10:00-08:00",
   "news": [
    {
@@ -125,7 +102,7 @@
  {
   "title": "coventry vs ipswich town",
   "traffic": "500+",
-  "score": 756.4,
+  "score": 744.7,
   "published": "2026-12-01T11:50:00-08:00",
   "news": [
    {
@@ -150,7 +127,7 @@
  {
   "title": "نادي أوروبا ضد رايو فاليكانو",
   "traffic": "200+",
-  "score": 345.0,
+  "score": 338.9,
   "published": "2026-12-01T13:50:00-08:00",
   "news": [
    {
@@ -164,24 +141,49 @@
     "source": "شبكة تواصل الإخبارية"
    },
    {
-    "title": "CE Europa vs Rayo Vallecano - live score, predicted lineups and H2H stats",
-    "url": "https://www.fotmob.com/matches/rayo-vallecano-vs-ce-europa/907ndvr",
-    "source": "FotMob"
+    "title": "Europa Hosts Rayo Vallecano in Copa del Rey Second Round",
+    "url": "https://cwibc.co.id/en/europa-rayo-vallecano-copa-del-rey",
+    "source": "cwibc.co.id"
    }
   ],
   "status": "needs_draft",
   "brief": "CE Europa vs. Rayo Vallecano - Game Highlights"
  },
  {
-  "title": "extremadura vs betis",
+  "title": "تعطيل الدراسة غدا",
   "traffic": "200+",
-  "score": 325.9,
+  "score": 320.5,
   "published": "2026-12-01T13:00:00-08:00",
   "news": [
    {
-    "title": "Pellegrini, luego de la sufrida clasificación en la Copa del Rey: “No es fácil para un plantel jugar en tres competiciones”",
-    "url": "https://www.latercera.com/el-deportivo/noticia/pellegrini-luego-de-la-sufrida-clasificacion-en-la-copa-del-rey-no-es-facil-para-un-plantel-jugar-en-tres-competiciones/",
-    "source": "La Tercera"
+    "title": "تعطيل الدراسة غدا بالمدارس والمعاهد الأزهرية بمحافظة مطروح عدا سيوة بسبب الأمطار",
+    "url": "https://www.youm7.com/story/2026/12/1/%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%85%D8%B7%D8%B1%D9%88%D8%AD-%D8%B9%D8%AF%D8%A7-%D8%B3%D9%8A%D9%88%D8%A9/7639865",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "حقيقة تعطيل الدراسة اليوم بسبب سوء الأحوال الجوية.. 5 حالات رسمية تحسم الأمر",
+    "url": "https://www.almasryalyoum.com/news/details/4425198",
+    "source": "المصري اليوم"
+   },
+   {
+    "title": "هل تقرر إلغاء امتحانات شهر نوفمبر غداً بمدارس جميع المحافظات؟|التعليم تحسم الجدل",
+    "url": "https://www.elbalad.news/7202151",
+    "source": "صدى البلد"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "تعطيل الدراسة غدا بالمدارس والمعاهد الأزهرية بمحافظة مطروح عدا سيوة بسبب الأمطار"
+ },
+ {
+  "title": "extremadura vs betis",
+  "traffic": "200+",
+  "score": 320.5,
+  "published": "2026-12-01T13:00:00-08:00",
+  "news": [
+   {
+    "title": "Pellegrini reivindica a todo el plantel tras los diez cambios en Almendralejo",
+    "url": "https://www.mundodeportivo.com/futbol/20261201/1004258115/pellegrini-reivindica-plantel-diez-cambios-almendralejo.html",
+    "source": "Mundo Deportivo"
    },
    {
     "title": "Victoria y pase a la siguiente ronda copera (1-3)",
@@ -189,18 +191,18 @@
     "source": "Real Betis Balompié - Web Oficial"
    },
    {
-    "title": "Padilla y Fidalgo avanzan en la Copa del Rey; Johan Vásquez queda eliminado en Italia",
-    "url": "https://vanguardia.com.mx/deportes/futbol/padilla-y-fidalgo-avanzan-en-la-copa-del-rey-johan-vasquez-queda-eliminado-en-italia-LH25227963",
-    "source": "vanguardia.com.mx"
+    "title": "Pellegrini: \"Nos tomamos la Copa igual que la Champions\"",
+    "url": "https://www.diariodesevilla.es/realbetis/pellegrini-tomamos-copa-igual-champions_0_2008634023.html",
+    "source": "Diario de Sevilla"
    }
   ],
   "status": "needs_draft",
-  "brief": "Pellegrini, luego de la sufrida clasificación en la Copa del Rey: “No es fácil para un plantel jugar en tres competiciones”"
+  "brief": "Pellegrini reivindica a todo el plantel tras los diez cambios en Almendralejo"
  },
  {
   "title": "كامبريدج يونايتد ضد ليستر سيتي",
   "traffic": "200+",
-  "score": 312.2,
+  "score": 307.2,
   "published": "2026-12-01T12:20:00-08:00",
   "news": [
    {
@@ -225,7 +227,7 @@
  {
   "title": "كأس الملك",
   "traffic": "200+",
-  "score": 305.7,
+  "score": 300.9,
   "published": "2026-12-01T12:00:00-08:00",
   "news": [
    {
@@ -243,8 +245,6 @@
     "url": "https://www.youm7.com/story/2026/12/1/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D8%B5%D8%B9%D8%A8%D8%A9-%D8%AA%D9%86%D8%AA%D8%B8%D8%B1-%D8%AD%D9%85%D8%B2%D8%A9-%D8%B9%D8%A8%D8%AF/7639493",
     "source": "اليوم السابع"
    }
-  ],
-  "status": "needs_draft",
-  "brief": "نومانسيا 0 - 2 أتلتيك بلباو (٠١‏/١٢): مجريات المباراة، الإحصائيات، والتشكيلات، والمواجهات ، المباشرة، والقنوات الناقلة."
+  ]
  }
 ]
