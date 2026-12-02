@@ -148,7 +148,7 @@ def card(p, now, size="md"):
 
 def build_index(posts, now):
     trends = load_trends()
-    hero = next((p for p in posts if p.get("hero")), posts[0])
+    hero = posts[0]  # newest post leads the homepage
     rest = [p for p in posts if p is not hero]
     top = rest[:2]; latest = rest[2:] or rest
     side = "".join(
