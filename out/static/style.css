@@ -115,7 +115,7 @@ img{max-width:100%; display:block}
 .rail-item:hover b{color:var(--red)}
 
 /* article */
-.article-wrap{display:grid; grid-template-columns:1fr 330px; gap:48px; padding:28px 0 70px}
+.article-wrap{display:grid; grid-template-columns:1fr 330px; gap:48px; padding:28px 20px 70px}
 .crumbs{font-size:12.5px; color:var(--muted); display:flex; gap:8px; margin-bottom:6px}
 .crumbs a:hover{color:var(--red)}
 .article-title{font-size:clamp(28px,3.6vw,42px); line-height:1.3; font-weight:900; margin:12px 0 12px; letter-spacing:-.5px}
@@ -169,6 +169,7 @@ img{max-width:100%; display:block}
   .brand-name{font-size:28px}
   .lead-title{font-size:26px}
   .article-body{font-size:17px}
+  .article-title{font-size:25px; line-height:1.35; overflow-wrap:anywhere}
   .foot-grid{grid-template-columns:1fr}
 }
 
