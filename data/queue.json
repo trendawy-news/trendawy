@@ -1,227 +1,252 @@
 [
  {
-  "title": "قرار جمهوري",
-  "traffic": "5000+",
-  "score": 8881.4,
-  "published": "2026-12-01T14:30:00-08:00",
+  "title": "الطقس",
+  "traffic": "200000+",
+  "score": 334141.3,
+  "published": "2026-12-01T20:30:00-08:00",
   "news": [
    {
-    "title": "قرار جمهوري بتشكيل لجنة الوقاية من الفساد",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=01122026&id=5293ae93-6f6e-4859-99a5-fc225c62bd3d",
-    "source": "بوابة الشروق"
-   },
-   {
-    "title": "اعتبارًا من اليوم الأربعاء.. 4 قرارات جديدة من الرئيس السيسي تدخل حيز التنفيذ",
-    "url": "https://www.almasryalyoum.com/news/details/4426207",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "هل تنجح لجنة الوقاية من الفساد في ضبط تعارض المصالح؟ خبراء يجيبون لمصراوي",
-    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/1/3087681/%D9%87%D9%84-%D8%AA%D9%86%D8%AC%D8%AD-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%88%D9%82%D8%A7%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF-%D9%81%D9%8A-%D8%B6%D8%A8%D8%B7-%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%84%D8%AD-%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1-%D9%8A%D8%AC%D9%8A%D8%A8%D9%88%D9%86-%D9%84%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A",
-    "source": "Masrawy"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "قرار جمهوري بتشكيل لجنة الوقاية من الفساد"
- },
- {
-  "title": "سبيكة ذهب",
-  "traffic": "1000+",
-  "score": 1474.6,
-  "published": "2026-12-01T11:40:00-08:00",
-  "news": [
-   {
-    "title": "أسعار الذهب فى مصر اليوم الإثنين 30 نوفمبر 2026.. عيار 21 يرتفع 20 جنيها",
-    "url": "https://www.youm7.com/story/2026/11/30/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-30-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-2026-%D8%B9%D9%8A%D8%A7%D8%B1/7637449",
+    "title": "تحذير جوى من السحب الرعدية الممطرة على هذه المحافظات.. اعرف التفاصيل",
+    "url": "https://www.youm7.com/story/2026/12/2/%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%AC%D9%88%D9%89-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%85%D8%B7%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D9%87%D8%B0%D9%87-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D8%A7%D8%B9%D8%B1%D9%81/7640014",
     "source": "اليوم السابع"
    },
    {
-    "title": "سعر الذهب اليوم في مصر ينخفض مع بداية تعاملات الثلاثاء",
-    "url": "https://www.masrawy.com/news/news_economy/details/2026/12/1/3087222/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D9%86%D8%AE%D9%81%D8%B6-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-",
+    "title": "أمطار مستمرة حتى الاثنين المقبل.. الأرصاد تكشف خريطة الظواهر الجوية",
+    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/2/3087738/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9-%D8%AD%D8%AA%D9%89-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D9%83%D8%B4%D9%81-%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%A7%D9%84%D8%B8%D9%88%D8%A7%D9%87%D8%B1-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9",
     "source": "Masrawy"
    },
    {
-    "title": "سعر الذهب اليوم عيار 21 الآن 2026 في مصر.. ماذا قال ساويرس؟",
-    "url": "https://al-ain.com/article/gold-price-egypt-today-december-1-2026",
-    "source": "العين الإخبارية"
+    "title": "أمطار على القاهرة والمحافظة تنشر المعدات وفرق الطوارئ بالشوارع وتعامل فوري مع بلاغات تراكم المياه",
+    "url": "https://gate.ahram.org.eg/News/6015449.aspx",
+    "source": "بوابة الأهرام"
    }
   ],
   "status": "needs_draft",
-  "brief": "أسعار الذهب فى مصر اليوم الإثنين 30 نوفمبر 2026.. عيار 21 يرتفع 20 جنيها"
+  "brief": "تحذير جوى من السحب الرعدية الممطرة على هذه المحافظات.. اعرف التفاصيل"
  },
  {
-  "title": "warren buffett",
-  "traffic": "500+",
-  "score": 945.0,
-  "published": "2026-12-01T15:20:00-08:00",
+  "title": "weather",
+  "traffic": "20000+",
+  "score": 33414.1,
+  "published": "2026-12-01T20:30:00-08:00",
   "news": [
    {
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "source": "CNBC"
+    "title": "Kauai Weather Forecast for December 02, 2026",
+    "url": "https://kauainownews.com/2026/12/01/kauai-weather-forecast-for-december-02-2026/",
+    "source": "Kauai Now"
    },
    {
-    "title": "Urgent: U.S. legendary investor Warren Buffett dies at age 96",
-    "url": "https://english.news.cn/20261202/29393153127a4aa2b0ca7919464fbb33/c.html",
-    "source": "Xinhua"
+    "title": "Kauai Weather Forecast for December 01, 2026",
+    "url": "https://kauainownews.com/2026/11/30/kauai-weather-forecast-for-december-01-2026/",
+    "source": "Kauai Now"
    },
    {
-    "title": "Jamie Dimon on the 'Boy From Omaha With an Entrepreneurial Instinct'",
-    "url": "https://www.wsj.com/livecoverage/warren-buffett-dead/card/jamie-dimon-on-the-boy-from-omaha-with-an-entrepreneurial-instinct--QNhb0MQEYEL2645OHqoM",
-    "source": "WSJ"
+    "title": "Feeling spring-like in December? Temps stay in the 50s this week",
+    "url": "https://fox8.com/weather/feeling-spring-like-in-december-temps-stay-in-the-50s-this-week/",
+    "source": "FOX 8 News"
    }
   ],
   "status": "needs_draft",
-  "brief": "Warren Buffett, the billionaire sage of investing, dies at age 96"
+  "brief": "Kauai Weather Forecast for December 02, 2026"
  },
  {
-  "title": "بيت بابا الجزء الثاني",
-  "traffic": "500+",
-  "score": 760.1,
-  "published": "2026-12-01T12:10:00-08:00",
+  "title": "نادي بيراميدز",
+  "traffic": "1000+",
+  "score": 1689.8,
+  "published": "2026-12-01T20:40:00-08:00",
   "news": [
    {
-    "title": "انتصار: \"بيت بابا\" يطرح رسالة تربوية",
-    "url": "https://gate.ahram.org.eg/Massai/News/6015192.aspx",
+    "title": "موكوينا يكشف.. كيف أوقع بين الأهلي وجماهيره.. وموقفه من إقالة عموتة",
+    "url": "https://www.yallakora.com/egyptian-league/3031/news/575997/%D9%85%D9%88%D9%83%D9%88%D9%8A%D9%86%D8%A7-%D9%8A%D9%83%D8%B4%D9%81-%D9%83%D9%8A%D9%81-%D8%A3%D9%88%D9%82%D8%B9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1%D9%87-%D9%88%D9%85%D9%88%D9%82%D9%81%D9%87-%D9%85%D9%86-%D8%A5%D9%82%D8%A7%D9%84%D8%A9-%D8%B9%D9%85%D9%88%D8%AA%D8%A9",
+    "source": "يلاكورة"
+   },
+   {
+    "title": "موكوينا يكشف كواليس تدريب بيراميدز.. وقرار صن داونز الذي أبعده عن الأهلي",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%83%D9%88%D9%8A%D9%86%D8%A7-%D9%8A%D9%83%D8%B4%D9%81-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2--%D9%88%D9%82%D8%B1%D8%A7%D8%B1-%D8%B5%D9%86-%D8%AF%D8%A7%D9%88%D9%86%D8%B2-%D8%A7%D9%84%D8%B0%D9%8A-%D8%A7%D9%94%D8%A8%D8%B9%D8%AF%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A/blte1912ad6326c44b6",
+    "source": "Kooora"
+   },
+   {
+    "title": "موكوينا يكشف كواليس تواصل الأهلي والزمالك معه لتدريب الفريقين",
+    "url": "https://www.masrawy.com/sports/sports_news/details/2026/12/1/3087691/%D9%85%D9%88%D9%83%D9%88%D9%8A%D9%86%D8%A7-%D9%8A%D9%83%D8%B4%D9%81-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%85%D8%B9%D9%87-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D9%86",
+    "source": "Masrawy"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "موكوينا يكشف.. كيف أوقع بين الأهلي وجماهيره.. وموقفه من إقالة عموتة"
+ },
+ {
+  "title": "كهرباء",
+  "traffic": "500+",
+  "score": 875.0,
+  "published": "2026-12-01T21:10:00-08:00",
+  "news": [
+   {
+    "title": "وزارة الكهرباء تعقد اجتماعا للجنة تحسين كفاءة الطاقة بمشاركة الوزارات",
+    "url": "https://www.youm7.com/story/2026/12/1/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%AA%D8%B9%D9%82%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D8%A7-%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D9%83%D9%81%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A7%D8%AA/7639744",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "\"الكهرباء\" تتحرك لمنع تداول أجهزة التكييف والإضاءة غير المطابقة",
+    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/1/3087587/-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%AA%D8%AA%D8%AD%D8%B1%D9%83-%D9%84%D9%85%D9%86%D8%B9-%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%A3%D8%AC%D9%87%D8%B2%D8%A9-%D8%A7%D9%84%D8%AA%D9%83%D9%8A%D9%8A%D9%81-%D9%88%D8%A7%D9%84%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%A8%D9%82%D8%A9",
+    "source": "Masrawy"
+   },
+   {
+    "title": "قانون الكهرباء الجديد.. عقوبات مشددة وهل يدفع المواطن الغرامات؟",
+    "url": "https://www.elbalad.news/7200638",
+    "source": "صدى البلد"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "وزارة الكهرباء تعقد اجتماعا للجنة تحسين كفاءة الطاقة بمشاركة الوزارات"
+ },
+ {
+  "title": "دولار أمريكي",
+  "traffic": "200+",
+  "score": 386.7,
+  "published": "2026-12-01T22:30:00-08:00",
+  "news": [
+   {
+    "title": "التوقعات اليومية لزوج اليورو/الدولار الأمريكي: التوقعات قبيل",
+    "url": "https://arab.dailyforex.com/forex-technical-analysis/2026/12/%D8%A7%D9%84%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9-%D9%84%D8%B2%D9%88%D8%AC-%D8%A7%D9%84%D9%8A%D9%88%D8%B1%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%A7%D9%84%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D9%82%D8%A8%D9%8A%D9%84-%D8%B5%D8%AF%D9%88%D8%B1-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%88%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D9%85%D8%AF%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D8%B1%D9%88/252391",
+    "source": "DailyForex"
+   },
+   {
+    "title": "تحديث مسائي لسعر الذهب اليوم 01-12-2026",
+    "url": "https://www.fxnewstoday.ae/commodities/gold-analysis/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D9%85%D8%B3%D8%A7%D8%A6%D9%8A-%D9%84%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-01-12-2026-278430",
+    "source": "FxNewsToday.ae"
+   },
+   {
+    "title": "مبيعات التجزئة الألمانية ترتفع 0.5 % في أكتوبر دون التوقعات",
+    "url": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5347244-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-05-%D9%81%D9%8A-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D8%AF%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA",
+    "source": "الشرق الأوسط"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "التوقعات اليومية لزوج اليورو/الدولار الأمريكي: التوقعات قبيل"
+ },
+ {
+  "title": "ضهر البيدر لبنان",
+  "traffic": "200+",
+  "score": 381.7,
+  "published": "2026-12-01T22:20:00-08:00",
+  "news": [
+   {
+    "title": "لماذا يعارض «حزب الله» إحالة ملف متفجراته إلى «المجلس العدلي»؟",
+    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5347818-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B9%D8%A7%D8%B1%D8%B6-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D9%85%D9%84%D9%81-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA%D9%87-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B9%D8%AF%D9%84%D9%8A%D8%9F",
+    "source": "الشرق الأوسط"
+   },
+   {
+    "title": "شاحنة متفجرات ضهر البيدر.. كيف تحولت قضية أمنية إلى أزمة سياسية في لبنان؟",
+    "url": "https://www.ajnet.me/politics/2026/12/1/%D8%B4%D8%A7%D8%AD%D9%86%D8%A9-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1-%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D9%88%D9%84%D8%AA",
+    "source": "الجزيرة نت"
+   },
+   {
+    "title": "قضية \"متفجرات ضهر البيدر\" تشعل لبنان.. ماذا يحدث؟",
+    "url": "https://arabic.cnn.com/middle-east/article/2026/12/01/government-refers-hezbollah-explosives-case-to-court",
+    "source": "CNN Arabic"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "لماذا يعارض «حزب الله» إحالة ملف متفجراته إلى «المجلس العدلي»؟"
+ },
+ {
+  "title": "اول رجب 2026",
+  "traffic": "200+",
+  "score": 367.4,
+  "published": "2026-12-01T21:50:00-08:00",
+  "news": [
+   {
+    "title": "الحسابات الفلكية تكشف موعد غرة شهر رجب 1448 هجريا",
+    "url": "https://www.youm7.com/story/2026/12/1/%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%84%D9%83%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%88%D8%B9%D8%AF-%D8%BA%D8%B1%D8%A9-%D8%B4%D9%87%D8%B1-%D8%B1%D8%AC%D8%A8-1448-%D9%87%D8%AC%D8%B1%D9%8A%D8%A7/7638888",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "رجب على الأبواب.. «الإفتاء» تستطلع الهلال 9 ديسمبر والعد التنازلي لرمضان يبدأ",
+    "url": "https://akhbarelyom.com/news/newdetails/4915693/1/%D8%B1%D8%AC%D8%A8-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%A8%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%A5%D9%81%D8%AA%D8%A7%D8%A1-%D8%AA%D8%B3%D8%AA%D8%B7%D9%84%D8%B9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-9-",
+    "source": "بوابة أخبار اليوم الإلكترونية"
+   },
+   {
+    "title": "دار الإفتاء تستطلع هلال شهر رجب الأربعاء 9 ديسمبر 2026",
+    "url": "https://www.elbalad.news/7198441",
+    "source": "صدى البلد"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "الحسابات الفلكية تكشف موعد غرة شهر رجب 1448 هجريا"
+ },
+ {
+  "title": "سكر الدم",
+  "traffic": "200+",
+  "score": 341.9,
+  "published": "2026-12-01T20:50:00-08:00",
+  "news": [
+   {
+    "title": "حبة واحدة يومياً لمرضى السكري؟.. دواء جديد يخفض مستويات السكر خلال 14 يوماً",
+    "url": "https://www.alarabiya.net/medicine-and-health/2026/12/01/%D8%AD%D8%A8%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D9%8A%D9%88%D9%85%D9%8A%D8%A7-%D9%84%D9%85%D8%B1%D8%B6%D9%89-%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D9%8A-%D8%AF%D9%88%D8%A7%D8%A1-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%AE%D9%81%D8%B6-%D9%85%D8%B3%D8%AA%D9%88%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%83%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-14-%D9%8A%D9%88%D9%85%D8%A7-",
+    "source": "العربية"
+   },
+   {
+    "title": "علاج جديد للسكري يساعد على إنقاص الوزن",
+    "url": "https://tunisie-telegraph.com/2026/06/%D8%B9%D9%84%D8%A7%D8%AC-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%84%D8%B3%D9%83%D8%B1%D9%8A-%D9%8A%D8%B3%D8%A7%D8%B9%D8%AF-%D8%B9%D9%84%D9%89-%D8%A5%D9%86%D9%82%D8%A7%D8%B5-%D8%A7%D9%84%D9%88%D8%B2%D9%86/",
+    "source": "Tunisie Telegraph"
+   },
+   {
+    "title": "طرح أقراص جديدة لمرضى السكر تساعد على ضبط مستوى الجلوكوز دون التقيد بالوجبات",
+    "url": "https://www.youm7.com/7634217",
+    "source": "اليوم السابع"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "حبة واحدة يومياً لمرضى السكري؟.. دواء جديد يخفض مستويات السكر خلال 14 يوماً"
+ },
+ {
+  "title": "طماطم",
+  "traffic": "100+",
+  "score": 183.7,
+  "published": "2026-12-01T21:50:00-08:00",
+  "news": [
+   {
+    "title": "أسعار الخضراوات اليوم الثلاثاء 1 ديسمبر 2026 فى أسواق بورسعيد",
+    "url": "https://www.youm7.com/story/2026/12/1/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-1-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%81%D9%89-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF/7638706",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "أسعار الخضروات والفاكهة اليوم الأربعاء 2 ديسمبر في أسواق الإسكندرية",
+    "url": "https://gate.ahram.org.eg/News/6015451.aspx",
     "source": "بوابة الأهرام"
    },
    {
-    "title": "فيديو| أجواء مبهجة في البرومو الرسمي لمسلسل بيت بابا 2",
-    "url": "https://www.masrawy.com/arts/zoom/details/2026/11/29/3086479/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D9%85%D8%A8%D9%87%D8%AC%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D9%88-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84-%D8%A8%D9%8A%D8%AA-%D8%A8%D8%A7%D8%A8%D8%A7-2",
-    "source": "Masrawy"
-   },
-   {
-    "title": "سامي مغاوري يكشف لـ«صدى البلد» تفاصيل شخصيته في مسلسل «بيت بابا».. مفاجآت كوميدية في الجزء الثاني واستعدادات للجزء الرابع|خاص",
-    "url": "https://www.elbalad.news/7202251",
-    "source": "صدى البلد"
+    "title": "1 ديسمبر 2026.. أسعار الخضروات والفاكهة بسوق العبور للجملة",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=01122026&id=36b14ae5-a1bf-4801-90e0-ffd5cb722154",
+    "source": "بوابة الشروق"
    }
   ],
   "status": "needs_draft",
-  "brief": "انتصار: \"بيت بابا\" يطرح رسالة تربوية"
+  "brief": "أسعار الخضراوات اليوم الثلاثاء 1 ديسمبر 2026 فى أسواق بورسعيد"
  },
  {
-  "title": "coventry vs ipswich town",
-  "traffic": "500+",
-  "score": 744.7,
-  "published": "2026-12-01T11:50:00-08:00",
+  "title": "ذكاء",
+  "traffic": "100+",
+  "score": 177.1,
+  "published": "2026-12-01T21:20:00-08:00",
   "news": [
    {
-    "title": "Coventry City 2-0 Ipswich Town: Brandon Thomas-Asante double gives Sky Blues win",
-    "url": "https://www.bbc.com/sport/football/live/cxm2mv8j8173t",
-    "source": "BBC"
+    "title": "صعود \"ستاندرد أند بورز\" و\"ناسداك\" في مستهل ديسمبر بدعم الذكاء الاصطناعي",
+    "url": "https://www.alarabiya.net/aswaq/financial-markets/2026/12/01/%D8%B5%D8%B9%D9%88%D8%AF-%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%B1%D8%AF-%D8%A7%D9%86%D8%AF-%D8%A8%D9%88%D8%B1%D8%B2-%D9%88%D9%86%D8%A7%D8%B3%D8%AF%D8%A7%D9%83-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D9%87%D9%84-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A8%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+    "source": "العربية"
    },
    {
-    "title": "EARLY COVENTRY TEAM NEWS",
-    "url": "https://www.itfc.co.uk/news/2026/november/30/Early-Ipswich-Town-team-news-Coventry-City-Premier-League/",
-    "source": "Ipswich Town FC"
+    "title": "العالم في دقائق .. شد وجذب بين التكنولوجيا وهرمز",
+    "url": "https://www.argaam.com/ar/article/articledetail/id/1958088",
+    "source": "Argaam"
    },
    {
-    "title": "Frank Lampard pays tribute to ‘hungry’ matchwinner Brandon Thomas-Asante",
-    "url": "https://www.essexcountynews.co.uk/sport/national/26780549.frank-lampard-pays-tribute-hungry-matchwinner-brandon-thomas-asante/",
-    "source": "www.essexcountynews.co.uk"
+    "title": "نوفمبر يهز البورصات العالمية.. ورهانات الذكاء الاصطناعي على المحك",
+    "url": "https://www.albayan.ae/economy/1568848",
+    "source": "البيان"
    }
   ],
   "status": "needs_draft",
-  "brief": "Coventry City 2-0 Ipswich Town: Brandon Thomas-Asante double gives Sky Blues win"
- },
- {
-  "title": "نادي أوروبا ضد رايو فاليكانو",
-  "traffic": "200+",
-  "score": 338.9,
-  "published": "2026-12-01T13:50:00-08:00",
-  "news": [
-   {
-    "title": "CE Europa vs. Rayo Vallecano - Game Highlights",
-    "url": "https://www.espn.com/video/clip/_/id/50657649/ce-europa-vs-rayo-vallecano-game-highlights",
-    "source": "ESPN"
-   },
-   {
-    "title": "Europa Vs Rayo: 88.35m squad meets 1.60m hosts",
-    "url": "https://twaslnews1.twaslnews.com/8641721/",
-    "source": "شبكة تواصل الإخبارية"
-   },
-   {
-    "title": "Europa Hosts Rayo Vallecano in Copa del Rey Second Round",
-    "url": "https://cwibc.co.id/en/europa-rayo-vallecano-copa-del-rey",
-    "source": "cwibc.co.id"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "CE Europa vs. Rayo Vallecano - Game Highlights"
- },
- {
-  "title": "تعطيل الدراسة غدا",
-  "traffic": "200+",
-  "score": 320.5,
-  "published": "2026-12-01T13:00:00-08:00",
-  "news": [
-   {
-    "title": "تعطيل الدراسة غدا بالمدارس والمعاهد الأزهرية بمحافظة مطروح عدا سيوة بسبب الأمطار",
-    "url": "https://www.youm7.com/story/2026/12/1/%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%85%D8%B7%D8%B1%D9%88%D8%AD-%D8%B9%D8%AF%D8%A7-%D8%B3%D9%8A%D9%88%D8%A9/7639865",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "حقيقة تعطيل الدراسة اليوم بسبب سوء الأحوال الجوية.. 5 حالات رسمية تحسم الأمر",
-    "url": "https://www.almasryalyoum.com/news/details/4425198",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "هل تقرر إلغاء امتحانات شهر نوفمبر غداً بمدارس جميع المحافظات؟|التعليم تحسم الجدل",
-    "url": "https://www.elbalad.news/7202151",
-    "source": "صدى البلد"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "تعطيل الدراسة غدا بالمدارس والمعاهد الأزهرية بمحافظة مطروح عدا سيوة بسبب الأمطار"
- },
- {
-  "title": "extremadura vs betis",
-  "traffic": "200+",
-  "score": 320.5,
-  "published": "2026-12-01T13:00:00-08:00",
-  "news": [
-   {
-    "title": "Pellegrini reivindica a todo el plantel tras los diez cambios en Almendralejo",
-    "url": "https://www.mundodeportivo.com/futbol/20261201/1004258115/pellegrini-reivindica-plantel-diez-cambios-almendralejo.html",
-    "source": "Mundo Deportivo"
-   },
-   {
-    "title": "Victoria y pase a la siguiente ronda copera (1-3)",
-    "url": "https://www.realbetisbalompie.es/noticias/actualidad/victoria-y-pase-a-la-siguiente-ronda-copera-1-3-32903",
-    "source": "Real Betis Balompié - Web Oficial"
-   },
-   {
-    "title": "Pellegrini: \"Nos tomamos la Copa igual que la Champions\"",
-    "url": "https://www.diariodesevilla.es/realbetis/pellegrini-tomamos-copa-igual-champions_0_2008634023.html",
-    "source": "Diario de Sevilla"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Pellegrini reivindica a todo el plantel tras los diez cambios en Almendralejo"
- },
- {
-  "title": "كامبريدج يونايتد ضد ليستر سيتي",
-  "traffic": "200+",
-  "score": 307.2,
-  "published": "2026-12-01T12:20:00-08:00",
-  "news": [
-   {
-    "title": "Cambridge United 3-0 Leicester City: League One match report",
-    "url": "https://www.bbc.com/sport/football/live/crp3e7vy7eekt",
-    "source": "BBC"
-   },
-   {
-    "title": "Russell Martin: Whatever Leicester do tactically is pointless without desire",
-    "url": "https://www.chesterstandard.co.uk/sport/national/26780537.russell-martin-whatever-leicester-tactically-pointless-without-desire/",
-    "source": "Chester Standard"
-   },
-   {
-    "title": "‘What an opportunity for us to play with some freedom’",
-    "url": "https://www.cambridgeindependent.co.uk/sport/what-an-opportunity-for-us-to-play-with-some-freedom-9493576/",
-    "source": "Cambridge Independent"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Cambridge United 3-0 Leicester City: League One match report"
+  "brief": "صعود \"ستاندرد أند بورز\" و\"ناسداك\" في مستهل ديسمبر بدعم الذكاء الاصطناعي"
  }
 ]
