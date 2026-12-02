@@ -58,17 +58,23 @@ def load_trends():
         return json.loads(f.read_text(encoding="utf-8"))
     return []
 
-def cover(p, cls="cover"):
+def cover(p, cls="cover", eager=False):
     c = CATS[p["category"]]
+    img = p.get("image")
+    if img:
+        inner = (f'<img src="{esc(img)}" alt="{esc(p.get("image_alt",""))}" '
+                 f'loading="{"eager" if eager else "lazy"}" decoding="async" width="1200" height="675">')
+    else:
+        inner = (f'<span class="cover-cat">{esc(c["name"])}</span>'
+                 f'<span class="cover-mark">{esc(CFG["name"])}</span>')
     return (f'<div class="{cls}" style="--c1:{c["c1"]};--c2:{c["c2"]};--accent:{c["accent"]}">'
-            f'<span class="cover-cat">{esc(c["name"])}</span>'
-            f'<span class="cover-mark">{esc(CFG["name"])}</span></div>')
+            f'{inner}</div>')
 
 def chip(p):
     c = CATS[p["category"]]
     return f'<a class="chip" style="--accent:{c["accent"]}" href="/category/{p["category"]}.html">{esc(c["name"])}</a>'
 
-def head(title, desc, canonical, extra=""):
+def head(title, desc, canonical, extra="", og_image=None):
     return f'''<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -82,6 +88,7 @@ def head(title, desc, canonical, extra=""):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{CFG["base"]}{canonical}">
+<meta property="og:image" content="{esc(og_image) if og_image else CFG["base"] + "/static/og-default.webp"}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="{esc(CFG["name"])}" href="/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -148,7 +155,7 @@ def build_index(posts, now):
 <main class="wrap">
   <section class="hero">
     <article class="lead">
-      <a href="/article/{hero["slug"]}.html">{cover(hero, "cover cover-lead")}</a>
+      <a href="/article/{hero["slug"]}.html">{cover(hero, "cover cover-lead", eager=True)}</a>
       {chip(hero)}
       <h1 class="lead-title"><a href="/article/{hero["slug"]}.html">{esc(hero["title"])}</a></h1>
       <p class="lead-sum">{esc(hero["summary"])}</p>
@@ -201,7 +208,7 @@ def build_article(p, posts, now):
         "publisher": {"@type": "Organization", "name": CFG["name"]},
         "mainEntityOfPage": f'{CFG["base"]}/article/{p["slug"]}.html',
     }, ensure_ascii=False)
-    body = f'''{head(p["title"] + " | " + CFG["name"], p["summary"], f'/article/{p["slug"]}.html', f'<script type="application/ld+json">{ld}</script>')}
+    body = f'''{head(p["title"] + " | " + CFG["name"], p["summary"], f'/article/{p["slug"]}.html', f'<script type="application/ld+json">{ld}</script>', og_image=(CFG["base"] + p["image"] if p.get("image") else None))}
 {header(f'/category/{p["category"]}.html')}
 <main class="wrap article-wrap">
   <article class="article">
@@ -211,6 +218,7 @@ def build_article(p, posts, now):
     <p class="article-sum">{esc(p["summary"])}</p>
     <div class="meta meta-article"><span>{esc(p["author"])}</span><span class="dot"></span><span>{ar_date(p["dt"])} - {ar_time(p["dt"])}</span><span class="dot"></span><span>{p["read"]} دقائق قراءة</span></div>
     {cover(p, "cover cover-article")}
+    {f'<p class="credit">{esc(p["image_credit"])}</p>' if p.get("image_credit") else ""}
     <div class="article-body">{"".join(blocks)}</div>
     <div class="sources"><h3>المصادر</h3><ul>{sources}</ul><p class="src-note">ننسب المعلومات إلى مصادرها، والصياغة هنا من تحرير {esc(CFG["name"])}.</p></div>
     <div class="tags">{tags}</div>
