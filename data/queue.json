@@ -21,8 +21,9 @@
     "source": "بوابة الأهرام"
    }
   ],
-  "status": "needs_draft",
-  "brief": "تحذير جوى من السحب الرعدية الممطرة على هذه المحافظات.. اعرف التفاصيل"
+  "status": "published",
+  "brief": "تحذير جوى من السحب الرعدية الممطرة على هذه المحافظات.. اعرف التفاصيل",
+  "post": "matar-alqahera-alarssad-dec-2"
  },
  {
   "title": "weather",
@@ -71,8 +72,9 @@
     "source": "Masrawy"
    }
   ],
-  "status": "needs_draft",
-  "brief": "موكوينا يكشف.. كيف أوقع بين الأهلي وجماهيره.. وموقفه من إقالة عموتة"
+  "status": "published",
+  "brief": "موكوينا يكشف.. كيف أوقع بين الأهلي وجماهيره.. وموقفه من إقالة عموتة",
+  "post": "moquena-pyramids-ahly-plan"
  },
  {
   "title": "كهرباء",
