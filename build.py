@@ -130,7 +130,9 @@ def footer():
   </div>
   <div class="wrap foot-base"><span>© {datetime.datetime.now(CAIRO).year} {esc(CFG["name"])}. جميع الحقوق محفوظة.</span><span>الموقع تجريبي حاليًا وقيد البناء.</span></div>
 </footer>
-<script src="/static/app.js"></script></body></html>'''
+<script src="/static/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "d8de73fde7c44f77873c90afe0004cfb"}}'></script>
+</body></html>'''
 
 def card(p, now, size="md"):
     return f'''<article class="card card-{size}">
