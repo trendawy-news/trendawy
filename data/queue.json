@@ -21,8 +21,9 @@
     "source": "اليوم السابع"
    }
   ],
-  "status": "needs_draft",
-  "brief": "تنفيذاً لحكم قضائي.. القبض على الفنان محمود حجازي تمهيداً لإيداعه السجن"
+  "status": "skipped",
+  "brief": "تنفيذاً لحكم قضائي.. القبض على الفنان محمود حجازي تمهيداً لإيداعه السجن",
+  "skip_reason": "criminal/legal celebrity case - out of scope per Belal (Dec 2)"
  },
  {
   "title": "ناهد يسري",
