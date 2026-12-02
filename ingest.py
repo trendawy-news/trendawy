@@ -65,6 +65,20 @@ def main():
         queue.append(rec)
     trends.sort(key=lambda r: r["score"], reverse=True)
     queue.sort(key=lambda r: r["score"], reverse=True)
+    # preserve editorial state across refreshes
+    try:
+        prev = json.loads((DATA / "queue.json").read_text(encoding="utf-8"))
+    except Exception:
+        prev = []
+    prev_state = {r["title"]: (r.get("status"), r.get("post"), r.get("skip_reason")) for r in prev}
+    for r in queue:
+        st = prev_state.get(r["title"])
+        if st and st[0] in ("published", "skipped"):
+            r["status"] = st[0]
+            if st[1]:
+                r["post"] = st[1]
+            if st[2]:
+                r["skip_reason"] = st[2]
     (DATA / "trends.json").write_text(json.dumps(trends[:12], ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "queue.json").write_text(json.dumps(queue, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(trends)} trends, {len(queue)} queued for drafting")
