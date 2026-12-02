@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Static site generator for ترنداوي. No dependencies."""
-import json, html, pathlib, shutil, datetime, re, sys
+import json
+import re, html, pathlib, shutil, datetime, re, sys
 
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "out"
@@ -107,7 +108,9 @@ def header(active=""):
         f'<a class="nav-link{" active" if href == active else ""}" href="{href}">{esc(label)}</a>'
         for label, href in navs)
     trends = load_trends()
-    ticker = "".join(f'<span class="tick"><b>{esc(t["title"])}</b><i>{esc(t.get("traffic",""))}</i></span>' for t in trends[:10])
+    ar = re.compile(r"[\u0600-\u06FF]")
+    ar_trends = [t for t in trends if ar.search(str(t.get("title", "")))]
+    ticker = "".join(f'<span class="tick"><b>{esc(t["title"])}</b><i>{esc(t.get("traffic",""))}</i></span>' for t in (ar_trends or trends)[:10])
     return f'''<header class="site-head">
   <div class="topbar"><div class="wrap"><span>{ar_date(now)}</span><span class="topbar-note">محتوى أصلي بمصادر معلنة</span></div></div>
   <div class="wrap masthead">
