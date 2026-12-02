@@ -83,6 +83,7 @@ def head(title, desc, canonical, extra="", og_image=None):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{CFG["base"]}{canonical}">
+<meta name="google-site-verification" content="1sTBoAhXSh2XFjfjFvHQQxM1R_0UhxCC2Y4VDhHNyhg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{esc(CFG["name"])}">
 <meta property="og:title" content="{esc(title)}">
