@@ -292,23 +292,37 @@ def build_pages(now):
         (OUT / f"{slug}.html").write_text(body, encoding="utf-8")
 
 def build_feeds(posts):
-    items = "".join(f'''<item><title>{esc(p["title"])}</title><link>{CFG["base"]}/article/{p["slug"]}.html</link>
-<guid>{CFG["base"]}/article/{p["slug"]}.html</guid><pubDate>{p["dt"].strftime("%a, %d %b %Y %H:%M:%S %z")}</pubDate>
+    items = "".join(f'''<item><title>{esc(p["title"])}</title><link>{CFG["base"]}/article/{p["slug"]}</link>
+<guid>{CFG["base"]}/article/{p["slug"]}</guid><pubDate>{p["dt"].strftime("%a, %d %b %Y %H:%M:%S %z")}</pubDate>
 <description>{esc(p["summary"])}</description></item>''' for p in posts)
     rss = f'''<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>
 <title>{esc(CFG["name"])}</title><link>{CFG["base"]}</link><language>ar</language>
 <description>{esc(CFG["tagline"])}</description>{items}</channel></rss>'''
     (OUT / "rss.xml").write_text(rss, encoding="utf-8")
 
-    urls = ["/index.html"] + [f'/article/{p["slug"]}.html' for p in posts] + [f"/category/{k}.html" for k in CATS] + [f"/{s}.html" for s in PAGES]
+    today = datetime.datetime.now(CAIRO).date().isoformat()
+    entries = [("/", today)]
+    entries += [(f'/article/{p["slug"]}', p["dt"].date().isoformat()) for p in posts]
+    entries += [(f"/category/{k}", today) for k in CATS]
+    entries += [(f"/{pg}", today) for pg in PAGES]
     sm = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-    for u in urls:
-        loc = CFG["base"] + ("/" if u == "/index.html" else u)
-        sm += f'<url><loc>{loc}</loc><lastmod>{datetime.datetime.now(CAIRO).date().isoformat()}</lastmod></url>'
+    for u, lm in entries:
+        sm += f'<url><loc>{CFG["base"] + u}</loc><lastmod>{lm}</lastmod></url>'
     sm += "</urlset>"
     (OUT / "sitemap.xml").write_text(sm, encoding="utf-8")
     (OUT / "3c1617088ed4ca3c50fa570894d5bb20.txt").write_text("3c1617088ed4ca3c50fa570894d5bb20", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {CFG['base']}/sitemap.xml\n", encoding="utf-8")
+
+
+def clean_urls():
+    """Rewrite emitted HTML to canonical clean URLs (no .html), matching Cloudflare Pages routing."""
+    for f in OUT.rglob("*.html"):
+        t = f.read_text(encoding="utf-8")
+        t2 = (t.replace('"/index.html"', '"/"')
+               .replace('href="/index.html"', 'href="/"')
+               .replace('.html"', '"'))
+        if t2 != t:
+            f.write_text(t2, encoding="utf-8")
 
 def main():
     if OUT.exists(): shutil.rmtree(OUT)
@@ -321,6 +335,7 @@ def main():
     for k in CATS: build_category(k, posts, now)
     build_pages(now)
     build_feeds(posts)
+    clean_urls()
     print(f"built {len(posts)} posts, {len(list(OUT.rglob('*.html')))} html files -> {OUT}")
 
 if __name__ == "__main__":
