@@ -1,252 +1,227 @@
 [
  {
-  "title": "معبد الكرنك",
-  "traffic": "1000+",
-  "score": 1814.5,
-  "published": "2026-12-03T07:40:00-08:00",
+  "title": "إسكان",
+  "traffic": "500+",
+  "score": 895.3,
+  "published": "2026-12-04T01:30:00-08:00",
   "news": [
    {
-    "title": "معبد الكرنك: حفل داخل المعبد يثير جدلاً وتحركاً رسمياً في مصر",
-    "url": "https://www.bbc.com/arabic/articles/crn801p2qyv1o",
-    "source": "BBC"
+    "title": "يبدأ الحجز غدًا السبت.. طرح شقق سكن لكل المصريين 8 بمقدم 50 ألف جنيه وتقسيط على 20 سنة",
+    "url": "https://www.almasryalyoum.com/news/details/4428328",
+    "source": "المصري اليوم"
    },
    {
-    "title": "حفل عشاء في فناء الكرنك يشعل الجدل.. وتحرك عاجل من وزير السياحة",
-    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/02/%D8%AD%D9%81%D9%84-%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A1-%D9%81%D9%8A-%D9%85%D8%B9%D8%A7%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83-%D9%8A%D8%B4%D8%B9%D9%84-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%B9%D8%A7%D8%AC%D9%84-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%86-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%AB%D8%A7%D8%B1",
+    "title": "قرارات جديدة خلال اجتماع مجلس الوزراء اليوم.. تعرف عليها",
+    "url": "https://gate.ahram.org.eg/News/6015659.aspx",
+    "source": "بوابة الأهرام"
+   },
+   {
+    "title": "فتح حجز شقق \"سكن لكل المصريين\" بطرحين جديدين فى بورسعيد.. التفاصيل كاملة",
+    "url": "https://www.youm7.com/story/2026/12/2/%D9%81%D8%AA%D8%AD-%D8%AD%D8%AC%D8%B2-%D8%B4%D9%82%D9%82-%D8%B3%D9%83%D9%86-%D9%84%D9%83%D9%84-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86-%D8%A8%D8%B7%D8%B1%D8%AD%D9%8A%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF%D9%8A%D9%86-%D9%81%D9%89-%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF/7641229",
+    "source": "اليوم السابع"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "يبدأ الحجز غدًا السبت.. طرح شقق سكن لكل المصريين 8 بمقدم 50 ألف جنيه وتقسيط على 20 سنة"
+ },
+ {
+  "title": "ميدان التحرير",
+  "traffic": "500+",
+  "score": 863.8,
+  "published": "2026-12-04T01:00:00-08:00",
+  "news": [
+   {
+    "title": "تخريب تماثيل أثرية في ميدان التحرير يصدم المصريين",
+    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/04/%D8%A8%D9%85%D8%B7%D8%B1%D9%82%D8%A9-%D9%88%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AA%D8%AE%D8%B1%D9%8A%D8%A8-%D8%AA%D9%85%D8%A7%D8%AB%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B4-%D8%A7%D9%84%D8%A7%D8%AB%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D9%8A%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%AA%D8%B5%D8%AF%D9%85-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86",
     "source": "العربية"
    },
    {
-    "title": "تحقيق عاجل فى فاعلية معابد الكرنك",
-    "url": "https://gate.ahram.org.eg/daily/news/205790/27/1037481/%D9%85%D8%B5%D8%B1/%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%B9%D8%A7%D8%AC%D9%84-%D9%81%D9%89-%D9%81%D8%A7%D8%B9%D9%84%D9%8A%D8%A9-%D9%85%D8%B9%D8%A7%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83.aspx",
-    "source": "بوابة الأهرام"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "معبد الكرنك: حفل داخل المعبد يثير جدلاً وتحركاً رسمياً في مصر"
- },
- {
-  "title": "الهلال ضد الدرعية",
-  "traffic": "500+",
-  "score": 979.5,
-  "published": "2026-12-03T08:40:00-08:00",
-  "news": [
-   {
-    "title": "التشكيل الرسمى لمباراة الهلال ضد الدرعية فى الدوري السعودي",
-    "url": "https://www.youm7.com/story/2026/12/3/%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%89-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/7642175",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "جدول مباريات الهلال السعودي في ديسمبر 2026.. 5 مواجهات مرتقبة",
-    "url": "https://www.arrajol.com/content/410979/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-5-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9",
-    "source": "مجلة الرجل"
-   },
-   {
-    "title": "تغطية مباشرة لمباراة الهلال ونادي الدرعية في دوري روشن السعودي",
-    "url": "https://ajel.sa/sports/ik53j4ojb",
-    "source": "صحيفة عاجل"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "التشكيل الرسمى لمباراة الهلال ضد الدرعية فى الدوري السعودي"
- },
- {
-  "title": "الجزيرة ضد العين",
-  "traffic": "500+",
-  "score": 896.2,
-  "published": "2026-12-03T07:30:00-08:00",
-  "news": [
-   {
-    "title": "الجزيرة 2 - 0 العين.. بداية المباراة.. الثاني للجزيرة",
-    "url": "https://www.yallakora.com/uael-league/3042/news/576238/%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-2-0-%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9",
-    "source": "يلاكورة"
-   },
-   {
-    "title": "الوصل يعزز صدارته للدوري الإماراتي بثنائية في الوحدة",
-    "url": "https://gate.ahram.org.eg/News/6016441.aspx",
-    "source": "بوابة الأهرام"
-   },
-   {
-    "title": "الوحدة والوصل.. الدفاع عن القمة",
-    "url": "https://www.albayan.ae/sports/uae-stadiums/1569144",
-    "source": "البيان"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "الجزيرة 2 - 0 العين.. بداية المباراة.. الثاني للجزيرة"
- },
- {
-  "title": "التعاون ضد أبها",
-  "traffic": "200+",
-  "score": 358.5,
-  "published": "2026-12-03T07:30:00-08:00",
-  "news": [
-   {
-    "title": "مشاهدة مباراة التعاون وأبها في الدوري السعودي بث مباشر",
-    "url": "https://www.sadaelomma.com/2026/12/blog-post_66.html",
-    "source": "صدى الأمة"
-   },
-   {
-    "title": "معركة القاع..انتصار أول",
-    "url": "https://www.alwatan.com.sa/article/1190447",
-    "source": "جريدة الوطن السعودية"
-   },
-   {
-    "title": "فقير يدعم أبها",
-    "url": "https://arriyadiyah.com/906081/%D9%81%D9%82%D9%8A%D8%B1-%D9%8A%D8%AF%D8%B9%D9%85-%D8%A3%D8%A8%D9%87%D8%A7",
-    "source": "صحيفة الرياضية"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "مشاهدة مباراة التعاون وأبها في الدوري السعودي بث مباشر"
- },
- {
-  "title": "تركيا",
-  "traffic": "200+",
-  "score": 350.0,
-  "published": "2026-12-03T07:10:00-08:00",
-  "news": [
-   {
-    "title": "زلزال بقوة 5.4 درجات يضرب تركيا",
-    "url": "https://www.skynewsarabia.com/world/1908808-%D8%B2%D9%84%D8%B2%D8%A7%D9%84-%D8%A8%D9%82%D9%88%D8%A9-5-4-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D9%8A%D8%B6%D8%B1%D8%A8-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7",
+    "title": "محاولة تخريب تطال أحد تماثيل الكباش وسط القاهرة",
+    "url": "https://www.skynewsarabia.com/varieties/1908892-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A9-%D8%AA%D8%AE%D8%B1%D9%8A%D8%A8-%D8%AA%D8%B7%D8%A7%D9%84-%D8%A3%D8%AD%D8%AF-%D8%AA%D9%85%D8%A7%D8%AB%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B4-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
     "source": "سكاي نيوز عربية"
    },
    {
-    "title": "زلزال بقوة 5.4 درجة يضرب تركيا",
-    "url": "https://www.youm7.com/story/2026/12/3/%D8%B2%D9%84%D8%B2%D8%A7%D9%84-%D8%A8%D9%82%D9%88%D8%A9-5-4-%D8%AF%D8%B1%D8%AC%D8%A9-%D9%8A%D8%B6%D8%B1%D8%A8-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7/7641919",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "زلزال بقوة 5.5 درجة يضرب تركيا.. وأنقرة ضمن المناطق المتأثرة",
-    "url": "https://www.alarabiya.net/arab-and-world/2026/12/03/%D8%B2%D9%84%D8%B2%D8%A7%D9%84-%D8%A8%D9%82%D9%88%D8%A9-55-%D8%AF%D8%B1%D8%AC%D8%A9-%D9%8A%D8%B6%D8%B1%D8%A8-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%88%D8%A7%D9%86%D9%82%D8%B1%D8%A9-%D8%B6%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AB%D8%B1%D8%A9",
-    "source": "العربية"
+    "title": "حرق علم إسرائيل فوق تمثال أثري بالقاهرة.. ماذا أعلنت السلطات المصرية؟ | التلفزيون العربي",
+    "url": "https://www.alaraby.com/news/%D8%AD%D8%B1%D9%82-%D8%B9%D9%84%D9%85-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%81%D9%88%D9%82-%D8%AA%D9%85%D8%AB%D8%A7%D9%84-%D8%A3%D8%AB%D8%B1%D9%8A-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%85%D8%A7%D8%B0%D8%A7-%D8%A3%D8%B9%D9%84%D9%86%D8%AA-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+    "source": "التلفزيون العربي"
    }
   ],
   "status": "needs_draft",
-  "brief": "زلزال بقوة 5.4 درجات يضرب تركيا"
+  "brief": "تخريب تماثيل أثرية في ميدان التحرير يصدم المصريين"
  },
  {
-  "title": "الشباب ضد الاتفاق",
+  "title": "هاني أبو ريدة",
   "traffic": "200+",
-  "score": 341.9,
-  "published": "2026-12-03T06:50:00-08:00",
+  "score": 362.5,
+  "published": "2026-12-04T01:40:00-08:00",
   "news": [
    {
-    "title": "روداك رجل المباراة رغم هزيمة الاتفاق الدرامية أمام الشباب في الدقائق الأخيرة",
-    "url": "https://ajel.sa/sports/tyjte89w6",
-    "source": "صحيفة عاجل"
+    "title": "من التسجيل في كأس العالم إلى 12 عاما من العلاج النفسي.. حكاية حسين أمين لاعب الأهلي السابق",
+    "url": "https://www.yallakora.com/friendly-matches-nations/2438/news/576311/%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A5%D9%84%D9%89-12-%D8%B9%D8%A7%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%8A-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86-%D8%A3%D9%85%D9%8A%D9%86-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82",
+    "source": "يلاكورة"
    },
    {
-    "title": "كاراسكو يعود إلى قائمة الشباب أمام الاتفاق",
-    "url": "https://www.filgoal.com/articles/543166/%D9%83%D8%A7%D8%B1%D8%A7%D8%B3%D9%83%D9%88-%D9%8A%D8%B9%D9%88%D8%AF-%D8%A5%D9%84%D9%89-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82",
+    "title": "\"العلاج أثر على قوته البدنية\".. شقيقة نجم منتخب الشباب السابق تكشف تفاصيل حالته",
+    "url": "https://www.filgoal.com/articles/543242",
     "source": "FilGoal"
    },
    {
-    "title": "القحطاني حكمًا لمباراة الشباب والاتفاق في روشن",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D9%82%D8%AD%D8%B7%D8%A7%D9%86%D9%8A-%D8%AD%D9%83%D9%85%D8%A7-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%81%D9%8A-%D8%B1%D9%88%D8%B4%D9%86-777716",
-    "source": "أخبار 24"
+    "title": "بيراميدز يكلف «زاهر» بالتواصل مع أسرة حسين أمين",
+    "url": "https://www.almasryalyoum.com/news/details/4428164",
+    "source": "المصري اليوم"
    }
   ],
   "status": "needs_draft",
-  "brief": "روداك رجل المباراة رغم هزيمة الاتفاق الدرامية أمام الشباب في الدقائق الأخيرة"
+  "brief": "من التسجيل في كأس العالم إلى 12 عاما من العلاج النفسي.. حكاية حسين أمين لاعب الأهلي السابق"
  },
  {
-  "title": "find my audio twin spotify",
-  "traffic": "100+",
-  "score": 195.9,
-  "published": "2026-12-03T08:40:00-08:00",
+  "title": "فيضان",
+  "traffic": "200+",
+  "score": 349.6,
+  "published": "2026-12-04T01:10:00-08:00",
   "news": [
    {
-    "title": "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet",
-    "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
-    "source": "Spotify"
+    "title": "منخفض جوي: أمطار وعواصف رعدية ورياح قوية وتحذيرات من الفيضانات",
+    "url": "https://www.maannews.net/news/2173311.html",
+    "source": "وكـالـة مـعـا الاخـبـارية"
    },
    {
-    "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
-    "url": "https://www.bbc.com/news/articles/c6jrej28x8xro",
-    "source": "BBC"
+    "title": "أمطار غزيرة وأجواء باردة حتى الإثنين وتحذيرات من السيول والتزحلق",
+    "url": "https://www.arab48.com/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B7%D9%82%D8%B3/2026/12/04/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%88%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9-%D8%AD%D8%AA%D9%89-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D8%B2%D8%AD%D9%84%D9%82",
+    "source": "عرب 48"
    },
    {
-    "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
-    "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-    "source": "TechCrunch"
+    "title": "طقس بارد.. والتحسن الجمعة",
+    "url": "https://gate.ahram.org.eg/daily/News/205789/25/1037420/%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89/%D8%B7%D9%82%D8%B3-%D8%A8%D8%A7%D8%B1%D8%AF-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%B3%D9%86-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9.aspx",
+    "source": "بوابة الأهرام"
    }
   ],
   "status": "needs_draft",
-  "brief": "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet"
+  "brief": "منخفض جوي: أمطار وعواصف رعدية ورياح قوية وتحذيرات من الفيضانات"
+ },
+ {
+  "title": "ناسا",
+  "traffic": "200+",
+  "score": 333.8,
+  "published": "2026-12-04T00:30:00-08:00",
+  "news": [
+   {
+    "title": "موظف بناسا يقر: سرقت عجلة مركبة قمرية وبعتها على فيسبوك",
+    "url": "https://www.alarabiya.net/last-page/2026/12/04/%D9%85%D9%88%D8%B8%D9%81-%D8%A8%D9%86%D8%A7%D8%B3%D8%A7-%D9%8A%D9%82%D8%B1-%D8%B3%D8%B1%D9%82%D8%AA-%D8%B9%D8%AC%D9%84%D8%A9-%D9%85%D8%B1%D9%83%D8%A8%D8%A9-%D9%82%D9%85%D8%B1%D9%8A%D8%A9-%D9%88%D8%A8%D8%B9%D8%AA%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83",
+    "source": "العربية"
+   },
+   {
+    "title": "\"سرق عجلة مركبة فضائية وعرضها على فيسبوك\".. متعاقد سابق مع \"ناسا\" يقر بذنبه أمام محكمة",
+    "url": "https://arabic.cnn.com/miscellaneous/article/2026/12/04/former-nasa-contractor-pleads-guilty-to-stealing-wheel-from-moon-rover",
+    "source": "CNN Arabic"
+   },
+   {
+    "title": "متعاقد سابق مع ناسا يعترف بسرقة عجلة مركبة قمرية وبيعها على فيسبوك",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=04122026&id=7f3e0a67-427f-4d08-9ee8-98cb6a4d1f3f",
+    "source": "بوابة الشروق"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "موظف بناسا يقر: سرقت عجلة مركبة قمرية وبعتها على فيسبوك"
  },
  {
   "title": "تكساس",
-  "traffic": "100+",
-  "score": 190.8,
-  "published": "2026-12-03T08:20:00-08:00",
+  "traffic": "200+",
+  "score": 333.8,
+  "published": "2026-12-04T00:30:00-08:00",
   "news": [
    {
-    "title": "أمريكا.. تحطم طائرة صغيرة إثر اصطدامها بمنزل في تكساس",
-    "url": "https://www.okaz.com.sa/variety/na/2278647",
-    "source": "عكاظ"
+    "title": "مصرع شخصين إثر تحطم طائرة بولاية تكساس",
+    "url": "https://www.youm7.com/story/2026/12/4/%D9%85%D8%B5%D8%B1%D8%B9-%D8%B4%D8%AE%D8%B5%D9%8A%D9%86-%D8%A5%D8%AB%D8%B1-%D8%AA%D8%AD%D8%B7%D9%85-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A8%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D8%AA%D9%83%D8%B3%D8%A7%D8%B3/7642414",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "لحظة سقوط طائرة على منزل في ولاية تكساس الأمريكية",
+    "url": "https://www.masrawy.com/news/masrawytv/details/2026/12/3/3088673/%D9%84%D8%AD%D8%B8%D8%A9-%D8%B3%D9%82%D9%88%D8%B7-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B2%D9%84-%D9%81%D9%8A-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D8%AA%D9%83%D8%B3%D8%A7%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
+    "source": "Masrawy"
    },
    {
     "title": "تحطم طائرة صغيرة واشتعال النيران فيها بعد اصطدامها بمنزل بولاية تكساس الأمريكية",
     "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=03122026&id=c581d57b-8901-4d4c-96c1-d5893044fd0a",
     "source": "بوابة الشروق"
-   },
-   {
-    "title": "سقوط طائرة خفيفة على منزل واندلاع حريق في ولاية تكساس الأمريكية",
-    "url": "https://www.albawabhnews.com/5443712",
-    "source": "البوابة نيوز"
    }
   ],
   "status": "needs_draft",
-  "brief": "أمريكا.. تحطم طائرة صغيرة إثر اصطدامها بمنزل في تكساس"
+  "brief": "مصرع شخصين إثر تحطم طائرة بولاية تكساس"
  },
  {
-  "title": "دوري أبطال إفريقيا",
+  "title": "حسني عبد ربه",
   "traffic": "100+",
-  "score": 177.1,
-  "published": "2026-12-03T07:20:00-08:00",
+  "score": 181.3,
+  "published": "2026-12-04T01:40:00-08:00",
   "news": [
    {
-    "title": "الزمالك بالزي الأبيض أمام مولودية الجزائر في دوري أبطال أفريقيا",
-    "url": "https://www.youm7.com/story/2026/12/3/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A8%D8%A7%D9%84%D8%B2%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D9%88%D9%84%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/7642117",
+    "title": "تحركات استثمارية جديدة.. وزير الرياضة يبحث مع تركي آل الشيخ مستقبل التعاون الرياضي",
+    "url": "https://www.yallakora.com/egyptian-league/3031/news/576272/%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D8%AA%D8%B1%D9%83%D9%8A-%D8%A2%D9%84-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A",
+    "source": "يلاكورة"
+   },
+   {
+    "title": "حسني عبد ربه يفجر مفاجأة بشأن استثمار آل الشيخ في الإسماعيلي",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D8%B3%D9%86%D9%8A-%D8%B9%D8%A8%D8%AF-%D8%B1%D8%A8%D9%87-%D9%8A%D9%81%D8%AC%D8%B1-%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D8%A8%D8%B4%D8%A7%D9%94%D9%86-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%93%D9%84-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A/blt8c4bdd07ec317522",
+    "source": "Kooora"
+   },
+   {
+    "title": "جوهر نبيل يلتقي بـ تركي آل الشيخ لبحث فرص الاستثمار الرياضي",
+    "url": "https://www.filgoal.com/articles/543227",
+    "source": "FilGoal"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "تحركات استثمارية جديدة.. وزير الرياضة يبحث مع تركي آل الشيخ مستقبل التعاون الرياضي"
+ },
+ {
+  "title": "إيرلينغ هالاند",
+  "traffic": "100+",
+  "score": 172.8,
+  "published": "2026-12-04T01:00:00-08:00",
+  "news": [
+   {
+    "title": "هالاند يكتب التاريخ مع مانشستر سيتي.. وأغويرو آخر العقبات",
+    "url": "https://www.skynewsarabia.com/sport/1908710-%D9%87%D8%A7%D9%84%D8%A7%D9%86%D8%AF-%D9%8A%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%88%D8%A3%D8%BA%D9%88%D9%8A%D8%B1%D9%88-%D8%A2%D8%AE%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A8%D8%A7%D8%AA",
+    "source": "سكاي نيوز عربية"
+   },
+   {
+    "title": "بطولة إنكلترا: سيتي يصحح مساره وفوزان متأخران لتشلسي وليفربول",
+    "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261202-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A5%D9%86%D9%83%D9%84%D8%AA%D8%B1%D8%A7-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D8%B5%D8%AD%D8%AD-%D9%85%D8%B3%D8%A7%D8%B1%D9%87-%D9%88%D9%81%D9%88%D8%B2%D8%A7%D9%86-%D9%85%D8%AA%D8%A3%D8%AE%D8%B1%D8%A7%D9%86-%D9%84%D8%AA%D8%B4%D9%84%D8%B3%D9%8A-%D9%88%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84",
+    "source": "مونت كارلو الدولية"
+   },
+   {
+    "title": "هالاند يزين قائمة أفضل 10 هدافين أجانب في البريميرليج.. ومحمد صلاح يتصدر",
+    "url": "https://www.youm7.com/story/2026/12/4/%D9%87%D8%A7%D9%84%D8%A7%D9%86%D8%AF-%D9%8A%D8%B2%D9%8A%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A3%D9%81%D8%B6%D9%84-10-%D9%87%D8%AF%D8%A7%D9%81%D9%8A%D9%86-%D8%A3%D8%AC%D8%A7%D9%86%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1%D9%84%D9%8A%D8%AC-%D9%88%D9%85%D8%AD%D9%85%D8%AF/7641342",
+    "source": "اليوم السابع"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "هالاند يكتب التاريخ مع مانشستر سيتي.. وأغويرو آخر العقبات"
+ },
+ {
+  "title": "ديان ستانكوفيتش",
+  "traffic": "100+",
+  "score": 170.8,
+  "published": "2026-12-04T00:50:00-08:00",
+  "news": [
+   {
+    "title": "\"كاريزما وصدامات وشخصية بطل\" ..هل وجد الأهلي نسخة جديدة من جوزيه؟.. 7 أوجه تشابه مع ستانكوفيتش",
+    "url": "https://www.yallakora.com/egyptian-league/3031/news/576278/-%D9%83%D8%A7%D8%B1%D9%8A%D8%B2%D9%85%D8%A7-%D9%88%D8%B5%D8%AF%D8%A7%D9%85%D8%A7%D8%AA-%D9%88%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D8%A8%D8%B7%D9%84-%D9%87%D9%84-%D9%88%D8%AC%D8%AF-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%86%D8%B3%D8%AE%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D9%86-%D8%AC%D9%88%D8%B2%D9%8A%D9%87-7-%D8%A3%D9%88%D8%AC%D9%87-%D8%AA%D8%B4%D8%A7%D8%A8%D9%87-%D9%85%D8%B9-%D8%B3%D8%AA%D8%A7%D9%86%D9%83%D9%88%D9%81%D9%8A%D8%AA%D8%B4",
+    "source": "يلاكورة"
+   },
+   {
+    "title": "100 ألف يورو شهرياً.. تقارير تكشف موقف ستانكوفيتش من تدريب الأهلى",
+    "url": "https://www.youm7.com/story/2026/12/4/100-%D8%A3%D9%84%D9%81-%D9%8A%D9%88%D8%B1%D9%88-%D8%B4%D9%87%D8%B1%D9%8A%D8%A7%D9%8B-%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%88%D9%82%D9%81-%D8%B3%D8%AA%D8%A7%D9%86%D9%83%D9%88%D9%81%D9%8A%D8%AA%D8%B4-%D9%85%D9%86-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8/7642677",
     "source": "اليوم السابع"
    },
    {
-    "title": "عمر جابر: الجيل الحالي محظوظ بالتواجد في الزمالك",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=03122026&id=1a6ba549-0e5c-415c-9a8f-d13a62371521",
-    "source": "بوابة الشروق"
-   },
-   {
-    "title": "مدرب مولودية الجزائر يتحدث عن كيفية إيقاف قوة الزمالك: جاهزون للتحدي",
-    "url": "https://www.masrawy.com/sports/sports_news/details/2026/12/3/3088526/%D9%85%D8%AF%D8%B1%D8%A8-%D9%85%D9%88%D9%84%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%AC%D8%A7%D9%87%D8%B2%D9%88%D9%86-%D9%84%D9%84%D8%AA%D8%AD%D8%AF%D9%8A-",
-    "source": "Masrawy"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "الزمالك بالزي الأبيض أمام مولودية الجزائر في دوري أبطال أفريقيا"
- },
- {
-  "title": "قوات الدعم السريع",
-  "traffic": "100+",
-  "score": 175.0,
-  "published": "2026-12-03T07:10:00-08:00",
-  "news": [
-   {
-    "title": "اقتحام مسلح لسجن زالنجي بدارفور وفرار أكثر من 50 معتقلا",
-    "url": "https://www.alarabiya.net/arab-and-world/sudan/2026/11/29/%D8%A7%D9%82%D8%AA%D8%AD%D8%A7%D9%85-%D9%85%D8%B3%D9%84%D8%AD-%D9%84%D8%B3%D8%AC%D9%86-%D8%B2%D8%A7%D9%84%D9%86%D8%AC%D9%8A-%D8%A8%D8%AF%D8%A7%D8%B1%D9%81%D9%88%D8%B1-%D9%88%D9%81%D8%B1%D8%A7%D8%B1-%D8%A7%D9%83%D8%AB%D8%B1-%D9%85%D9%86-50-%D9%85%D8%B9%D8%AA%D9%82%D9%84%D8%A7",
+    "title": "أول مدرب لصلاح في إيطاليا يتصدر قائمة المرشحين لقيادة الأهلي",
+    "url": "https://www.alarabiya.net/sport/2026/12/01/%D8%A7%D9%88%D9%84-%D9%85%D8%AF%D8%B1%D8%A8-%D9%84%D8%B5%D9%84%D8%A7%D8%AD-%D9%81%D9%8A-%D8%A7%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%B4%D8%AD%D9%8A%D9%86-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A",
     "source": "العربية"
-   },
-   {
-    "title": "«الدعم السريع» تستدعي أسر سجناء فارين وسط استنفار أمني",
-    "url": "https://sudantribune.net/article/321918",
-    "source": "سودان تربيون"
-   },
-   {
-    "title": "فرار 25 سجيناً يشعل استنفاراً أمنياً في زالنجي ويقود لاستدعاء زوجات وأشقاء الهاربين",
-    "url": "https://www.sudanakhbar.com/1883658",
-    "source": "اخبار السودان"
    }
   ],
   "status": "needs_draft",
-  "brief": "اقتحام مسلح لسجن زالنجي بدارفور وفرار أكثر من 50 معتقلا"
+  "brief": "\"كاريزما وصدامات وشخصية بطل\" ..هل وجد الأهلي نسخة جديدة من جوزيه؟.. 7 أوجه تشابه مع ستانكوفيتش"
  }
 ]
