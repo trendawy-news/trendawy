@@ -1,9 +1,9 @@
 [
  {
-  "title": "الطقس غدًا",
-  "traffic": "50000+",
-  "score": 99279.9,
-  "published": "2026-12-04T10:50:00-08:00",
+  "title": "الطقس",
+  "traffic": "200000+",
+  "score": 345893.2,
+  "published": "2026-12-04T21:00:00-08:00",
   "news": [
    {
     "title": "أمطار غزيرة تضرب مصر.. وتحذيرات من أعمدة الإنارة",
@@ -11,240 +11,228 @@
     "source": "العربية"
    },
    {
-    "title": "الأرصاد تحذر من أمطار على هذه المناطق وتناشد الابتعاد عن أعمدة الإنارة",
-    "url": "https://www.youm7.com/story/2026/12/4/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%87%D8%B0%D9%87-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%88%D8%AA%D9%86%D8%A7%D8%B4%D8%AF-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%B9%D8%A7%D8%AF-%D8%B9%D9%86/7642858",
+    "title": "الطقس غدا.. أمطار متفاوتة الشدة تمتد للقاهرة وانخفاض الحرارة والصغرى 12",
+    "url": "https://www.youm7.com/story/2026/12/4/%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%BA%D8%AF%D8%A7-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA%D8%A9-%D8%A7%D9%84%D8%B4%D8%AF%D8%A9-%D8%AA%D9%85%D8%AA%D8%AF-%D9%84%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%88%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89/7643267",
     "source": "اليوم السابع"
    },
    {
-    "title": "هل تصل الأمطار إلى القاهرة غدًا السبت؟.. الأرصاد تحذر من تقلبات الطقس في الـ 5 أيام المقبلة",
-    "url": "https://www.almasryalyoum.com/news/details/4428801",
+    "title": "الأرصاد تحذر من أمطار رعدية واضطراب الملاحة البحرية اليوم السبت",
+    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/5/3089191/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA",
+    "source": "Masrawy"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "أمطار غزيرة تضرب مصر.. وتحذيرات من أعمدة الإنارة"
+ },
+ {
+  "title": "موت",
+  "traffic": "1000+",
+  "score": 1860.2,
+  "published": "2026-12-04T22:00:00-08:00",
+  "news": [
+   {
+    "title": "فيديو | رجل إطفاء في كازاخستان يسير وسط النيران ويتمكن من إنقاذ شخص وإجلاء 10 آخرين بينهم أطفال",
+    "url": "https://hathalyoum.net/articles/4276061",
+    "source": "هذا اليوم"
+   },
+   {
+    "title": "عاجل: إطفائي يواجه الموت وسط النيران في أستانا.. تفاصيل لحظات النجاة الدرامية",
+    "url": "https://turkey-breaking.com/news/2026/12/04/%D8%A5%D8%B7%D9%81%D8%A7%D8%A6%D9%8A-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D8%A7%D9%84%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%A3%D8%B3%D8%AA%D8%A7%D9%86%D8%A7/",
+    "source": "تركيا عاجل"
+   },
+   {
+    "title": "الصين.. حريق شاحنة داخل نفق يقتل 26 شخصا",
+    "url": "https://www.youm7.com/story/2026/12/5/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AD%D8%B1%D9%8A%D9%82-%D8%B4%D8%A7%D8%AD%D9%86%D8%A9-%D8%AF%D8%A7%D8%AE%D9%84-%D9%86%D9%81%D9%82-%D9%8A%D9%82%D8%AA%D9%84-26-%D8%B4%D8%AE%D8%B5%D8%A7/7643413",
+    "source": "اليوم السابع"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "فيديو | رجل إطفاء في كازاخستان يسير وسط النيران ويتمكن من إنقاذ شخص وإجلاء 10 آخرين بينهم أطفال"
+ },
+ {
+  "title": "2026",
+  "traffic": "1000+",
+  "score": 1860.2,
+  "published": "2026-12-04T22:00:00-08:00",
+  "news": [
+   {
+    "title": "بورصة أسعار الدواجن البيضاء والبلدى بالأقصر.. اليوم الجمعة 4 ديسمبر 2026",
+    "url": "https://www.youm7.com/story/2026/12/4/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%89-%D8%A8%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-4-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1/7642981",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "4 ديسمبر 2026.. أسعار الدواجن والبيض في بورصة الدواجن اليوم",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=04122026&id=06cfcb6d-255a-4d7c-9927-815959de5374",
+    "source": "بوابة الشروق"
+   },
+   {
+    "title": "سعر الفراخ البيضاء والساسو وطبق البيض في أسواق الشرقية اليوم السبت 5 ديسمبر 2026",
+    "url": "https://www.almasryalyoum.com/news/details/4429108",
     "source": "المصري اليوم"
    }
   ]
  },
  {
-  "title": "البايرن ضد بادربورن",
-  "traffic": "1000+",
-  "score": 1959.2,
-  "published": "2026-12-04T10:40:00-08:00",
+  "title": "خبز",
+  "traffic": "500+",
+  "score": 885.5,
+  "published": "2026-12-04T21:20:00-08:00",
   "news": [
    {
-    "title": "بايرن ميونخ ضد بادربورن",
-    "url": "https://m.youm7.com/Tags/Index?id=3678565&tag=%D8%A8%D8%A7%D9%8A%D8%B1%D9%86-%D9%85%D9%8A%D9%88%D9%86%D8%AE-%D8%B6%D8%AF-%D8%A8%D8%A7%D8%AF%D8%B1%D8%A8%D9%88%D8%B1%D9%86",
+    "title": "«إنستاباي» يدخل منظومة الخبز المدعم.. قرارات جديدة وتحذيرات من شعبة المخابز لضمان وصول العيش لمستحقيه",
+    "url": "https://www.almasryalyoum.com/news/details/4429037",
+    "source": "المصري اليوم"
+   },
+   {
+    "title": "الشعبة العامة للمخابز: إيقاف أي مخبز يثبت تلاعبه في صرف حصة الدقيق عبر «إنستاباي»",
+    "url": "https://almalnews.com/2151598/%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D9%85%D8%AE%D8%A7%D8%A8%D8%B2-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%A3%D9%8A-%D9%85%D8%AE%D8%A8%D8%B2-%D9%8A%D8%AB%D8%A8%D8%AA/",
+    "source": "جريدة المال"
+   },
+   {
+    "title": "شعبة المخابز: صرف حصص الدقيق عبر إنستاباي وإيقاف أي مخبز يثبت تلاعبه فوراً",
+    "url": "https://twaslnews1.twaslnews.com/8852598/",
+    "source": "شبكة تواصل الإخبارية"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "«إنستاباي» يدخل منظومة الخبز المدعم.. قرارات جديدة وتحذيرات من شعبة المخابز لضمان وصول العيش لمستحقيه"
+ },
+ {
+  "title": "رغيف",
+  "traffic": "200+",
+  "score": 397.1,
+  "published": "2026-12-04T22:50:00-08:00",
+  "news": [
+   {
+    "title": "مصر تختبر «الدعم النقدي» وسط غموض حول قيمته",
+    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5349142-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AE%D8%AA%D8%A8%D8%B1-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A-%D9%88%D8%B3%D8%B7-%D8%BA%D9%85%D9%88%D8%B6-%D8%AD%D9%88%D9%84-%D9%82%D9%8A%D9%85%D8%AA%D9%87",
+    "source": "الشرق الأوسط"
+   },
+   {
+    "title": "أنواع السلع المطروحة بعد التحول من الدعم العينى إلى نقدى.. تفاصيل",
+    "url": "https://www.youm7.com/story/2026/12/4/%D8%A3%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D9%84%D8%B9-%D8%A7%D9%84%D9%85%D8%B7%D8%B1%D9%88%D8%AD%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%89-%D8%A5%D9%84%D9%89-%D9%86%D9%82%D8%AF%D9%89/7642494",
     "source": "اليوم السابع"
    },
    {
-    "title": "صراع خماسي مشتعل على صدارة الدوري الألماني",
-    "url": "https://www.albayan.ae/sports/international-stadiums/1569569",
-    "source": "البيان"
-   },
-   {
-    "title": "كومباني يكشف قائد بايرن أمام بادربورن في ظل غياب نوير وكيميتش وكين",
-    "url": "https://www.filgoal.com/articles/543168/%D9%83%D9%88%D9%85%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D9%82%D8%A7%D8%A6%D8%AF-%D8%A8%D8%A7%D9%8A%D8%B1%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D8%A7%D8%AF%D8%B1%D8%A8%D9%88%D8%B1%D9%86-%D9%81%D9%8A-%D8%B8%D9%84-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%86%D9%88%D9%8A%D8%B1-%D9%88%D9%83%D9%8A%D9%85%D9%8A%D8%AA%D8%B4-%D9%88%D9%83%D9%8A%D9%86",
-    "source": "FilGoal"
+    "title": "بداية من الشهر المقبل.. رسميًا التموين تبدأ تطبيق الدعم النقدي بدلًا من العيني وتكشف التفاصيل الكاملة",
+    "url": "https://www.almasryalyoum.com/news/details/4429048",
+    "source": "المصري اليوم"
    }
   ],
   "status": "needs_draft",
-  "brief": "بايرن ميونخ ضد بادربورن"
+  "brief": "مصر تختبر «الدعم النقدي» وسط غموض حول قيمته"
  },
  {
-  "title": "bayern vs paderborn",
-  "traffic": "1000+",
-  "score": 1959.2,
-  "published": "2026-12-04T10:40:00-08:00",
+  "title": "قانون التأمين",
+  "traffic": "200+",
+  "score": 354.2,
+  "published": "2026-12-04T21:20:00-08:00",
   "news": [
    {
-    "title": "Wer überträgt FC Bayern München gegen SC Paderborn heute live im TV und Stream?",
-    "url": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-sc-paderborn-heute-live-im-tv-und-stream-1276991/artikel",
-    "source": "Kicker"
+    "title": "قانون التأمينات يحدد آلية سداد 238.55 مليار جنيه قسطا سنويا من الخزانة العامة",
+    "url": "https://www.youm7.com/story/2026/12/5/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D8%A7%D8%AA-%D9%8A%D8%AD%D8%AF%D8%AF-%D8%A2%D9%84%D9%8A%D8%A9-%D8%B3%D8%AF%D8%A7%D8%AF-238-55-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D9%82%D8%B3%D8%B7%D8%A7/7642545",
+    "source": "اليوم السابع"
    },
    {
-    "title": "Bundesliga live: Kommt Bayern gegen Paderborn wieder in die Spur?",
-    "url": "https://www.express.de/sport/fussball/bundesliga-live-alle-spiele-des-12-spieltags-im-liveticker-1091029",
-    "source": "Express"
-   },
-   {
-    "title": "FC Bayern - SC Paderborn live: Ulreich muss im Tor ran – Bayern mit nur 13 Profis im Kader",
-    "url": "https://www.welt.de/sport/fussball/bundesliga/article6b12e46bd08af517bfabe15f/fc-bayern-sc-paderborn-live-ulreich-muss-im-tor-ran-bayern-mit-nur-13-profis-im-kader.html",
-    "source": "WELT"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Wer überträgt FC Bayern München gegen SC Paderborn heute live im TV und Stream?"
- },
- {
-  "title": "مادلين طبر",
-  "traffic": "500+",
-  "score": 1006.3,
-  "published": "2026-12-04T11:00:00-08:00",
-  "news": [
-   {
-    "title": "مادلين طبر تكشف سر غياب عادل إمام.. وحقيقة \"الإفراج عنه\"",
-    "url": "https://www.alarabiya.net/culture-and-art/2026/12/04/%D9%85%D8%A7%D8%AF%D9%84%D9%8A%D9%86-%D8%B7%D8%A8%D8%B1-%D8%AA%D9%88%D8%B6%D8%AD-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%AF%D9%88%D8%B1-%D8%A7%D8%A8%D9%86%D8%A7%D8%A1-%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%85%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D8%A8%D8%AA%D8%B9%D8%A7%D8%AF%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D8%A7%D8%B6%D9%88%D8%A7%D8%A1-",
-    "source": "العربية"
-   },
-   {
-    "title": "حقيقة منع أبناء عادل إمام من ظهوره الإعلامي",
-    "url": "https://twaslnews1.twaslnews.com/8808445/",
+    "title": "238.55 مليار جنيه في القسط الأول.. تفاصيل الزيادات السنوية والتزامات الدولة للتأمينات",
+    "url": "https://twaslnews1.twaslnews.com/8872062/",
     "source": "شبكة تواصل الإخبارية"
    },
    {
-    "title": "بعدما أثارت الجدل… توضيح من فنانة لبنانيّة يتعلّق بعادل إمام",
-    "url": "https://www.akhbaralyawm.com/news/597228/%D8%A8%D8%B9%D8%AF%D9%85%D8%A7-%D8%A3%D8%AB%D8%A7%D8%B1%D8%AA-%D8%A7%D9%84%D8%AC%D8%AF%D9%84%E2%80%A6-%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D9%85%D9%86-%D9%81%D9%86%D8%A7%D9%86%D8%A9-%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D9%91%D8%A9-%D9%8A%D8%AA%D8%B9%D9%84%D9%91%D9%82-%D8%A8%D8%B9%D8%A7%D8%AF%D9%84-%D8%A5%D9%85%D8%A7%D9%85",
-    "source": "https://www.akhbaralyawm.com/"
+    "title": "متى يُحرم المؤمن عليه من تعويض الإصابة؟ قانون التأمينات يوضح الحالات والاستثناءات",
+    "url": "https://twaslnews1.twaslnews.com/8873544/",
+    "source": "شبكة تواصل الإخبارية"
    }
   ],
   "status": "needs_draft",
-  "brief": "مادلين طبر تكشف سر غياب عادل إمام.. وحقيقة \"الإفراج عنه\""
+  "brief": "قانون التأمينات يحدد آلية سداد 238.55 مليار جنيه قسطا سنويا من الخزانة العامة"
  },
  {
-  "title": "كهرباء",
-  "traffic": "500+",
-  "score": 954.3,
-  "published": "2026-12-04T10:20:00-08:00",
-  "news": [
-   {
-    "title": "كواليس اصطدام سيارة مواد بترولية بمحول كهرباء أثناء الرجوع للخلف في الأقصر",
-    "url": "https://www.masrawy.com/news/news_cases/details/2026/12/4/3089089/%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D9%85%D9%88%D8%A7%D8%AF-%D8%A8%D8%AA%D8%B1%D9%88%D9%84%D9%8A%D8%A9-%D8%A8%D9%85%D8%AD%D9%88%D9%84-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%B1%D8%AC%D9%88%D8%B9-%D9%84%D9%84%D8%AE%D9%84%D9%81-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1",
-    "source": "Masrawy"
-   },
-   {
-    "title": "كاد يتسبب في كارثة.. ضبط سائق شاحنة مواد بترولية اصطدم بمحول كهرباء في الأقصر",
-    "url": "https://www.almasryalyoum.com/news/details/4428820",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "ضبط سائق سيارة نقل مواد بترولية بعد اصطدامه بمحول كهرباء في الأقصر",
-    "url": "https://www.elbalad.news/7205263",
-    "source": "صدى البلد"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "كواليس اصطدام سيارة مواد بترولية بمحول كهرباء أثناء الرجوع للخلف في الأقصر"
- },
- {
-  "title": "الاتحاد الإفريقي لكرة القدم",
-  "traffic": "500+",
-  "score": 918.6,
-  "published": "2026-12-04T09:50:00-08:00",
-  "news": [
-   {
-    "title": "اختلالات خطيرة.. تحرك رسمي من الاتحاد السنغالي بشأن جوائز كاف 2026",
-    "url": "https://www.yallakora.com/friendly-matches-nations/2438/news/576338/%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%84%D8%A7%D8%AA-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9-%D8%AA%D8%AD%D8%B1%D9%83-%D8%B1%D8%B3%D9%85%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84%D9%8A-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D9%83%D8%A7%D9%81-2026",
-    "source": "يلاكورة"
-   },
-   {
-    "title": "تصعيد سنغالي رسمي ضد «كاف» بعد أحداث جوائز الأفضل في إفريقيا 2026",
-    "url": "https://www.almasryalyoum.com/news/details/4428609",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "محمد شبانة: \"كاف\" حرم حسام حسن من جائزة أفضل مدرب .. وإنفانتينو يستغل الحفل في الانتخابات",
-    "url": "https://www.elbalad.news/7203699",
-    "source": "صدى البلد"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "اختلالات خطيرة.. تحرك رسمي من الاتحاد السنغالي بشأن جوائز كاف 2026"
- },
- {
-  "title": "كريستيانو رونالدو",
+  "title": "تعطيل الدراسة غدا",
   "traffic": "200+",
-  "score": 402.5,
-  "published": "2026-12-04T11:00:00-08:00",
+  "score": 354.2,
+  "published": "2026-12-04T21:20:00-08:00",
   "news": [
    {
-    "title": "الكشف عن أطول تمثال لكريستيانو رونالدو في العالم",
-    "url": "https://www.yallakora.com/ksa-league/3040/reels/575808/%D8%A7%D9%84%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%A3%D8%B7%D9%88%D9%84-%D8%AA%D9%85%D8%AB%D8%A7%D9%84-%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
-    "source": "يلاكورة"
-   },
-   {
-    "title": "تكريم صيني يتجاوز ما فعلته البرتغال.. رونالدو وميسي في مقارنة جديدة",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AA%D9%83%D8%B1%D9%8A%D9%85-%D8%B5%D9%8A%D9%86%D9%8A-%D9%8A%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%85%D8%A7-%D9%81%D8%B9%D9%84%D8%AA%D9%87-%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84--%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%88%D9%85%D9%8A%D8%B3%D9%8A-%D9%81%D9%8A-%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9/blt11f79e833abed105",
-    "source": "Kooora"
-   },
-   {
-    "title": "بارتفاع 7 أمتار.. الصين تخلّد كريستيانو رونالدو بمتحف وتمثال ضخم",
-    "url": "https://www.almashhad.com/article/218257510540304-sports/497305593900835-%D8%A8%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-7-%D8%A3%D9%85%D8%AA%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AE%D9%84%D8%AF-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A8%D9%85%D8%AA%D8%AD%D9%81-%D9%88%D8%AA%D9%85%D8%AB%D8%A7%D9%84-%D8%B6%D8%AE%D9%85/",
-    "source": "قناة ومنصة المشهد - أخبار العالم اليوم"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "الكشف عن أطول تمثال لكريستيانو رونالدو في العالم"
- },
- {
-  "title": "أحمد وصفي",
-  "traffic": "200+",
-  "score": 376.8,
-  "published": "2026-12-04T10:10:00-08:00",
-  "news": [
-   {
-    "title": "اللواء أحمد وصفي: تعرضت لـ7 محاولات اغتيال.. وحبارة بايع داعش بـ 10 ملايين دولار",
-    "url": "https://www.youm7.com/story/2026/12/4/%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1-%D8%A3%D8%AD%D9%85%D8%AF-%D9%88%D8%B5%D9%81%D9%8A-%D8%AA%D8%B9%D8%B1%D8%B6%D8%AA-%D9%84%D9%807-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%88%D8%AD%D8%A8%D8%A7%D8%B1%D8%A9-%D8%A8%D8%A7%D9%8A%D8%B9-%D8%AF%D8%A7%D8%B9%D8%B4/7643032",
+    "title": "محافظ كفر الشيخ يقرر تعطيل الدراسة غداً السبت.. لسوء الأحوال الجوية",
+    "url": "https://www.youm7.com/story/2026/12/4/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%BA%D8%AF%D8%A7%D9%8B-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D9%84%D8%B3%D9%88%D8%A1-%D8%A7%D9%84%D8%A3%D8%AD%D9%88%D8%A7%D9%84/7643313",
     "source": "اليوم السابع"
    },
    {
-    "title": "أحمد وصفي: طنطاوي أنقذ مصر من الحرب الأهلية.. وتهديدات الإخوان لم تربكنا",
-    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/4/3089035/%D8%A3%D8%AD%D9%85%D8%AF-%D9%88%D8%B5%D9%81%D9%8A-%D8%B7%D9%86%D8%B7%D8%A7%D9%88%D9%8A-%D8%A3%D9%86%D9%82%D8%B0-%D9%85%D8%B5%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A7%D9%86-%D9%84%D9%85-%D8%AA%D8%B1%D8%A8%D9%83%D9%86%D8%A7",
+    "title": "تعطيل الدراسة غدًا السبت بجميع مدارس ومعاهد البحيرة بسبب سوء الأحوال الجوية",
+    "url": "https://www.masrawy.com/news/news_regions/details/2026/12/4/3089085/%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%BA%D8%AF-%D8%A7-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D8%A8%D8%AC%D9%85%D9%8A%D8%B9-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B3%D9%88%D8%A1-%D8%A7%D9%84%D8%A3%D8%AD%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9",
     "source": "Masrawy"
    },
    {
-    "title": "أحمد وصفي يكشف إرث عائلته العسكري.. أكثر من 5 شهداء وثلاثة أجيال ارتبطت بالجيش",
-    "url": "https://www.almasryalyoum.com/news/details/4428779",
-    "source": "المصري اليوم"
+    "title": "جامعة الإسكندرية تعطل الدراسة الحضورية غدًا بالكليات والمعاهد.. واستمرار المحاضرات أونلاين",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=04122026&id=711cbd93-6a0b-4dc9-99e7-235e64aa05c8",
+    "source": "بوابة الشروق"
    }
-  ],
-  "status": "needs_draft",
-  "brief": "اللواء أحمد وصفي: تعرضت لـ7 محاولات اغتيال.. وحبارة بايع داعش بـ 10 ملايين دولار"
+  ]
  },
  {
-  "title": "ترتيب الدوري السعودي",
+  "title": "pogoda",
   "traffic": "100+",
-  "score": 201.3,
-  "published": "2026-12-04T11:00:00-08:00",
+  "score": 183.7,
+  "published": "2026-12-04T21:50:00-08:00",
   "news": [
    {
-    "title": "تغطية حية مباشر لمباراة فريقي الأهلي و الفيصلي في بطولة الدوري السعودي للمحترفين - الأسبوع 14",
-    "url": "https://www.filgoal.com/matches/380368",
-    "source": "FilGoal"
+    "title": "Gołoledź, gęsta mgła, ale też plusy na termometrach. Pogoda w piątek z wieloma zmianami",
+    "url": "https://wydarzenia.interia.pl/kraj/news-piatek-przyniesie-wyrazna-zmiane-w-pogodzie-dopiero-noc-na-m,nId,23583254",
+    "source": "Interia Wydarzenia"
    },
    {
-    "title": "اليوم.. انطلاق منافسات الجولة الـ14 من دوري المحترفين",
-    "url": "https://ajel.sa/sports/whrm4xd31",
-    "source": "صحيفة عاجل"
+    "title": "Jaka pogoda na pierwszą sobotę grudnia?",
+    "url": "https://codziennypoznan.pl/artykul/2026-12-05/jaka-pogoda-na-pierwsza-sobote-grudnia/",
+    "source": "Codzienny Poznań"
    },
    {
-    "title": "النصر والقادسية وجهاً لوجه بحثاً عن المنافسة.. الأهلي يقابل الفيصلي.. والخليج يستقبل الاتحاد",
-    "url": "https://www.al-jazirah.com/2026/20261204/sp3.htm",
-    "source": "جريدة الجزيرة"
+    "title": "Gołoledź i gęste mgły w regionie. Synoptycy zapowiadają trudny weekend",
+    "url": "https://radio.lublin.pl/2026/12/gololedz-i-geste-mgly-w-regionie-synoptycy-zapowiadaja-trudny-weekend/",
+    "source": "lublin.pl"
    }
   ],
   "status": "needs_draft",
-  "brief": "تغطية حية مباشر لمباراة فريقي الأهلي و الفيصلي في بطولة الدوري السعودي للمحترفين - الأسبوع 14"
+  "brief": "Gołoledź, gęsta mgła, ale też plusy na termometrach. Pogoda w piątek z wieloma zmianami"
  },
  {
-  "title": "جالاتا سراي",
+  "title": "college board",
   "traffic": "100+",
-  "score": 198.6,
-  "published": "2026-12-04T10:50:00-08:00",
+  "score": 175.0,
+  "published": "2026-12-04T21:10:00-08:00",
   "news": [
    {
-    "title": "\"صلاح يقول أنا هنا\".. معلق تركي يتحدث عن صراع جالاتا سراي وطرابزون والمقارنة مع أوسيمين",
-    "url": "https://www.yallakora.com/turkish-super-lig/3039/news/576364/-%D8%B5%D9%84%D8%A7%D8%AD-%D9%8A%D9%82%D9%88%D9%84-%D8%A3%D9%86%D8%A7-%D9%87%D9%86%D8%A7-%D9%85%D8%B9%D9%84%D9%82-%D8%AA%D8%B1%D9%83%D9%8A-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%B5%D8%B1%D8%A7%D8%B9-%D8%AC%D8%A7%D9%84%D8%A7%D8%AA%D8%A7-%D8%B3%D8%B1%D8%A7%D9%8A-%D9%88%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86-%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D9%85%D8%B9-%D8%A3%D9%88%D8%B3%D9%8A%D9%85%D9%8A%D9%86-",
-    "source": "يلاكورة"
+    "title": "College Board says hackers likely used AI to access student accounts",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+    "source": "NPR"
    },
    {
-    "title": "مباراة فريقي جالاتاسراي و تشايكور ريزه سبور في بطولة الدوري التركي - الأسبوع 14",
-    "url": "https://www.filgoal.com/matches/380380",
-    "source": "FilGoal"
+    "title": "Effects of College Board Hack Continue Into Dec. 1 Deadline",
+    "url": "https://www.insidehighered.com/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline",
+    "source": "Inside Higher Ed"
    },
    {
-    "title": "تشكيل جالاتا سراي أمام ريزة سبور في الدوري التركي",
-    "url": "https://www.vetogate.com/5784349",
-    "source": "فيتو"
+    "title": "Students taking SAT this week must update accounts after hack, College Board says",
+    "url": "https://www.washingtonpost.com/education/2026/11/30/students-taking-sat-this-week-must-update-accounts-after-hack-college-board-says/",
+    "source": "The Washington Post"
    }
   ],
   "status": "needs_draft",
-  "brief": "\"صلاح يقول أنا هنا\".. معلق تركي يتحدث عن صراع جالاتا سراي وطرابزون والمقارنة مع أوسيمين"
+  "brief": "College Board says hackers likely used AI to access student accounts"
+ },
+ {
+  "title": "meteo",
+  "traffic": "100+",
+  "score": 115.2,
+  "published": "2026-12-04T21:10:00-08:00",
+  "news": [
+   {
+    "title": "Météo à Fès et dans la région Fès-Meknès ce vendredi 4 décembre 2026 : froid et gelées sur les hauteurs",
+    "url": "https://inews.ma/news/8841456",
+    "source": "https://inews.ma/"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Météo à Fès et dans la région Fès-Meknès ce vendredi 4 décembre 2026 : froid et gelées sur les hauteurs"
  }
 ]
