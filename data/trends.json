@@ -1,106 +1,33 @@
 [
  {
-  "title": "الطقس",
-  "traffic": "200000+",
-  "score": 345893.2,
-  "published": "2026-12-04T21:00:00-08:00",
-  "news": [
-   {
-    "title": "أمطار غزيرة تضرب مصر.. وتحذيرات من أعمدة الإنارة",
-    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/04/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D8%A7%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%A7%D8%A8%D8%AA%D8%B9%D8%AF%D9%88%D8%A7-%D8%B9%D9%86-%D8%A7%D8%B9%D9%85%D8%AF%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%A7%D8%B1%D8%A9",
-    "source": "العربية"
-   },
-   {
-    "title": "الطقس غدا.. أمطار متفاوتة الشدة تمتد للقاهرة وانخفاض الحرارة والصغرى 12",
-    "url": "https://www.youm7.com/story/2026/12/4/%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%BA%D8%AF%D8%A7-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA%D8%A9-%D8%A7%D9%84%D8%B4%D8%AF%D8%A9-%D8%AA%D9%85%D8%AA%D8%AF-%D9%84%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%88%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89/7643267",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "الأرصاد تحذر من أمطار رعدية واضطراب الملاحة البحرية اليوم السبت",
-    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/5/3089191/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA",
-    "source": "Masrawy"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "أمطار غزيرة تضرب مصر.. وتحذيرات من أعمدة الإنارة"
- },
- {
   "title": "موت",
-  "traffic": "1000+",
-  "score": 1860.2,
+  "traffic": "2000+",
+  "score": 3231.5,
   "published": "2026-12-04T22:00:00-08:00",
   "news": [
    {
-    "title": "فيديو | رجل إطفاء في كازاخستان يسير وسط النيران ويتمكن من إنقاذ شخص وإجلاء 10 آخرين بينهم أطفال",
-    "url": "https://hathalyoum.net/articles/4276061",
-    "source": "هذا اليوم"
+    "title": "منخفضان جويان آخران.. الأمطار تغرق مخيمات النازحين بغزة",
+    "url": "https://www.skynewsarabia.com/middle-east/1909171-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7%D9%86-%D8%AC%D9%88%D9%8A%D8%A7%D9%86-%D8%A2%D8%AE%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D8%BA%D8%B1%D9%82-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D8%A8%D8%BA%D8%B2%D8%A9",
+    "source": "سكاي نيوز عربية"
    },
    {
-    "title": "عاجل: إطفائي يواجه الموت وسط النيران في أستانا.. تفاصيل لحظات النجاة الدرامية",
-    "url": "https://turkey-breaking.com/news/2026/12/04/%D8%A5%D8%B7%D9%81%D8%A7%D8%A6%D9%8A-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D8%A7%D9%84%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%A3%D8%B3%D8%AA%D8%A7%D9%86%D8%A7/",
-    "source": "تركيا عاجل"
+    "title": "مع المنخفض الجوي والأمطار الغزيرة بالمنطقة..وفاة طفل غزي في خان يونس",
+    "url": "https://www.bbc.com/arabic/bbc_arabic_radio/w1730vtlbnjphxz",
+    "source": "BBC"
    },
    {
-    "title": "الصين.. حريق شاحنة داخل نفق يقتل 26 شخصا",
-    "url": "https://www.youm7.com/story/2026/12/5/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AD%D8%B1%D9%8A%D9%82-%D8%B4%D8%A7%D8%AD%D9%86%D8%A9-%D8%AF%D8%A7%D8%AE%D9%84-%D9%86%D9%81%D9%82-%D9%8A%D9%82%D8%AA%D9%84-26-%D8%B4%D8%AE%D8%B5%D8%A7/7643413",
+    "title": "اللجنة المصرية تواصل اسناد أهالي غزة بتوزيع الدقيق.. فيديو",
+    "url": "https://www.youm7.com/story/2026/12/4/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D8%B3%D9%86%D8%A7%D8%AF-%D8%A7%D9%94%D9%87%D8%A7%D9%84%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%A8%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D9%82-%D9%81%D9%8A%D8%AF%D9%8A%D9%88/7642871",
     "source": "اليوم السابع"
    }
   ],
   "status": "needs_draft",
-  "brief": "فيديو | رجل إطفاء في كازاخستان يسير وسط النيران ويتمكن من إنقاذ شخص وإجلاء 10 آخرين بينهم أطفال"
- },
- {
-  "title": "2026",
-  "traffic": "1000+",
-  "score": 1860.2,
-  "published": "2026-12-04T22:00:00-08:00",
-  "news": [
-   {
-    "title": "بورصة أسعار الدواجن البيضاء والبلدى بالأقصر.. اليوم الجمعة 4 ديسمبر 2026",
-    "url": "https://www.youm7.com/story/2026/12/4/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%89-%D8%A8%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-4-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1/7642981",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "4 ديسمبر 2026.. أسعار الدواجن والبيض في بورصة الدواجن اليوم",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=04122026&id=06cfcb6d-255a-4d7c-9927-815959de5374",
-    "source": "بوابة الشروق"
-   },
-   {
-    "title": "سعر الفراخ البيضاء والساسو وطبق البيض في أسواق الشرقية اليوم السبت 5 ديسمبر 2026",
-    "url": "https://www.almasryalyoum.com/news/details/4429108",
-    "source": "المصري اليوم"
-   }
-  ]
- },
- {
-  "title": "خبز",
-  "traffic": "500+",
-  "score": 885.5,
-  "published": "2026-12-04T21:20:00-08:00",
-  "news": [
-   {
-    "title": "«إنستاباي» يدخل منظومة الخبز المدعم.. قرارات جديدة وتحذيرات من شعبة المخابز لضمان وصول العيش لمستحقيه",
-    "url": "https://www.almasryalyoum.com/news/details/4429037",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "الشعبة العامة للمخابز: إيقاف أي مخبز يثبت تلاعبه في صرف حصة الدقيق عبر «إنستاباي»",
-    "url": "https://almalnews.com/2151598/%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D9%85%D8%AE%D8%A7%D8%A8%D8%B2-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%A3%D9%8A-%D9%85%D8%AE%D8%A8%D8%B2-%D9%8A%D8%AB%D8%A8%D8%AA/",
-    "source": "جريدة المال"
-   },
-   {
-    "title": "شعبة المخابز: صرف حصص الدقيق عبر إنستاباي وإيقاف أي مخبز يثبت تلاعبه فوراً",
-    "url": "https://twaslnews1.twaslnews.com/8852598/",
-    "source": "شبكة تواصل الإخبارية"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "«إنستاباي» يدخل منظومة الخبز المدعم.. قرارات جديدة وتحذيرات من شعبة المخابز لضمان وصول العيش لمستحقيه"
+  "brief": "منخفضان جويان آخران.. الأمطار تغرق مخيمات النازحين بغزة"
  },
  {
   "title": "رغيف",
-  "traffic": "200+",
-  "score": 397.1,
+  "traffic": "1000+",
+  "score": 1709.3,
   "published": "2026-12-04T22:50:00-08:00",
   "news": [
    {
@@ -110,7 +37,7 @@
    },
    {
     "title": "أنواع السلع المطروحة بعد التحول من الدعم العينى إلى نقدى.. تفاصيل",
-    "url": "https://www.youm7.com/story/2026/12/4/%D8%A3%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D9%84%D8%B9-%D8%A7%D9%84%D9%85%D8%B7%D8%B1%D9%88%D8%AD%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%89-%D8%A5%D9%84%D9%89-%D9%86%D9%82%D8%AF%D9%89/7642494",
+    "url": "https://www.youm7.com/7642494",
     "source": "اليوم السابع"
    },
    {
@@ -123,9 +50,57 @@
   "brief": "مصر تختبر «الدعم النقدي» وسط غموض حول قيمته"
  },
  {
+  "title": "2026",
+  "traffic": "1000+",
+  "score": 1615.8,
+  "published": "2026-12-04T22:00:00-08:00",
+  "news": [
+   {
+    "title": "الفاو لـ\"القدس العربي\": قطاع غزة مدرج ضمن نداء الطوارئ لعام 2027",
+    "url": "https://www.alquds.co.uk/%D8%A7%D9%84%D9%81%D8%A7%D9%88-%D9%84%D9%80%D8%A7%D9%84%D9%82%D8%AF%D8%B3-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9-%D9%85%D8%AF%D8%B1%D8%AC-%D8%B6%D9%85/",
+    "source": "القدس العربي"
+   },
+   {
+    "title": "مباشر | الفاو: 33 ألف جنيه شهرياً تكلفة الغذاء الصحي لأسرة من 4 أفراد في مصر",
+    "url": "https://www.mubasher.info/news/21590828/%D8%A7%D9%84%D9%81%D8%A7%D9%88-33-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%B4%D9%87%D8%B1%D9%8A%D8%A7-%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A1-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A-%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D9%85%D9%86-4-%D8%A3%D9%81%D8%B1%D8%A7%D8%AF-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1",
+    "source": "Mubasher"
+   },
+   {
+    "title": "الفاو تحدد 4 أولويات للحكومات لتعزيز الأمن الغذائى وخفض تكلفة الغذاء الصحى",
+    "url": "https://www.youm7.com/story/2026/12/2/%D8%A7%D9%84%D9%81%D8%A7%D9%88-%D8%AA%D8%AD%D8%AF%D8%AF-4-%D8%A3%D9%88%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D9%84%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A7%D8%AA-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%89-%D9%88%D8%AE%D9%81%D8%B6-%D8%AA%D9%83%D9%84%D9%81%D8%A9/7641130",
+    "source": "اليوم السابع"
+   }
+  ]
+ },
+ {
+  "title": "خبز",
+  "traffic": "1000+",
+  "score": 1548.0,
+  "published": "2026-12-04T21:20:00-08:00",
+  "news": [
+   {
+    "title": "ضوابط وتحذيرات من شعبة المخابز بشأن استخدام «إنستاباي» في سداد حصص الدقيق المدعم",
+    "url": "https://www.almasryalyoum.com/news/details/4429037",
+    "source": "المصري اليوم"
+   },
+   {
+    "title": "الشعبة العامة للمخابز: إيقاف أي مخبز يثبت تلاعبه في صرف حصة الدقيق عبر «إنستاباي»",
+    "url": "https://almalnews.com/2151598/%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D9%85%D8%AE%D8%A7%D8%A8%D8%B2-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%A3%D9%8A-%D9%85%D8%AE%D8%A8%D8%B2-%D9%8A%D8%AB%D8%A8%D8%AA/",
+    "source": "جريدة المال"
+   },
+   {
+    "title": "«إنستاباي» يدخل منظومة الخبز المدعم.. قرارات جديدة وتحذيرات من شعبة المخابز لضمان وصول العيش لمستحقيه",
+    "url": "https://twaslnews1.twaslnews.com/8866683/",
+    "source": "شبكة تواصل الإخبارية"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "ضوابط وتحذيرات من شعبة المخابز بشأن استخدام «إنستاباي» في سداد حصص الدقيق المدعم"
+ },
+ {
   "title": "قانون التأمين",
-  "traffic": "200+",
-  "score": 354.2,
+  "traffic": "1000+",
+  "score": 1548.0,
   "published": "2026-12-04T21:20:00-08:00",
   "news": [
    {
@@ -150,12 +125,12 @@
  {
   "title": "تعطيل الدراسة غدا",
   "traffic": "200+",
-  "score": 354.2,
+  "score": 309.6,
   "published": "2026-12-04T21:20:00-08:00",
   "news": [
    {
-    "title": "محافظ كفر الشيخ يقرر تعطيل الدراسة غداً السبت.. لسوء الأحوال الجوية",
-    "url": "https://www.youm7.com/story/2026/12/4/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%BA%D8%AF%D8%A7%D9%8B-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D9%84%D8%B3%D9%88%D8%A1-%D8%A7%D9%84%D8%A3%D8%AD%D9%88%D8%A7%D9%84/7643313",
+    "title": "تعطيل الدراسة اليوم بكفر الشيخ لسوء الطقس واستمرار إعلان حالة الطوارئ.. فيديو",
+    "url": "https://www.youm7.com/story/2026/12/5/%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A8%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%84%D8%B3%D9%88%D8%A1-%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D9%88%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%AD%D8%A7%D9%84%D8%A9/7643575",
     "source": "اليوم السابع"
    },
    {
@@ -171,68 +146,98 @@
   ]
  },
  {
+  "title": "est",
+  "traffic": "100+",
+  "score": 195.9,
+  "published": "2026-12-05T00:40:00-08:00",
+  "news": [
+   {
+    "title": "Un homme tombe dans la Loire à Nantes, il est retrouvé en hypothermie",
+    "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/un-homme-tombe-dans-la-loire-a-nantes-il-est-retrouve-en-hypothermie-3461231.html",
+    "source": "France 3 Régions"
+   },
+   {
+    "title": "Nantes : un trentenaire repêché dans la Loire après une chute nocturne",
+    "url": "https://sevenradio.fr/2026/12/05/nantes-un-trentenaire-repeche-dans-la-loire-apres-une-chute-nocturne/",
+    "source": "Seven Radio"
+   },
+   {
+    "title": "Nantes : il tombe dans la Loire, un homme sorti de l'eau par les pompiers après être parvenu à s'accrocher à une bouée",
+    "url": "https://www.ici.fr/pays-de-la-loire/loire-atlantique-44/nantes/nantes-il-tombe-dans-la-loire-un-homme-sorti-de-l-eau-par-les-pompiers-apres-etre-parvenu-a-s-accrocher-a-une-bouee-8559679",
+    "source": "ici.fr"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Un homme tombe dans la Loire à Nantes, il est retrouvé en hypothermie"
+ },
+ {
+  "title": "غيرة",
+  "traffic": "100+",
+  "score": 186.0,
+  "published": "2026-12-05T00:00:00-08:00",
+  "news": [
+   {
+    "title": "5 أبراج تشعر بالغيرة الشديدة لكنها لا تعترف بها.. اعرف من يغير منك",
+    "url": "https://www.almasryalyoum.com/news/details/4428881",
+    "source": "المصري اليوم"
+   },
+   {
+    "title": "3 أبراج تتحول المنافسة لديها إلى ضغط نفسي.. متى يصبح الطموح عبئًا؟",
+    "url": "https://twaslnews1.twaslnews.com/8681596/",
+    "source": "شبكة تواصل الإخبارية"
+   },
+   {
+    "title": "الغيرة تأكل قلوبهم.. أكثر 5 أبراج تحقد على غيرها",
+    "url": "https://www.almasryalyoum.com/news/details/4428275",
+    "source": "المصري اليوم"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "5 أبراج تشعر بالغيرة الشديدة لكنها لا تعترف بها.. اعرف من يغير منك"
+ },
+ {
   "title": "pogoda",
   "traffic": "100+",
-  "score": 183.7,
+  "score": 159.8,
   "published": "2026-12-04T21:50:00-08:00",
   "news": [
+   {
+    "title": "Prognoza na 10 dni. To nie koniec zmian w pogodzie",
+    "url": "https://wiadomosci.wp.pl/trudne-warunki-w-calym-kraju-weekend-pod-znakiem-gololedzi-i-mgiel-7358013499554176v",
+    "source": "WP Wiadomości"
+   },
    {
     "title": "Gołoledź, gęsta mgła, ale też plusy na termometrach. Pogoda w piątek z wieloma zmianami",
     "url": "https://wydarzenia.interia.pl/kraj/news-piatek-przyniesie-wyrazna-zmiane-w-pogodzie-dopiero-noc-na-m,nId,23583254",
     "source": "Interia Wydarzenia"
    },
    {
-    "title": "Jaka pogoda na pierwszą sobotę grudnia?",
-    "url": "https://codziennypoznan.pl/artykul/2026-12-05/jaka-pogoda-na-pierwsza-sobote-grudnia/",
-    "source": "Codzienny Poznań"
-   },
-   {
-    "title": "Gołoledź i gęste mgły w regionie. Synoptycy zapowiadają trudny weekend",
-    "url": "https://radio.lublin.pl/2026/12/gololedz-i-geste-mgly-w-regionie-synoptycy-zapowiadaja-trudny-weekend/",
-    "source": "lublin.pl"
+    "title": "Synoptycy nie mają złudzeń. Trudny weekend dla kierowców",
+    "url": "https://radiogdansk.pl/wiadomosci/2026/12/05/synoptycy-nie-maja-zludzen-trudna-pogoda-dla-kierowcow/",
+    "source": "Radio Gdańsk"
    }
   ],
   "status": "needs_draft",
-  "brief": "Gołoledź, gęsta mgła, ale też plusy na termometrach. Pogoda w piątek z wieloma zmianami"
+  "brief": "Prognoza na 10 dni. To nie koniec zmian w pogodzie"
  },
  {
-  "title": "college board",
+  "title": "coloros",
   "traffic": "100+",
-  "score": 175.0,
-  "published": "2026-12-04T21:10:00-08:00",
+  "score": 143.4,
+  "published": "2026-12-04T23:00:00-08:00",
   "news": [
    {
-    "title": "College Board says hackers likely used AI to access student accounts",
-    "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-    "source": "NPR"
+    "title": "哪个品牌的手机系统最好？2026年流畅榜七连冠+3类人选购答案+FAQ",
+    "url": "https://www.sina.cn/gc/article/nkcaakw8217702.html",
+    "source": "新浪网"
    },
    {
-    "title": "Effects of College Board Hack Continue Into Dec. 1 Deadline",
-    "url": "https://www.insidehighered.com/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline",
-    "source": "Inside Higher Ed"
-   },
-   {
-    "title": "Students taking SAT this week must update accounts after hack, College Board says",
-    "url": "https://www.washingtonpost.com/education/2026/11/30/students-taking-sat-this-week-must-update-accounts-after-hack-college-board-says/",
-    "source": "The Washington Post"
+    "title": "哪个品牌的手机系统最好？2026年流畅榜七连冠背后，5类人选购答案+FAQ",
+    "url": "https://www.sina.cn/gc/article/nkcaakw8214696.html",
+    "source": "新浪网"
    }
   ],
   "status": "needs_draft",
-  "brief": "College Board says hackers likely used AI to access student accounts"
- },
- {
-  "title": "meteo",
-  "traffic": "100+",
-  "score": 115.2,
-  "published": "2026-12-04T21:10:00-08:00",
-  "news": [
-   {
-    "title": "Météo à Fès et dans la région Fès-Meknès ce vendredi 4 décembre 2026 : froid et gelées sur les hauteurs",
-    "url": "https://inews.ma/news/8841456",
-    "source": "https://inews.ma/"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Météo à Fès et dans la région Fès-Meknès ce vendredi 4 décembre 2026 : froid et gelées sur les hauteurs"
+  "brief": "哪个品牌的手机系统最好？2026年流畅榜七连冠+3类人选购答案+FAQ"
  }
 ]
