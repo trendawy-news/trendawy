@@ -1,158 +1,183 @@
 [
  {
-  "title": "رئيس",
+  "title": "خالد بن محمد بن زايد آل نهيان",
   "traffic": "1000+",
-  "score": 1883.9,
-  "published": "2026-12-08T04:10:00-08:00",
+  "score": 1907.6,
+  "published": "2026-12-08T06:20:00-08:00",
   "news": [
    {
-    "title": "فخامة الرئيس السيسى يهنئ رئيس فنلندا بمناسبة الاحتفال بذكرى يوم الاستقلال",
-    "url": "https://www.youm7.com/story/2026/12/8/%D9%81%D8%AE%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%89-%D9%8A%D9%87%D9%86%D8%A6-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84-%D8%A8%D8%B0%D9%83%D8%B1%D9%89-%D9%8A%D9%88%D9%85/7647550",
+    "title": "غوتيريس: هناك ضغوط على الموارد المائية مع التغير المناخي",
+    "url": "https://www.skynewsarabia.com/video/1909787-%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B3-%D8%B6%D8%BA%D9%88%D8%B7-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE%D9%8A",
+    "source": "سكاي نيوز عربية"
+   },
+   {
+    "title": "غوتيريش يحذّر من تفاقم الضغوط على موارد المياه بفعل الذكاء الاصطناعي",
+    "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261208-%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B4-%D9%8A%D8%AD%D8%B0%D9%91%D8%B1-%D9%85%D9%86-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%B6%D8%BA%D9%88%D8%B7-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D8%A8%D9%81%D8%B9%D9%84-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+    "source": "مونت كارلو الدولية"
+   },
+   {
+    "title": "(وسائط متعددة) انطلاق مؤتمر الأمم المتحدة للمياه 2026 في أبوظبي بمشاركة دولية واسعة",
+    "url": "http://arabic.news.cn/20261208/308c1212acd54afd87a5252000f4ad3e/c.html",
+    "source": "新华网"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "غوتيريس: هناك ضغوط على الموارد المائية مع التغير المناخي"
+ },
+ {
+  "title": "طلائع الجيش ضد وادي دجلة",
+  "traffic": "500+",
+  "score": 992.3,
+  "published": "2026-12-08T06:50:00-08:00",
+  "news": [
+   {
+    "title": "5 تساؤلات عن مراكز الصراع في الدوري قبل انطلاق الجولة العاشرة",
+    "url": "https://www.youm7.com/story/2026/12/8/5-%D8%AA%D8%B3%D8%A7%D8%A4%D9%84%D8%A7%D8%AA-%D8%B9%D9%86-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D8%B5%D8%B1%D8%A7%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D9%82%D8%A8%D9%84-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9/7646308",
     "source": "اليوم السابع"
    },
    {
-    "title": "رئيس مجلس الوزراء يهنئ نظيره الفنلندي",
-    "url": "https://al-sharq.com/article/06/12/2026/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D9%87%D9%86%D8%A6-%D9%86%D8%B8%D9%8A%D8%B1%D9%87-%D8%A7%D9%84%D9%81%D9%86%D9%84%D9%86%D8%AF%D9%8A-2",
-    "source": "جريدة الشرق"
-   },
-   {
-    "title": "رئيس الدولة ونائباه يهنئون رئيس فنلندا بذكرى استقلال بلاده",
-    "url": "https://www.alkhaleej.ae/2026-12-06/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D9%86%D8%A7%D8%A6%D8%A8%D8%A7%D9%87-%D9%8A%D9%87%D9%86%D8%A6%D9%88%D9%86-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D8%A8%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%84%D8%A7%D8%AF%D9%87",
-    "source": "صحيفة الخليج"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "فخامة الرئيس السيسى يهنئ رئيس فنلندا بمناسبة الاحتفال بذكرى يوم الاستقلال"
- },
- {
-  "title": "كريستيان غروس",
-  "traffic": "500+",
-  "score": 790.6,
-  "published": "2026-12-08T01:40:00-08:00",
-  "news": [
-   {
-    "title": "غرامة سويسرية.. يلا كورة يكشف سبب إيقاف قيد الزمالك من فيفا",
-    "url": "https://www.yallakora.com/egyptian-league/3031/news/576954/%D8%BA%D8%B1%D8%A7%D9%85%D8%A9-%D8%B3%D9%88%D9%8A%D8%B3%D8%B1%D9%8A%D8%A9-%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%A8%D8%A8-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D9%82%D9%8A%D8%AF-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%85%D9%86-%D9%81%D9%8A%D9%81%D8%A7",
+    "title": "بالمواعيد.. جدول مباريات الجولة العاشرة من الدوري المصري",
+    "url": "https://www.yallakora.com/egyptian-league/3031/news/576822/%D8%A8%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
     "source": "يلاكورة"
    },
    {
-    "title": "مصدر يفجر مفاجأة بشأن المتسبب في إيقاف القيد الجديد للزمالك",
-    "url": "https://www.masrawy.com/sports/sports_news/details/2026/12/8/3090794/%D9%85%D8%B5%D8%AF%D8%B1-%D9%8A%D9%81%D8%AC%D8%B1-%D9%85%D9%81%D8%A7%D8%AC%D8%A3%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D8%B3%D8%A8%D8%A8-%D9%81%D9%8A-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
-    "source": "Masrawy"
-   },
-   {
-    "title": "خبر في الجول - مصاريف قضية جروس تتسبب في إيقاف قيد جديد لـ الزمالك",
-    "url": "https://www.filgoal.com/articles/543600/%D8%AE%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84-%D9%85%D8%B5%D8%A7%D8%B1%D9%8A%D9%81-%D9%82%D8%B6%D9%8A%D8%A9-%D8%AC%D8%B1%D9%88%D8%B3-%D8%AA%D8%AA%D8%B3%D8%A8%D8%A8-%D9%81%D9%8A-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D9%82%D9%8A%D8%AF-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%80-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
-    "source": "FilGoal"
+    "title": "طلائع الجيش يصطدم بوادي دجلة للهروب من مناطق الخطر بالدوري",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=08122026&id=1e4983db-418d-405f-a7e5-e34fcfe5a47a",
+    "source": "بوابة الشروق"
    }
   ],
   "status": "needs_draft",
-  "brief": "غرامة سويسرية.. يلا كورة يكشف سبب إيقاف قيد الزمالك من فيفا"
+  "brief": "5 تساؤلات عن مراكز الصراع في الدوري قبل انطلاق الجولة العاشرة"
  },
  {
-  "title": "javokhir sindarov",
-  "traffic": "200+",
-  "score": 350.0,
-  "published": "2026-12-08T03:10:00-08:00",
+  "title": "البنك الاهلي ضد الجونة",
+  "traffic": "500+",
+  "score": 979.1,
+  "published": "2026-12-08T06:40:00-08:00",
   "news": [
    {
-    "title": "Gukesh Is Back As He Beats Sindarov In World Championship Game 11",
-    "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-11",
-    "source": "Chess.com"
+    "title": "الجونة يبحث عن أول انتصاراته في الدوري أمام البنك الأهلي بالجولة العاشرة",
+    "url": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%A3%D9%88%D9%84-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1%D8%A7%D8%AA%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A/7646271",
+    "source": "اليوم السابع"
    },
    {
-    "title": "Vishy Anand: ‘For Sindarov’s state of mind, this will feel like a hammer blow’",
-    "url": "https://indianexpress.com/article/sports/chess/viswanathan-anand-javokhir-sindarov-hammer-blow-gukesh-game-11-10996865/",
-    "source": "The Indian Express"
+    "title": "تشكيل البنك الأهلي لمواجهة الجونة فى الدوري المصري",
+    "url": "https://www.almasryalyoum.com/news/details/4432471",
+    "source": "المصري اليوم"
    },
    {
-    "title": "World Chess Championship 2026| Gukesh looks to build on momentum, faces decisive three-game stretch",
-    "url": "https://www.deccanherald.com/sports/world-chess-championship-2026-gukesh-looks-to-build-on-momentum-faces-decisive-three-game-stretch-4246211",
-    "source": "Deccan Herald"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Gukesh Is Back As He Beats Sindarov In World Championship Game 11"
- },
- {
-  "title": "الجزيرة - اقتصاد",
-  "traffic": "200+",
-  "score": 330.4,
-  "published": "2026-12-08T02:20:00-08:00",
-  "news": [
-   {
-    "title": "أسعار الديزل في الولايات المتحدة تتراجع لأدنى مستوياتها منذ أغسطس",
-    "url": "https://www.alarabiya.net/aswaq/oil-and-gas/2026/12/07/%D8%A7%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%8A%D8%B2%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%84%D8%A7%D8%AF%D9%86%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%8A%D8%A7%D8%AA%D9%87%D8%A7-%D9%85%D9%86%D8%B0-%D8%A7%D8%BA%D8%B3%D8%B7%D8%B3",
-    "source": "العربية"
-   },
-   {
-    "title": "أسعار الديزل في الولايات المتحدة تهبط دون 5.50 دولار للجالون للمرة الأولى منذ أغسطس",
-    "url": "https://www.arabictrader.com/ar/news/commodities/238510/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%8A%D8%B2%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D9%87%D8%A8%D8%B7-%D8%AF%D9%88%D9%86-550-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D9%84%D8%AC%D8%A7%D9%84%D9%88%D9%86-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86%D8%B0-%D8%A3%D8%BA%D8%B3%D8%B7%D8%B3",
-    "source": "المتداول العربي"
-   },
-   {
-    "title": "ارتفاع أسعار الديزل يفاقم تكاليف التشغيل في قطاع النفط الأمريكي",
-    "url": "https://gate.ahram.org.eg/News/6015266.aspx",
+    "title": "البنك الأهلي يجهز القوة الضاربة للجونة",
+    "url": "https://gate.ahram.org.eg/Massai/News/6028104.aspx",
     "source": "بوابة الأهرام"
    }
   ],
   "status": "needs_draft",
-  "brief": "أسعار الديزل في الولايات المتحدة تتراجع لأدنى مستوياتها منذ أغسطس"
+  "brief": "الجونة يبحث عن أول انتصاراته في الدوري أمام البنك الأهلي بالجولة العاشرة"
  },
  {
-  "title": "بور سعيد",
+  "title": "مصراوي",
   "traffic": "200+",
-  "score": 323.2,
-  "published": "2026-12-08T02:00:00-08:00",
+  "score": 386.5,
+  "published": "2026-12-08T06:30:00-08:00",
   "news": [
    {
-    "title": "طقس بورسعيد اليوم.. انخفاض درجات الحرارة وفرص لسقوط الأمطار.. فيديو وصور",
-    "url": "https://www.youm7.com/story/2026/12/8/%D8%B7%D9%82%D8%B3-%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D9%88%D9%81%D8%B1%D8%B5-%D9%84%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%81%D9%8A%D8%AF%D9%8A%D9%88/7647608",
+    "title": "الرئاسة الفلسطينية تكشف تفاصيل إصابة الرئيس محمود عباس",
+    "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/8/3090908/%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%B9%D8%A8%D8%A7%D8%B3",
+    "source": "Masrawy"
+   },
+   {
+    "title": "الرئاسة الفلسطينية تعلن إصابة محمود عباس بـ\"خدش في جبينه\"",
+    "url": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%B9%D8%A8%D8%A7%D8%B3-%D8%A8%D9%80%D8%AE%D8%AF%D8%B4-%D9%81%D9%8A-%D8%AC%D8%A8%D9%8A%D9%86%D9%87/4151848",
+    "source": "Anadolu Ajansı"
+   },
+   {
+    "title": "بعد عودته من الأردن.. إصابة الرئيس الفلسطيني محمود عباس في حادث والرئاسة تصدر بيان",
+    "url": "https://www.almasryalyoum.com/news/details/4432424",
+    "source": "المصري اليوم"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "الرئاسة الفلسطينية تكشف تفاصيل إصابة الرئيس محمود عباس"
+ },
+ {
+  "title": "تعليم",
+  "traffic": "200+",
+  "score": 367.3,
+  "published": "2026-12-08T05:50:00-08:00",
+  "news": [
+   {
+    "title": "رئيس جامعة بنها يفتتح مركز المهارات والمحاكاة الطبى بالحرم الجامعى بالعبور",
+    "url": "https://www.youm7.com/story/2026/12/8/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A8%D9%86%D9%87%D8%A7-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%83%D8%A7%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%89-%D8%A8%D8%A7%D9%84%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%89/7647986",
     "source": "اليوم السابع"
    },
    {
-    "title": "أمطار خفيفة ورياح فى بورسعيد",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=08122026&id=5c5026fb-924f-474b-8447-a792c56baead",
-    "source": "بوابة الشروق"
+    "title": "لدعم التدريب العملي للطلاب.. افتتاح مركز المهارات والمحاكاة الطبي ومعمل الحاسب الآلي بفرع العبور",
+    "url": "https://www.almasryalyoum.com/news/details/4432454",
+    "source": "المصري اليوم"
    },
    {
-    "title": "محافظ بورسعيد: بالوعة مطر مفتوحة ونظيفة تعني تصريفًا أفضل للمياه.. حافظ عليها",
-    "url": "https://www.elbalad.news/7208549",
-    "source": "صدى البلد"
+    "title": "تعليم جنوب سيناء تشهد ندوة لتوعية الطلاب بأهمية تناول الغذاء الصحي",
+    "url": "https://economygates.com/%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AC%D9%86%D9%88%D8%A8-%D8%B3%D9%8A%D9%86%D8%A7%D8%A1-%D8%AA%D8%B4%D9%87%D8%AF-%D9%86%D8%AF%D9%88%D8%A9-%D9%84%D8%AA%D9%88%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B7%D9%84/",
+    "source": "بوابة الاقتصاد"
    }
   ],
   "status": "needs_draft",
-  "brief": "طقس بورسعيد اليوم.. انخفاض درجات الحرارة وفرص لسقوط الأمطار.. فيديو وصور"
+  "brief": "رئيس جامعة بنها يفتتح مركز المهارات والمحاكاة الطبى بالحرم الجامعى بالعبور"
  },
  {
-  "title": "ثلج",
+  "title": "الأزهر الشريف",
   "traffic": "200+",
-  "score": 309.6,
-  "published": "2026-12-08T01:20:00-08:00",
+  "score": 358.4,
+  "published": "2026-12-08T05:30:00-08:00",
   "news": [
    {
-    "title": "الأردن: المُنخفض الجوي يتحرك نحو الشرق مُبتعداً عن المملكة و كتلة هوائية ذات خصائص قطبية تندفع خلفه",
-    "url": "http://www.arabiaweather.com/ar/content/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%A7%D9%84%D9%85%D9%8F%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D9%8A%D8%AA%D8%AD%D8%B1%D9%83-%D9%86%D8%AD%D9%88-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D9%85%D9%8F%D8%A8%D8%AA%D8%B9%D8%AF%D8%A7%D9%8B-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D9%88-%D9%83%D8%AA%D9%84%D8%A9-%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B0%D8%A7%D8%AA-%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5-%D9%82%D8%B7%D8%A8%D9%8A%D8%A9-0",
-    "source": "طقس العرب"
+    "title": "الإعلان عن موعد امتحانات الفصل الدراسي الأول لـ\"أبناء الأزهر الشريف في الخارج\"",
+    "url": "https://azhar.eg/education/details/ArtMID/1141/ArticleID/107489",
+    "source": "بوابة الأزهر الإلكترونية"
    },
    {
-    "title": "أجواء شديدة البرودة وأمطار وزخات ثلجية محدودة فوق قمم الشراة اليوم",
-    "url": "https://www.fananews.com/%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D8%B4%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D8%AF%D8%A9-%D9%88%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%B2%D8%AE%D8%A7%D8%AA-%D8%AB%D9%84%D8%AC%D9%8A/",
-    "source": "Fana News -"
+    "title": "الأزهر يحدد ضوابط امتحانات أبنائه بالخارج إلكترونيا للعام الدراسي 2026/2027",
+    "url": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D9%8A%D8%AD%D8%AF%D8%AF-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A3%D8%A8%D9%86%D8%A7%D8%A6%D9%87-%D8%A8%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7-%D9%84%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A-2026/7645794",
+    "source": "اليوم السابع"
    },
    {
-    "title": "بدء تساقط الثلوج على مناطق في المملكة - أسماء",
-    "url": "https://menafn.com/arabic/1112079586/%D8%A8%D8%AF%D8%A1-%D8%AA%D8%B3%D8%A7%D9%82%D8%B7-%D8%A7%D9%84%D8%AB%D9%84%D9%88%D8%AC-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%94%D8%B3%D9%85%D8%A7%D8%A1",
-    "source": "MENAFN.com"
+    "title": "أرقام جلوس أبناء الأزهر في الخارج 2026-2027.. الرابط الرسمي وموعد امتحانات الترم الأول",
+    "url": "https://www.elwatannews.com/news/details/8412430",
+    "source": "الوطن"
    }
   ],
   "status": "needs_draft",
-  "brief": "الأردن: المُنخفض الجوي يتحرك نحو الشرق مُبتعداً عن المملكة و كتلة هوائية ذات خصائص قطبية تندفع خلفه"
+  "brief": "الإعلان عن موعد امتحانات الفصل الدراسي الأول لـ\"أبناء الأزهر الشريف في الخارج\""
+ },
+ {
+  "title": "نفط",
+  "traffic": "200+",
+  "score": 354.1,
+  "published": "2026-12-08T05:20:00-08:00",
+  "news": [
+   {
+    "title": "إيران.. انفجارات بناقلات نفط في هرمز وإدانات لاستهداف ناقلة غاز قطرية",
+    "url": "https://www.ajnet.me/news/liveblog/2026/12/8/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%BA%D8%A7%D8%B2-%D9%82%D8%A8%D8%A7%D9%84%D8%A9",
+    "source": "الجزيرة نت"
+   },
+   {
+    "title": "إيران تعلن انفجار على ناقلة نفط إثر اصطدامها بلغم بحري في هرمز",
+    "url": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D8%A5%D8%AB%D8%B1-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85%D9%87%D8%A7-%D8%A8%D9%84%D8%BA%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A-%D9%81%D9%8A-%D9%87%D8%B1%D9%85%D8%B2-/4151913",
+    "source": "Anadolu Ajansı"
+   },
+   {
+    "title": "الحرس الثوري الإيراني: انفجار واندلاع حريق في ناقلة نفط مخالفة شمال ميناء خصب",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=08122026&id=b298414d-14ce-459f-a63f-8a36dc9550d1",
+    "source": "بوابة الشروق"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "إيران.. انفجارات بناقلات نفط في هرمز وإدانات لاستهداف ناقلة غاز قطرية"
  },
  {
   "title": "ليونيل ميسي",
-  "traffic": "100+",
-  "score": 198.5,
+  "traffic": "200+",
+  "score": 341.8,
   "published": "2026-12-08T04:50:00-08:00",
   "news": [
    {
@@ -175,53 +200,53 @@
   "brief": "ميسي: فقدت الرغبة والسعادة"
  },
  {
-  "title": "روي بورغيس",
+  "title": "خضار",
   "traffic": "100+",
-  "score": 190.8,
-  "published": "2026-12-08T04:20:00-08:00",
+  "score": 195.8,
+  "published": "2026-12-08T06:40:00-08:00",
   "news": [
    {
-    "title": "البرتغالى بورجيس يدخل حسابات الأهلى رغم المطالب باستمرار قمصان",
-    "url": "https://gate.ahram.org.eg/daily/News/205795/6/1037983/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84%D9%89-%D8%A8%D9%88%D8%B1%D8%AC%D9%8A%D8%B3-%D9%8A%D8%AF%D8%AE%D9%84-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%89-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%A7.aspx",
+    "title": "الفراولة بكام؟.. أسعار الفاكهة بالقليوبية اليوم الثلاثاء 8 – 12 - 2026",
+    "url": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%88%D9%84%D8%A9-%D8%A8%D9%83%D8%A7%D9%85-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D9%83%D9%87%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-8-%E2%80%93-12/7647439",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "سعر البطاطس والطماطم والخضروات في الأسواق اليوم الثلاثاء 8 ديسمبر 2026",
+    "url": "https://www.almasryalyoum.com/news/details/4431840",
+    "source": "المصري اليوم"
+   },
+   {
+    "title": "أسعار الخضراوات والفاكهة اليوم الاثنين 7 ديسمبر في أسواق الإسكندرية",
+    "url": "https://gate.ahram.org.eg/News/6028339.aspx",
+    "source": "بوابة الأهرام"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "الفراولة بكام؟.. أسعار الفاكهة بالقليوبية اليوم الثلاثاء 8 – 12 - 2026"
+ },
+ {
+  "title": "علي معلول",
+  "traffic": "100+",
+  "score": 181.4,
+  "published": "2026-12-08T05:40:00-08:00",
+  "news": [
+   {
+    "title": "معلول يتوهج والصفاقسي يكتسح.. صراع الصدارة يتحول إلى معركة جزائرية تونسية",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%B9%D9%84%D9%88%D9%84-%D9%8A%D8%AA%D9%88%D9%87%D8%AC-%D9%88%D8%A7%D9%84%D8%B5%D9%81%D8%A7%D9%82%D8%B3%D9%8A-%D9%8A%D9%83%D8%AA%D8%B3%D8%AD--%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%8A%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%95%D9%84%D9%89-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%AC%D8%B2%D8%A7%D9%8A%D9%94%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9/bltcf4c85b9385ca8ce",
+    "source": "Kooora"
+   },
+   {
+    "title": "الصفاقسي يقسو برباعية على ريال باماكو بملعبه بالكونفدرالية الإفريقية",
+    "url": "https://gate.ahram.org.eg/News/6028223.aspx",
     "source": "بوابة الأهرام"
    },
    {
-    "title": "يرتبط اسمه بالأهلي.. روي بورجيس يخرج من حسابات رين بسبب \"عامل اللغة\"",
-    "url": "https://www.yallakora.com/egyptian-league/3031/news/576537/%D9%8A%D8%B1%D8%AA%D8%A8%D8%B7-%D8%A7%D8%B3%D9%85%D9%87-%D8%A8%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B1%D9%88%D9%8A-%D8%A8%D9%88%D8%B1%D8%AC%D9%8A%D8%B3-%D9%8A%D8%AE%D8%B1%D8%AC-%D9%85%D9%86-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%B1%D9%8A%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B9%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-",
+    "title": "التاريخ يعرفه جيدا.. علي معلول يكتب فصلا جديدا في المسابقات الأفريقية",
+    "url": "https://www.yallakora.com/african-confederation-cup/3051/news/576662/%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%8A%D8%B9%D8%B1%D9%81%D9%87-%D8%AC%D9%8A%D8%AF%D8%A7-%D8%B9%D9%84%D9%8A-%D9%85%D8%B9%D9%84%D9%88%D9%84-%D9%8A%D9%83%D8%AA%D8%A8-%D9%81%D8%B5%D9%84%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9",
     "source": "يلاكورة"
-   },
-   {
-    "title": "\"لن ألعب في الكونفدرالية\".. مدرب شهير يصدم الأهلي المصري",
-    "url": "https://www.eremnews.com/sports/ul7z9lx",
-    "source": "إرم نيوز"
    }
   ],
   "status": "needs_draft",
-  "brief": "البرتغالى بورجيس يدخل حسابات الأهلى رغم المطالب باستمرار قمصان"
- },
- {
-  "title": "برشلونة ضد مان سيتي",
-  "traffic": "100+",
-  "score": 172.9,
-  "published": "2026-12-08T03:00:00-08:00",
-  "news": [
-   {
-    "title": "قبل مواجهة السيتي.. رودري يوجه تحذيرا لمنافسي برشلونة",
-    "url": "https://www.skynewsarabia.com/sport/1909610-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%AA%D9%8A-%D8%B1%D9%88%D8%AF%D8%B1%D9%8A-%D9%8A%D9%88%D8%AC%D9%87-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7-%D9%84%D9%85%D9%86%D8%A7%D9%81%D8%B3%D9%8A-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9",
-    "source": "سكاي نيوز عربية"
-   },
-   {
-    "title": "اشتباه في وجود جاسوس.. حالة تأهب وتفتيش في مران مانشستر سيتي قبل قمة برشلونة (فيديو)",
-    "url": "https://www.yallakora.com/uefa/3049/news/576971/%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D9%81%D9%8A-%D9%88%D8%AC%D9%88%D8%AF-%D8%AC%D8%A7%D8%B3%D9%88%D8%B3-%D8%AD%D8%A7%D9%84%D8%A9-%D8%AA%D8%A3%D9%87%D8%A8-%D9%88%D8%AA%D9%81%D8%AA%D9%8A%D8%B4-%D9%81%D9%8A-%D9%85%D8%B1%D8%A7%D9%86-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%82%D8%A8%D9%84-%D9%82%D9%85%D8%A9-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-",
-    "source": "يلاكورة"
-   },
-   {
-    "title": "برشلونة ضد مان سيتى.. 7 أرقام مثيرة قبل قمة دورى أبطال أوروبا",
-    "url": "https://www.youm7.com/story/2026/12/8/%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%B6%D8%AF-%D9%85%D8%A7%D9%86-%D8%B3%D9%8A%D8%AA%D9%89-7-%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D9%82%D8%A8%D9%84-%D9%82%D9%85%D8%A9-%D8%AF%D9%88%D8%B1%D9%89/7647373",
-    "source": "اليوم السابع"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "قبل مواجهة السيتي.. رودري يوجه تحذيرا لمنافسي برشلونة"
+  "brief": "معلول يتوهج والصفاقسي يكتسح.. صراع الصدارة يتحول إلى معركة جزائرية تونسية"
  }
 ]
