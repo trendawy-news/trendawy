@@ -53,10 +53,38 @@ def load_posts():
     posts.sort(key=lambda p: p["dt"], reverse=True)
     return posts
 
+# Editorial scope: the trend strip never surfaces politics, security, crime,
+# domestic-violence or medical-advice topics, which this site does not cover.
+OUT_OF_SCOPE = [
+    # politics and security
+    "انتخابات", "برلمان", "رئاسة", "رئاسي", "حكومة", "وزير", "وزراء", "سفير",
+    "الخارجية", "الحوثي", "إيران", "إسرائيل", "غزة", "الضفة", "حرب", "هجوم",
+    "هجمات", "تفجير", "إرهاب", "إرهابي", "استهداف", "صواريخ", "مسيّرة", "غارات",
+    "عقوبات", "مظاهرات", "احتجاجات", "انقلاب", "تسريب", "اختراق", "قرصنة",
+    "احتيال", "ضريبة", "ضرائب", "جمارك", "انفجار", "اغتيال", "سياسي", "سياسية",
+    # crime and courts
+    "جريمة", "جنائي", "قتل", "مقتل", "محكمة", "محاكمة", "حبس", "نيابة",
+    "اعتقال", "تحرش", "اغتصاب", "تعذيب", "مخدرات", "انتحار", "عنف أسري",
+    # medical advice
+    "دواء", "علاج", "فيتامين", "حمية", "أعراض", "نصائح طبية", "إرشادات طبية",
+]
+
+
+def in_scope_trend(t):
+    """A trend is in scope unless its keyword or any of its headlines reads as
+    politics, security, crime or medical advice."""
+    parts = [str(t.get("title", ""))]
+    for n in t.get("news") or []:
+        parts.append(str(n.get("title", "")))
+    text = " ".join(parts)
+    return not any(w in text for w in OUT_OF_SCOPE)
+
+
 def load_trends():
     f = ROOT / "data" / "trends.json"
     if f.exists():
-        return json.loads(f.read_text(encoding="utf-8"))
+        trends = json.loads(f.read_text(encoding="utf-8"))
+        return [t for t in trends if in_scope_trend(t)]
     return []
 
 def cover(p, cls="cover", eager=False):
@@ -111,6 +139,8 @@ def header(active=""):
     ar = re.compile(r"[\u0600-\u06FF]")
     ar_trends = [t for t in trends if ar.search(str(t.get("title", "")))]
     ticker = "".join(f'<span class="tick"><b>{esc(t["title"])}</b><i>{esc(t.get("traffic",""))}</i></span>' for t in (ar_trends or trends)[:10])
+    ticker_html = (f'<div class="ticker"><div class="wrap ticker-inner"><span class="ticker-label">ترند دلوقتي</span>'
+                   f'<div class="ticker-track">{ticker}{ticker}</div></div></div>') if ticker else ""
     return f'''<header class="site-head">
   <div class="topbar"><div class="wrap"><span>{ar_date(now)}</span><span class="topbar-note">محتوى أصلي بمصادر معلنة</span></div></div>
   <div class="wrap masthead">
@@ -119,7 +149,7 @@ def header(active=""):
     <form class="search" action="/" method="get"><input type="search" name="q" placeholder="ابحث في الموقع" aria-label="بحث"><button type="submit" aria-label="بحث">⌕</button></form>
   </div>
   <nav class="nav"><div class="wrap">{items}</div></nav>
-  <div class="ticker"><div class="wrap ticker-inner"><span class="ticker-label">ترند دلوقتي</span><div class="ticker-track">{ticker}{ticker}</div></div></div>
+  {ticker_html}
 </header>'''
 
 def footer():
