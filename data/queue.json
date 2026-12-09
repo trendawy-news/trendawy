@@ -1,108 +1,83 @@
 [
  {
-  "title": "weather",
-  "traffic": "10000+",
-  "score": 17092.3,
-  "published": "2026-12-08T20:50:00-08:00",
-  "news": [
-   {
-    "title": "The weather today is cloudy with sunny intervals, frost and fog are expected in the morning and night.",
-    "url": "https://www.koha.net/en/arberi/moti-sot-i-vranet-dhe-me-intervale-me-diell-ne-mengjes-dhe-naten-parashihen-ngrica-e-mjegull",
-    "source": "KOHA.net"
-   },
-   {
-    "title": "\"It is likely to drop to -15 degrees Celsius\", Rugova on temperatures in the country",
-    "url": "https://www.gazetaexpress.com/en/It-is-likely-to-drop-to-15-degrees-Celsius--I-hope-for-temperatures-in-the-country./",
-    "source": "Gazeta Express"
-   },
-   {
-    "title": "Cloudy weather with frost, low of -8 degrees",
-    "url": "https://www.dukagjini.com/en/2026/12/cloudy-weather-frost-8-degrees/",
-    "source": "Dukagjini - Lajmet e fundit"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "The weather today is cloudy with sunny intervals, frost and fog are expected in the morning and night."
- },
- {
-  "title": "تسعير",
-  "traffic": "2000+",
-  "score": 3231.4,
-  "published": "2026-12-08T20:00:00-08:00",
-  "news": [
-   {
-    "title": "أسعار لتر البنزين والسولار اليوم الأربعاء.. رسميًا بعد قرار لجنة التسعير",
-    "url": "https://www.almasryalyoum.com/news/details/4432898",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "قبل تموين سيارتك أو تغيير الأنبوبة.. اعرف القائمة الرسمية لـ أسعار البنزين والسولار والبوتاجاز اليوم",
-    "url": "https://www.mobtada.com/economy/1677106/%D9%82%D8%A8%D9%84-%D8%AA%D9%85%D9%88%D9%8A%D9%86-%D8%B3%D9%8A%D8%A7%D8%B1%D8%AA%D9%83-%D8%A3%D9%88-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D9%88%D8%A8%D8%A9-%D8%A7%D8%B9%D8%B1%D9%81-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%84%D9%80-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D8%B2%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%A8%D9%88%D8%AA%D8%A7%D8%AC%D8%A7%D8%B2-%D8%A7%D9%84%D9%8A%D9%88%D9%85",
-    "source": "مبتدا"
-   },
-   {
-    "title": "أسعار المواد البترولية اليوم الأربعاء 9 ديسمبر 2026",
-    "url": "https://ahlmasrnews.com/news/economy/13509966/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026",
-    "source": "أهل مصر"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "أسعار لتر البنزين والسولار اليوم الأربعاء.. رسميًا بعد قرار لجنة التسعير"
- },
- {
   "title": "طبيب",
-  "traffic": "1000+",
-  "score": 1749.8,
+  "traffic": "2000+",
+  "score": 3064.2,
   "published": "2026-12-08T21:10:00-08:00",
   "news": [
    {
-    "title": "رسائل فخامة الرئيس السيسي لتطوير التعليم والصحة وتأهيل الشباب.. فيديو",
-    "url": "https://www.youm7.com/story/2026/12/8/%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D9%81%D8%AE%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%88%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D9%81%D9%8A%D8%AF%D9%8A%D9%88/7648309",
+    "title": "وزير الصحة يكرم طبيبا أنقذ حياة مسن بعد توقف عضلة القلب فى الإسكندرية",
+    "url": "https://www.youm7.com/story/2026/12/9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%8A%D9%83%D8%B1%D9%85-%D8%B7%D8%A8%D9%8A%D8%A8%D8%A7-%D8%A3%D9%86%D9%82%D8%B0-%D8%AD%D9%8A%D8%A7%D8%A9-%D9%85%D8%B3%D9%86-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D8%B9%D8%B6%D9%84%D8%A9/7648530",
     "source": "اليوم السابع"
    },
    {
-    "title": "الرئيس السيسي: مصر تستهدف تخريج أكثر من 30 ألف طبيب سنويًا",
-    "url": "https://www.almasryalyoum.com/news/details/4432772",
-    "source": "المصري اليوم"
+    "title": "تدخل في اللحظة المناسبة.. تكريم طبيب أعاد النبض لمسن في أحد شوارع الإسكندرية | صور",
+    "url": "https://gate.ahram.org.eg/News/6028818.aspx",
+    "source": "بوابة الأهرام"
    },
    {
-    "title": "الرئيس السيسي: أعداد خريجي كليات الطب في مصر تلبي احتياجات السوق المحلية وتتيح الفرصة أمام البعض للعمل بالخارج",
-    "url": "https://gate.ahram.org.eg/News/6029351.aspx",
-    "source": "بوابة الأهرام"
+    "title": "طبيب مصري ينقذ رجلا مسنا بالإنعاش القلبي في الشارع ويلقى إشادة واسعة",
+    "url": "https://www.bbc.com/arabic/watch/c9x2ekekvly1o",
+    "source": "BBC"
    }
   ],
   "status": "needs_draft",
-  "brief": "رسائل فخامة الرئيس السيسي لتطوير التعليم والصحة وتأهيل الشباب.. فيديو"
+  "brief": "وزير الصحة يكرم طبيبا أنقذ حياة مسن بعد توقف عضلة القلب فى الإسكندرية"
  },
  {
-  "title": "محمد أبو تريكة",
+  "title": "مطار القاهرة الدولي",
   "traffic": "500+",
-  "score": 799.1,
-  "published": "2026-12-08T19:50:00-08:00",
+  "score": 1006.3,
+  "published": "2026-12-09T01:00:00-08:00",
   "news": [
    {
-    "title": "«هتفرح الأهلاوية».. ميدو يكشف مفاجأة بشأن أبوتريكة",
-    "url": "https://www.almasryalyoum.com/news/details/4432746",
-    "source": "المصري اليوم"
+    "title": "تأخيرات في بعض رحلات مصر للطيران بمطار القاهرة بسبب عطل تكنولوجي عالمي",
+    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/9/3091280/-%D8%AA%D8%A3%D8%AE%D9%8A%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D8%B9%D8%B6-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8%D9%85%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B9%D8%B7%D9%84-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A-%D8%B9%D8%A7%D9%84%D9%85%D9%8A",
+    "source": "Masrawy"
    },
    {
-    "title": "ميدو يفجر جدلاً حول أبوتريكة بتصريح مثير",
-    "url": "https://twaslnews1.twaslnews.com/9146683/",
-    "source": "شبكة تواصل الإخبارية"
+    "title": "شركات الطيران اليابانية تعلن خلل في أنظمة المطارات يربك إجراءات السفر",
+    "url": "https://akhbarelyom.com/news/newdetails/4920442/1/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AE%D9%84%D9%84-%D9%81%D9%8A-%D8%A3%D9%86%D8%B8%D9%85",
+    "source": "بوابة أخبار اليوم الإلكترونية"
    },
    {
-    "title": "\"الأهلاوية سيفرحون قريباً\".. ميدو يلمح لمفاجأة بشأن محمد أبو تريكة",
-    "url": "https://www.eremnews.com/sports/wq6pyql",
-    "source": "إرم نيوز"
+    "title": "إلغاء رحلات في اليابان وتأثر مصر.. عطل عالمي في نظام أماديوس يربك حركة الطيران",
+    "url": "https://www.alkhaleej.ae/2026-12-09/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/%D8%A5%D9%84%D8%BA%D8%A7%D8%A1-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D9%88%D8%AA%D8%A3%D8%AB%D8%B1-%D9%85%D8%B5%D8%B1-%D8%B9%D8%B7%D9%84-%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%81%D9%8A-%D9%86%D8%B8%D8%A7%D9%85-%D8%A3%D9%85%D8%A7%D8%AF%D9%8A%D9%88%D8%B3-%D9%8A%D8%B1%D8%A8%D9%83-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86",
+    "source": "صحيفة الخليج"
    }
   ],
   "status": "needs_draft",
-  "brief": "«هتفرح الأهلاوية».. ميدو يكشف مفاجأة بشأن أبوتريكة"
+  "brief": "تأخيرات في بعض رحلات مصر للطيران بمطار القاهرة بسبب عطل تكنولوجي عالمي"
+ },
+ {
+  "title": "المصري اليوم",
+  "traffic": "500+",
+  "score": 885.5,
+  "published": "2026-12-08T23:20:00-08:00",
+  "news": [
+   {
+    "title": "سعر الأسمنت اليوم الأربعاء 9 ديسمبر 2026 في مصر",
+    "url": "https://www.youm7.com/story/2026/12/9/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D9%86%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1/7648241",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "الأربعاء 9 ديسمبر 2026.. أسعار الحديد والأسمنت بالمصانع المحلية اليوم",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=09122026&id=0153f0d2-17b6-44a2-83b7-da49c0ac9a21",
+    "source": "بوابة الشروق"
+   },
+   {
+    "title": "أسعار الحديد والأسمنت اليوم الثلاثاء في مصر.. طن عز والاستثماري والأسمنت الرمادي بكام؟",
+    "url": "https://www.almasryalyoum.com/news/details/4432045",
+    "source": "المصري اليوم"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "سعر الأسمنت اليوم الأربعاء 9 ديسمبر 2026 في مصر"
  },
  {
   "title": "السبائك الذهبية",
   "traffic": "200+",
-  "score": 358.4,
+  "score": 312.9,
   "published": "2026-12-08T21:30:00-08:00",
   "news": [
    {
@@ -125,34 +100,9 @@
   "brief": "أسعار سبائك الذهب اليوم الأربعاء 9 ديسمبر 2026 في مصر.. بعد تراجع الأوقية عالميًا"
  },
  {
-  "title": "v80 fe",
-  "traffic": "100+",
-  "score": 195.9,
-  "published": "2026-12-08T22:40:00-08:00",
-  "news": [
-   {
-    "title": "iQOO 16.. المواصفات وموعد الإطلاق والسعر غير المعلن",
-    "url": "https://www.akhbrna.ae/technology/iqoo-16-almwasfat-wmwad-alitlaq/",
-    "source": "صحيفة اخبارنا"
-   },
-   {
-    "title": "فيفو تستعد لإطلاق هاتف V80 FE في مصر بتقنيات تصوير ZEISS",
-    "url": "https://bloom-gate.com/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D9%88%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA/%D9%81%D9%8A%D9%81%D9%88-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%87%D8%A7%D8%AA%D9%81-v80-fe-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA/",
-    "source": "بوابة بلوم"
-   },
-   {
-    "title": "vivo V80 FE في مصر: تصميم فاخر وتصوير ZEISS ونظام OriginOS 7",
-    "url": "https://www.cnewsarab.com/vivo-v80-fe-egypt/",
-    "source": "سي نيوز"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "iQOO 16.. المواصفات وموعد الإطلاق والسعر غير المعلن"
- },
- {
   "title": "turkish airlines",
-  "traffic": "100+",
-  "score": 172.9,
+  "traffic": "200+",
+  "score": 303.3,
   "published": "2026-12-08T21:00:00-08:00",
   "news": [
    {
@@ -175,28 +125,78 @@
   "brief": "Bomb threat against Turkish Airlines flight forces temporary closure of airport in Croatia"
  },
  {
-  "title": "الارصاد اليوم",
+  "title": "ضريبة",
   "traffic": "100+",
-  "score": 172.9,
-  "published": "2026-12-08T21:00:00-08:00",
+  "score": 193.3,
+  "published": "2026-12-09T00:30:00-08:00",
   "news": [
    {
-    "title": "ذروة البرد تضرب مصر.. أمطار وتحذيرات عاجلة للسائقين",
-    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/09/%D9%85%D8%B5%D8%B1-%D9%81%D9%8A-%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%A9-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9-%D8%A7%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D9%85%D8%AA%D8%AF-%D9%84%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%B9%D9%8A%D8%AF",
+    "title": "ضرائب إضافية بـ8 مليارات دولار.. ممداني يستهدف الأثرياء والشركات في نيويورك",
+    "url": "https://www.alarabiya.net/aswaq/economy/2026/12/09/%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-%D8%A7%D8%B6%D8%A7%D9%81%D9%8A%D8%A9-%D8%A8%D9%808-%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%85%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D8%A7%D8%AB%D8%B1%D9%8A%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D9%81%D9%8A-%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83",
     "source": "العربية"
    },
    {
-    "title": "أخر تطورات الطقس.. الأرصاد: أمطار شديدة تصل إلى السيول على 7 محافظات",
-    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/9/3091279/%D8%A3%D8%AE%D8%B1-%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B4%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D8%B5%D9%84-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84-%D8%B9%D9%84%D9%89-7-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA",
-    "source": "Masrawy"
+    "title": "حاكمة ولاية نيويورك تقترح زيادة الضرائب على الأثرياء لتمويل رعاية الأطفال",
+    "url": "https://almalnews.com/2152264/%D8%AD%D8%A7%D9%83%D9%85%D8%A9-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83-%D8%AA%D9%82%D8%AA%D8%B1%D8%AD-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-%D8%B9%D9%84%D9%89/",
+    "source": "جريدة المال"
    },
    {
-    "title": "الأرصاد تحذر من أمطار متفاوتة الشدة ومزيد من انخفاضات درجات الحرارة",
-    "url": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA%D8%A9-%D8%A7%D9%84%D8%B4%D8%AF%D8%A9-%D9%88%D9%85%D8%B2%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6%D8%A7%D8%AA-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA/7647269",
+    "title": "زوهران ممداني يستهدف رفع الضرائب على وول ستريت والأثرياء",
+    "url": "https://www.idnfinancials.com/ar/news/72906/%D8%B2%D9%88%D9%87%D8%B1%D8%A7%D9%86-%D9%85%D9%85%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-%D8%B9%D9%84%D9%89-%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A7%D8%A1",
+    "source": "IDNFinancials"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "ضرائب إضافية بـ8 مليارات دولار.. ممداني يستهدف الأثرياء والشركات في نيويورك"
+ },
+ {
+  "title": "أحمد قندوسي",
+  "traffic": "100+",
+  "score": 186.0,
+  "published": "2026-12-09T00:00:00-08:00",
+  "news": [
+   {
+    "title": "راجع في يناير.. شوبير يكشف مفاجأة بشأن وجهة القندوسي المقبلة في الدوري المصري",
+    "url": "https://www.elbalad.news/7210451",
+    "source": "صدى البلد"
+   },
+   {
+    "title": "وكيل القندوسي يتحدث عن عروض مصريه للاعب.. وهذا موقفه",
+    "url": "https://www.zamalektoday.com/index.php?go=news&more=189598",
+    "source": "الزمالك اليوم"
+   },
+   {
+    "title": "شوبير: أحمد قندوسي قد يعود للدوري المصري في يناير 2027",
+    "url": "https://www.elwatannews.com/news/details/8412452",
+    "source": "الوطن"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "راجع في يناير.. شوبير يكشف مفاجأة بشأن وجهة القندوسي المقبلة في الدوري المصري"
+ },
+ {
+  "title": "هاني أبو ريدة",
+  "traffic": "100+",
+  "score": 179.3,
+  "published": "2026-12-08T23:30:00-08:00",
+  "news": [
+   {
+    "title": "أبو ريدة: صلاح لم يتدخل في رحيل حسام حسن",
+    "url": "https://www.yallakora.com/can-qualifiers/3028/news/577097/%D8%A3%D8%A8%D9%88-%D8%B1%D9%8A%D8%AF%D8%A9-%D8%B5%D9%84%D8%A7%D8%AD-%D9%84%D9%85-%D9%8A%D8%AA%D8%AF%D8%AE%D9%84-%D9%81%D9%8A-%D8%B1%D8%AD%D9%8A%D9%84-%D8%AD%D8%B3%D8%A7%D9%85-%D8%AD%D8%B3%D9%86",
+    "source": "يلاكورة"
+   },
+   {
+    "title": "فيديو.. هاني أبو ريدة: لم أتربص بحسام حسن ووقفنا كسد منيع في ظهره",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88--%D9%87%D8%A7%D9%86%D9%8A-%D8%A7%D9%94%D8%A8%D9%88-%D8%B1%D9%8A%D8%AF%D8%A9-%D9%84%D9%85-%D8%A7%D9%94%D8%AA%D8%B1%D8%A8%D8%B5-%D8%A8%D8%AD%D8%B3%D8%A7%D9%85-%D8%AD%D8%B3%D9%86-%D9%88%D9%88%D9%82%D9%81%D9%86%D8%A7-%D9%83%D8%B3%D8%AF-%D9%85%D9%86%D9%8A%D8%B9-%D9%81%D9%8A-%D8%B8%D9%87%D8%B1%D9%87/blt46b24c33d9d01299",
+    "source": "Kooora"
+   },
+   {
+    "title": "أبو ريدة: رحيل حسام حسن لم يكن فنيًا.. وزيارة صلاح فى تركيا لا علاقة لها بالأمر",
+    "url": "https://www.youm7.com/story/2026/12/8/%D8%A3%D8%A8%D9%88-%D8%B1%D9%8A%D8%AF%D8%A9-%D8%B1%D8%AD%D9%8A%D9%84-%D8%AD%D8%B3%D8%A7%D9%85-%D8%AD%D8%B3%D9%86-%D9%84%D9%85-%D9%8A%D9%83%D9%86-%D9%81%D9%86%D9%8A%D9%8B%D8%A7-%D9%88%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%B5%D9%84%D8%A7%D8%AD/7648463",
     "source": "اليوم السابع"
    }
   ],
   "status": "needs_draft",
-  "brief": "ذروة البرد تضرب مصر.. أمطار وتحذيرات عاجلة للسائقين"
+  "brief": "أبو ريدة: صلاح لم يتدخل في رحيل حسام حسن"
  }
 ]
