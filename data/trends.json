@@ -1,248 +1,250 @@
 [
  {
-  "title": "zamalek vs al masry",
-  "traffic": "20000+",
-  "score": 34981.2,
-  "published": "2026-12-09T09:10:00-08:00",
+  "title": "ليفربول ضد بورتو",
+  "traffic": "5000+",
+  "score": 9566.2,
+  "published": "2026-12-09T11:10:00-08:00",
   "news": [
    {
-    "title": "Live score: Zamalek v Masry (Egyptian Premier League – Matchday 10) - Egyptian Football - Sports",
-    "url": "https://english.ahram.org.eg/NewsContentP/6/585481/Sports/Live-score-Zamalek-v-Masry-Egyptian-Premier-League.aspx",
-    "source": "Ahram Online"
+    "title": "تغطية مباشرة لمباراة ليفربول وبورتو في دوري أبطال أوروبا",
+    "url": "https://ajel.sa/sports/lhfw8njys",
+    "source": "صحيفة عاجل"
    },
    {
-    "title": "Tonight: Zamalek’s chance to catch up to Pyramids",
-    "url": "https://enterpriseam.com/egypt/2026/12/09/tonight-zamaleks-chance-to-catch-up-to-pyramids/",
-    "source": "EnterpriseAM"
-   },
-   {
-    "title": "Preview: Zamalek take African momentum into Masry league test - Egyptian Football - Sports",
-    "url": "https://english.ahram.org.eg/NewsContent/6/51/585404/Sports/Egyptian-Football/Preview-Zamalek-take-African-momentum-into-Masry-l.aspx",
-    "source": "Ahram Online"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Live score: Zamalek v Masry (Egyptian Premier League – Matchday 10) - Egyptian Football - Sports"
- },
- {
-  "title": "weather tomorrow",
-  "traffic": "10000+",
-  "score": 19841.8,
-  "published": "2026-12-09T10:50:00-08:00",
-  "news": [
-   {
-    "title": "Kauai Weather Forecast for December 09, 2026",
-    "url": "https://kauainownews.com/2026/12/08/kauai-weather-forecast-for-december-09-2026/",
-    "source": "Kauai Now"
-   },
-   {
-    "title": "Kauai Weather Forecast for December 04, 2026",
-    "url": "https://kauainownews.com/2026/12/03/kauai-weather-forecast-for-december-04-2026/",
-    "source": "Kauai Now"
-   },
-   {
-    "title": "Kauai Weather Forecast for December 07, 2026",
-    "url": "https://kauainownews.com/2026/12/06/kauai-weather-forecast-for-december-07-2026/",
-    "source": "Kauai Now"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Kauai Weather Forecast for December 09, 2026"
- },
- {
-  "title": "real madrid vs arsenal",
-  "traffic": "10000+",
-  "score": 17700.3,
-  "published": "2026-12-09T09:20:00-08:00",
-  "news": [
-   {
-    "title": "Every word from Arteta's pre-Real Madrid presser",
-    "url": "https://www.arsenal.com/news/every-word-from-artetas-pre-real-madrid-presser-aTswt2f9vhKT",
-    "source": "Arsenal.com"
-   },
-   {
-    "title": "Champions League: Declan Rice and Jude Bellingham go head-to-head as Arsenal plays Real Madrid",
-    "url": "https://apnews.com/article/champions-league-arsenal-real-madrid-cf8b8d9ebe26038bc1bacc6966dcc447",
-    "source": "AP News"
-   },
-   {
-    "title": "Arsenal boss Mikel Arteta admits Champions League final defeat to PSG left 'irreparable wound' ahead of Real Madrid clash",
-    "url": "https://www.goal.com/en/news/mikel-arteta-arsenal-champions-league-final-psg-real-madrid/blt8b4041425316bf99",
-    "source": "Goal.com"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Every word from Arteta's pre-Real Madrid presser"
- },
- {
-  "title": "ترتيب الدوري المصري",
-  "traffic": "1000+",
-  "score": 1859.2,
-  "published": "2026-12-09T10:00:00-08:00",
-  "news": [
-   {
-    "title": "مواعيد مباريات اليوم في الجولة العاشرة بالدوري المصري والقناة الناقلة",
-    "url": "https://www.youm7.com/story/2026/12/9/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%A9-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%88%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9/7646020",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "بالمواعيد.. جدول مباريات الجولة العاشرة من الدوري المصري",
-    "url": "https://www.yallakora.com/egyptian-league/3031/news/576822/%D8%A8%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+    "title": "إيراولا: سنبذل قصارى جهدنا لتحسين وضعنا.. وجوتا سيكون حاضرًا في أذهاننا",
+    "url": "https://www.yallakora.com/uefa/3049/news/577138/%D8%A5%D9%8A%D8%B1%D8%A7%D9%88%D9%84%D8%A7-%D8%B3%D9%86%D8%A8%D8%B0%D9%84-%D9%82%D8%B5%D8%A7%D8%B1%D9%89-%D8%AC%D9%87%D8%AF%D9%86%D8%A7-%D9%84%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D9%88%D8%B6%D8%B9%D9%86%D8%A7-%D9%88%D8%AC%D9%88%D8%AA%D8%A7-%D8%B3%D9%8A%D9%83%D9%88%D9%86-%D8%AD%D8%A7%D8%B6%D8%B1-%D8%A7-%D9%81%D9%8A-%D8%A3%D8%B0%D9%87%D8%A7%D9%86%D9%86%D8%A7",
     "source": "يلاكورة"
    },
    {
-    "title": "كابوس .. \"الوحش\" الذي يهدد الأهلي والزمالك بموسم كارثي",
-    "url": "https://www.eremnews.com/sports/x6kwysj",
-    "source": "إرم نيوز"
+    "title": "ما القنوات الناقلة لمباراة ليفربول وبورتو في دوري أبطال أوروبا 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%88%D8%A8%D9%88%D8%B1%D8%AA%D9%88-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%94%D8%A8%D8%B7%D8%A7%D9%84-%D8%A7%D9%94%D9%88%D8%B1%D9%88%D8%A8%D8%A7-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt8f51d6754d1067e3",
+    "source": "Kooora"
    }
-  ]
+  ],
+  "status": "needs_draft",
+  "brief": "تغطية مباشرة لمباراة ليفربول وبورتو في دوري أبطال أوروبا"
  },
  {
-  "title": "كريم شحاتة",
-  "traffic": "1000+",
-  "score": 1813.5,
-  "published": "2026-12-09T09:40:00-08:00",
+  "title": "liverpool vs porto",
+  "traffic": "2000+",
+  "score": 3826.5,
+  "published": "2026-12-09T11:10:00-08:00",
   "news": [
    {
-    "title": "الأهلي المصري يصعّد ضد كريم شحاتة بشكوى رسمية",
-    "url": "https://www.skynewsarabia.com/sport/1910160-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%B5%D8%B9%D8%AF-%D8%B6%D8%AF-%D9%83%D8%B1%D9%8A%D9%85-%D8%B4%D8%AD%D8%A7%D8%AA%D8%A9-%D8%A8%D8%B4%D9%83%D9%88%D9%89-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9",
-    "source": "سكاي نيوز عربية"
+    "title": "Team news: Confirmed Liverpool line-up v FC Porto",
+    "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-fc-porto",
+    "source": "Liverpool FC"
    },
    {
-    "title": "\"دأب على الإساءة للنادي\".. الأهلي يشكو كريم شحاتة للمجلس الأعلى للإعلام",
-    "url": "https://www.yallakora.com/egyptian-league/3031/news/577183/-%D8%AF%D8%A3%D8%A8-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A5%D8%B3%D8%A7%D8%A1%D8%A9-%D9%84%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%B4%D9%83%D9%88-%D9%83%D8%B1%D9%8A%D9%85-%D8%B4%D8%AD%D8%A7%D8%AA%D8%A9-%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85",
-    "source": "يلاكورة"
+    "title": "Gakpo in training, Alisson contract boost & Leoni plays 60 – Latest LFC News",
+    "url": "https://www.thisisanfield.com/2026/12/cody-gakpo-training-alisson-contract-giovanni-leoni-lfc-news/",
+    "source": "This Is Anfield"
    },
    {
-    "title": "انتهاء أزمة كريم شحاتة مع الحكام بعد جلسة خاصة في الجبلاية.. صور",
-    "url": "https://www.youm7.com/story/2026/12/9/%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A3%D8%B2%D9%85%D8%A9-%D9%83%D8%B1%D9%8A%D9%85-%D8%B4%D8%AD%D8%A7%D8%AA%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF-%D8%AC%D9%84%D8%B3%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%81%D9%8A/7649324",
+    "title": "Polish nous v English curse: Bednarek and Kiwior may win it for Dragons",
+    "url": "https://onefootball.com/en/news/polish-nous-v-english-curse-bednarek-and-kiwior-may-win-it-for-dragons-43928827",
+    "source": "OneFootball"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Team news: Confirmed Liverpool line-up v FC Porto"
+ },
+ {
+  "title": "بي اس في ضد أتلتيكو مدريد",
+  "traffic": "2000+",
+  "score": 3826.5,
+  "published": "2026-12-09T11:10:00-08:00",
+  "news": [
+   {
+    "title": "تغطية مباشرة لمباراة آيندهوفن وأتلتيكو مدريد في دوري أبطال أوروبا",
+    "url": "https://ajel.sa/sports/bjdig4jdh",
+    "source": "صحيفة عاجل"
+   },
+   {
+    "title": "تشكيل بي إس في ضد أتلتيكو مدريد في دوري الأبطال.. ألفاريز يقود الهجوم",
+    "url": "https://www.youm7.com/story/2026/12/9/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A8%D9%8A-%D8%A5%D8%B3-%D9%81%D9%8A-%D8%B6%D8%AF-%D8%A3%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84/7649677",
     "source": "اليوم السابع"
+   },
+   {
+    "title": "سيميوني يتجاوز خسارة أتلتيكو مدريد \"المجنونة\" قبل مواجهة آيندهوفن في دوري أبطال أوروبا",
+    "url": "https://gate.ahram.org.eg/News/6029516.aspx",
+    "source": "بوابة الأهرام"
    }
-  ]
+  ],
+  "status": "needs_draft",
+  "brief": "تغطية مباشرة لمباراة آيندهوفن وأتلتيكو مدريد في دوري أبطال أوروبا"
  },
  {
-  "title": "zamalek sc",
-  "traffic": "200+",
-  "score": 386.4,
-  "published": "2026-12-09T10:30:00-08:00",
+  "title": "سعر الذهب",
+  "traffic": "1000+",
+  "score": 1990.6,
+  "published": "2026-12-09T11:40:00-08:00",
   "news": [
    {
-    "title": "خلال أيام.. الزمالك يعلن موعد الافتتاح التجريبي لمتجره الرسمي",
-    "url": "https://www.masrawy.com/sports/sports_news/details/2026/12/9/3091594/%D8%AE%D9%84%D8%A7%D9%84-%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A-%D9%84%D9%85%D8%AA%D8%AC%D8%B1%D9%87-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A",
+    "title": "أسعار الذهب فى مصر ترتفع قبل قرار الفائدة الأمريكية",
+    "url": "https://www.youm7.com/story/2026/12/9/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-%D9%82%D8%A8%D9%84-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9/7644097",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "\"لا تتسرعوا في البيع أو الشراء\".. 3 مؤشرات تحسم اتجاه أسعار الذهب بعد قرار الفيدرالي",
+    "url": "https://www.masrawy.com/news/news_economy/details/2026/12/9/3091510/-%D9%84%D8%A7-%D8%AA%D8%AA%D8%B3%D8%B1%D8%B9%D9%88%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9-%D8%A3%D9%88-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D8%A1-3-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AD%D8%B3%D9%85-%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A8%D8%B9%D8%AF-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A",
     "source": "Masrawy"
    },
    {
-    "title": "الزمالك يزف بشرى سارة لجماهيره قبل مواجهة المصري في الدوري",
-    "url": "https://twaslnews1.twaslnews.com/9211318/",
-    "source": "شبكة تواصل الإخبارية"
-   },
-   {
-    "title": "هشام نصر يتفقد أول متجر رسمي لنادي الزمالك قبل الافتتاح",
-    "url": "https://www.vetogate.com/5787866",
-    "source": "فيتو"
+    "title": "سعر الذهب اليوم الأربعاء 9-12-2026 في مصر",
+    "url": "https://gate.ahram.org.eg/News/6030172.aspx",
+    "source": "بوابة الأهرام"
    }
   ],
   "status": "needs_draft",
-  "brief": "خلال أيام.. الزمالك يعلن موعد الافتتاح التجريبي لمتجره الرسمي"
+  "brief": "أسعار الذهب فى مصر ترتفع قبل قرار الفائدة الأمريكية"
  },
  {
-  "title": "discord checkpoint",
-  "traffic": "200+",
-  "score": 358.3,
-  "published": "2026-12-09T09:30:00-08:00",
+  "title": "دورتموند ضد الإنتر",
+  "traffic": "1000+",
+  "score": 1938.4,
+  "published": "2026-12-09T11:20:00-08:00",
   "news": [
    {
-    "title": "How to See Discord Checkpoint Lab 2026—All Stats & How To Create Checkpoint Character",
-    "url": "https://insider-gaming.com/discord-checkpoint-lab-2026-all-stats-create-character/",
-    "source": "Insider Gaming"
+    "title": "تغطية مباشرة لمباراة بوروسيا دورتموند وإنتر ميلان في دوري أبطال أوروبا",
+    "url": "https://ajel.sa/sports/3ew3vklhv",
+    "source": "صحيفة عاجل"
    },
    {
-    "title": "Discord Prepares Checkpoint 2026 With Custom Avatar Features",
-    "url": "https://demokratis.co.id/en/discord-checkpoint-2026-avatar-features",
-    "source": "Demokratis.co.id"
+    "title": "كيفو يتطلع لظهور إنتر ميلان بأفضل صورة ممكنة على ملعب دورتموند",
+    "url": "https://gate.ahram.org.eg/News/6029586.aspx",
+    "source": "بوابة الأهرام"
    },
    {
-    "title": "Discord Targets December for Checkpoint 2026 Rollout",
-    "url": "https://suaragarut.id/en/discord-checkpoint-2026-release",
-    "source": "SuaraGarut.ID"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "How to See Discord Checkpoint Lab 2026—All Stats & How To Create Checkpoint Character"
- },
- {
-  "title": "بالميراس ضد تولوكا",
-  "traffic": "200+",
-  "score": 354.0,
-  "published": "2026-12-09T09:20:00-08:00",
-  "news": [
-   {
-    "title": "ما القنوات الناقلة لمباراة بالميراس وتولكا في كأس العالم للأندية الإنتركونتيننتال 2026؟ وكيف تشاهدها عبر الإنترنت؟",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D9%8A%D8%B1%D8%A7%D8%B3-%D9%88%D8%AA%D9%88%D9%84%D9%83%D8%A7-%D9%81%D9%8A-%D9%83%D8%A7%D9%94%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%84%D8%A7%D9%94%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%83%D9%88%D9%86%D8%AA%D9%8A%D9%86%D9%86%D8%AA%D8%A7%D9%84-2026-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt311e343991267f4a",
-    "source": "Kooora"
-   },
-   {
-    "title": "بالميراس ضد تولوكا..هدفان في 5 دقائق وتعادل مثير في الشوط الأول (فيديو)",
-    "url": "https://www.youm7.com/story/2026/12/9/%D8%A8%D8%A7%D9%84%D9%85%D9%8A%D8%B1%D8%A7%D8%B3-%D8%B6%D8%AF-%D8%AA%D9%88%D9%84%D9%88%D9%83%D8%A7-%D9%87%D8%AF%D9%81%D8%A7%D9%86-%D9%81%D9%8A-5-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D9%88%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D8%AB%D9%8A%D8%B1-%D9%81%D9%8A/7649582",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "الإعلان عن رعاة كأس القارات للأندية",
-    "url": "https://al-sharq.com/article/09/12/2026/%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%B9%D9%86-%D8%B1%D8%B9%D8%A7%D8%A9-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9",
-    "source": "جريدة الشرق"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "ما القنوات الناقلة لمباراة بالميراس وتولكا في كأس العالم للأندية الإنتركونتيننتال 2026؟ وكيف تشاهدها عبر الإنترنت؟"
- },
- {
-  "title": "إبراهيم عادل",
-  "traffic": "100+",
-  "score": 198.4,
-  "published": "2026-12-09T10:50:00-08:00",
-  "news": [
-   {
-    "title": "إبراهيم عادل يربح مليون يورو في بورصة اللاعبين بعد تألقه مع نوردشيلاند",
-    "url": "https://www.youm7.com/story/2026/12/9/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%B9%D8%A7%D8%AF%D9%84-%D9%8A%D8%B1%D8%A8%D8%AD-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%8A%D9%88%D8%B1%D9%88-%D9%81%D9%8A-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%86-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%A3%D9%84%D9%82%D9%87/7649239",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "إبراهيم عادل يشارك في تعادل نورشيلاند أمام لينجبي",
-    "url": "https://www.filgoal.com/articles/543456",
+    "title": "إنتر يعلن إصابة كارلوس أوجوستو في السمانة",
+    "url": "https://www.filgoal.com/articles/543540",
     "source": "FilGoal"
-   },
-   {
-    "title": "بين ضياع حلم خيتافي والتألق في نوردشيلاند.. هل يحاكى إبراهيم عادل تجربة زيدان في الدنمارك؟",
-    "url": "https://www.btolat.com/news/417410",
-    "source": "بطولات"
    }
   ],
   "status": "needs_draft",
-  "brief": "إبراهيم عادل يربح مليون يورو في بورصة اللاعبين بعد تألقه مع نوردشيلاند"
+  "brief": "تغطية مباشرة لمباراة بوروسيا دورتموند وإنتر ميلان في دوري أبطال أوروبا"
  },
  {
-  "title": "نبيه بري",
-  "traffic": "100+",
-  "score": 183.6,
-  "published": "2026-12-09T09:50:00-08:00",
+  "title": "نفط",
+  "traffic": "200+",
+  "score": 398.1,
+  "published": "2026-12-09T11:40:00-08:00",
   "news": [
    {
-    "title": "ماذا تعني إحالة قضية متفجرات حزب الله إلى المجلس العدلي؟",
-    "url": "https://www.bbc.com/arabic/articles/cr782qyw399eo",
-    "source": "BBC"
-   },
-   {
-    "title": "لبنان بين الدولة وحزب الله.. إلى أين تتجه أزمة متفجرات ضهر البيدر؟",
-    "url": "https://www.mc-doualiya.com/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%86%D9%82%D8%A7%D8%B4-%D9%85%D9%88%D9%86%D8%AA-%D9%83%D8%A7%D8%B1%D9%84%D9%88-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9/20261209-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A5%D9%84%D9%89-%D8%A3%D9%8A%D9%86-%D8%AA%D8%AA%D8%AC%D9%87-%D8%A3%D8%B2%D9%85%D8%A9-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1",
-    "source": "مونت كارلو الدولية"
-   },
-   {
-    "title": "بري يحذر من تداعيات \"يصعب احتواؤها\" على خلفية قضية ضهر البيدر",
-    "url": "https://www.alarabiya.net/arab-and-world/2026/12/08/%D8%A8%D8%B1%D9%8A-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D9%8A%D8%B5%D8%B9%D8%A8-%D8%A7%D8%AD%D8%AA%D9%88%D8%A7%D8%A4%D9%87%D8%A7-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+    "title": "النفط يتراجع مع ارتفاع مخزونات الخام في أميركا.. وبرنت يتداول دون 91 دولاراً",
+    "url": "https://www.alarabiya.net/aswaq/oil-and-gas/2026/12/09/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B9-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%85%D8%AE%D8%B2%D9%88%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D9%88%D8%A8%D8%B1%D9%86%D8%AA-%D9%8A%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%AF%D9%88%D9%86-91-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7-",
     "source": "العربية"
+   },
+   {
+    "title": "أسعار النفط ترتفع وسط تصاعد الهجمات على الناقلات",
+    "url": "https://asharqbusiness.com/financial-markets/159474/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D9%88%D9%85-8-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026/",
+    "source": "الشرق بلومبرغ"
+   },
+   {
+    "title": "معهد البترول الأمريكي: ارتفاع مخزونات النفط والبنزين في الولايات المتحدة",
+    "url": "https://www.masrawy.com/news/news_economy/details/2026/12/9/3091264/%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%85%D8%AE%D8%B2%D9%88%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D9%84%D8%A8%D9%86%D8%B2%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+    "source": "Masrawy"
    }
   ],
   "status": "needs_draft",
-  "brief": "ماذا تعني إحالة قضية متفجرات حزب الله إلى المجلس العدلي؟"
+  "brief": "النفط يتراجع مع ارتفاع مخزونات الخام في أميركا.. وبرنت يتداول دون 91 دولاراً"
+ },
+ {
+  "title": "الدولار",
+  "traffic": "200+",
+  "score": 398.1,
+  "published": "2026-12-09T11:40:00-08:00",
+  "news": [
+   {
+    "title": "سعر الدولار في مصر يسجل مكاسب جديدة أعلى مستوى 54 جنيهاً",
+    "url": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/09/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%B3%D8%AC%D9%84-%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-54-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-",
+    "source": "العربية"
+   },
+   {
+    "title": "تعرف على سعر الدولار مقابل الجنيه في البنك المركزى المصرى",
+    "url": "https://www.youm7.com/story/2026/12/9/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%89-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%89/7649446",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "ارتفاع سعر الدولار مقابل الجنيه في 10 بنوك مع نهاية تعاملات الأربعاء",
+    "url": "https://www.masrawy.com/news/news-banking/details/2026/12/9/3091553/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-10-%D8%A8%D9%86%D9%88%D9%83-%D9%85%D8%B9-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1",
+    "source": "Masrawy"
+   }
+  ]
+ },
+ {
+  "title": "dortmund vs inter",
+  "traffic": "200+",
+  "score": 392.8,
+  "published": "2026-12-09T11:30:00-08:00",
+  "news": [
+   {
+    "title": "Noch ein Ausfall: Drei Überraschungen im BVB-Kader",
+    "url": "https://www.fussballtransfers.com/a7996670314874501193-noch-ein-ausfall-drei-ueberraschungen-im-bvb-kader",
+    "source": "Fussball Transfers"
+   },
+   {
+    "title": "Lautaro und Thuram von Beginn an bei Inter in Dortmund",
+    "url": "https://www.tufutbolero.com/de/nachrichten/lautaro-und-thuram-von-beginn-an-bei-inter-in-dortmund-40168b",
+    "source": "Tu Futbolero"
+   },
+   {
+    "title": "Dortmund gegen Inter Mailand - zwei europäische Top-Klubs treffen aufeinander",
+    "url": "https://www.ardmediathek.de/video/ard-mittagsmagazin/dortmund-gegen-inter-mailand-zwei-europaeische-top-klubs-treffen-aufeinander/sportschau/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvc3BvcnRzY2hhdS1mZm1wZWctdmlkZW8tMTAwMDMwNTM4NQ",
+    "source": "ARD Mediathek"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Noch ein Ausfall: Drei Überraschungen im BVB-Kader"
+ },
+ {
+  "title": "مصطفى محمد",
+  "traffic": "200+",
+  "score": 392.8,
+  "published": "2026-12-09T11:30:00-08:00",
+  "news": [
+   {
+    "title": "3 عروض على طاولة كونيا سبور لضم مصطفى محمد في انتقالات يناير",
+    "url": "https://www.youm7.com/story/2026/12/9/3-%D8%B9%D8%B1%D9%88%D8%B6-%D8%B9%D9%84%D9%89-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%83%D9%88%D9%86%D9%8A%D8%A7-%D8%B3%D8%A8%D9%88%D8%B1-%D9%84%D8%B6%D9%85-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%D9%81%D9%8A/7649566",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "3 عروض على طاولة مصطفى محمد للرحيل عن قونيا سبور في الميركاتو الشتوي",
+    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/3-%D8%B9%D8%B1%D9%88%D8%B6-%D8%B9%D9%84%D9%89-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%D9%84%D9%84%D8%B1%D8%AD%D9%8A%D9%84-%D8%B9%D9%86-%D9%82%D9%88%D9%86%D9%8A%D8%A7-%D8%B3%D8%A8%D9%88%D8%B1",
+    "source": "winwin"
+   },
+   {
+    "title": "بعد 6 سنوات.. مصطفى محمد على موعد مع تكرار إنجازه التاريخي",
+    "url": "https://www.youlyou.com/109972",
+    "source": "https://www.youlyou.com/"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "3 عروض على طاولة كونيا سبور لضم مصطفى محمد في انتقالات يناير"
+ },
+ {
+  "title": "gold price",
+  "traffic": "200+",
+  "score": 387.7,
+  "published": "2026-12-09T11:20:00-08:00",
+  "news": [
+   {
+    "title": "Gold gains as dollar takes a breather, investors await Fed verdict",
+    "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
+    "source": "Reuters"
+   },
+   {
+    "title": "The price of gold today, Dec. 9, 2026 — and the best places to buy",
+    "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-9-2026/",
+    "source": "CNBC"
+   },
+   {
+    "title": "Gold price today, Wednesday, December 9, 2026: Gold prices open lower ahead of widely expected Fed decision",
+    "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-9-2026-gold-prices-open-lower-ahead-of-widely-expected-fed-decision-122106230.html",
+    "source": "Yahoo Finance"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Gold gains as dollar takes a breather, investors await Fed verdict"
  }
 ]
