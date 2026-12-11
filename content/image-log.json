@@ -8,7 +8,9 @@
   "owner": "Bryan Berlin",
   "licence": "CC BY-SA 4.0",
   "retrieved": "2026-12-11",
-  "credit_line": "تصوير: Bryan Berlin / ويكيميديا كومنز — رخصة CC BY-SA 4.0"
+  "credit_line": "تصوير: Bryan Berlin / ويكيميديا كومنز — رخصة CC BY-SA 4.0",
+  "reuse_basis": "CC BY-SA 4.0 via Wikimedia Commons: reuse allowed, including commercial use, provided the photographer and the licence are credited and any adaptation carries the same licence. Credit line and licence appear under the picture.",
+  "changes": "Centre-cropped to 16:9 and resized to 1200x675, converted to WebP, plus a 1200x630 JPEG for link previews. Nothing added or removed; no watermark or logo cropped out."
  },
  {
   "slug": "mokwena-20-wins-pyramids-dec11",
@@ -19,7 +21,9 @@
   "owner": "Carlo Bruil Fotografie",
   "licence": "CC BY 2.0",
   "retrieved": "2026-12-11",
-  "credit_line": "تصوير: Carlo Bruil Fotografie / ويكيميديا كومنز — رخصة CC BY 2.0"
+  "credit_line": "تصوير: Carlo Bruil Fotografie / ويكيميديا كومنز — رخصة CC BY 2.0",
+  "reuse_basis": "CC BY 2.0 via Wikimedia Commons: reuse allowed, including commercial use, with credit to the photographer and the licence. Credit line and licence appear under the picture.",
+  "changes": "Cropped to 16:9 keeping his face and hands, resized to 1200x675, converted to WebP, plus a 1200x630 JPEG for link previews. No retouching; no watermark or logo cropped out."
  },
  {
   "slug": "zamalek-refereeing-complaint-dec11",
@@ -30,6 +34,8 @@
   "owner": "Hassan Hamdy wahidy",
   "licence": "Public domain",
   "retrieved": "2026-12-11",
-  "credit_line": "تصوير: Hassan Hamdy wahidy / ويكيميديا كومنز — ملكية عامة"
+  "credit_line": "تصوير: Hassan Hamdy wahidy / ويكيميديا كومنز — ملكية عامة",
+  "reuse_basis": "Public domain on Wikimedia Commons (uploader's own work, released PD): no permission or attribution needed. Credit given anyway.",
+  "changes": "Rotated 90 degrees to upright, cropped to 16:9, resized to 1200x675, converted to WebP, plus a 1200x630 JPEG for link previews. No watermark or logo cropped out."
  }
 ]
