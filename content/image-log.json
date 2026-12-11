@@ -1,13 +1,35 @@
 [
-  {
-    "slug": "marmoush-wright-criticism-dec11",
-    "file": "/static/img/marmoush-wright.webp",
-    "what": "Omar Marmoush in Egypt kit, Argentina v Egypt, 2026 World Cup",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Omar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg",
-    "source_file": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Omar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg",
-    "owner": "Bryan Berlin",
-    "licence": "CC BY-SA 4.0",
-    "retrieved": "2026-12-11",
-    "credit_line": "تصوير: Bryan Berlin / ويكيميديا كومنز — رخصة CC BY-SA 4.0"
-  }
+ {
+  "slug": "marmoush-wright-criticism-dec11",
+  "file": "/static/img/marmoush-wright.webp",
+  "what": "Omar Marmoush in Egypt kit, Argentina v Egypt, 2026 World Cup",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Omar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Omar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg",
+  "owner": "Bryan Berlin",
+  "licence": "CC BY-SA 4.0",
+  "retrieved": "2026-12-11",
+  "credit_line": "تصوير: Bryan Berlin / ويكيميديا كومنز — رخصة CC BY-SA 4.0"
+ },
+ {
+  "slug": "mokwena-20-wins-pyramids-dec11",
+  "file": "/static/img/mokwena-20-wins.webp",
+  "what": "Rulani Mokwena in a yellow beanie, Mamelodi Sundowns training top (RM initials), from his Sundowns spell",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Rulani_Mokwena.jpg",
+  "source_file": "/downloads/cm_mokwena.jpg (Wikimedia Commons original)",
+  "owner": "Carlo Bruil Fotografie",
+  "licence": "CC BY 2.0",
+  "retrieved": "2026-12-11",
+  "credit_line": "تصوير: Carlo Bruil Fotografie / ويكيميديا كومنز — رخصة CC BY 2.0"
+ },
+ {
+  "slug": "zamalek-refereeing-complaint-dec11",
+  "file": "/static/img/zamalek-refereeing-complaint.webp",
+  "what": "Zamalek fans tifo in the stands, Cairo International Stadium, CAF Confederation Cup v CR Belouizdad",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Zamalek_SC_fans_Tifo_against_CR_Belouizdad,_Cairo_Stadium,_Confederation_Cup_02.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/0/03/Zamalek_SC_fans_Tifo_against_CR_Belouizdad%2C_Cairo_Stadium%2C_Confederation_Cup_02.jpg",
+  "owner": "Hassan Hamdy wahidy",
+  "licence": "Public domain",
+  "retrieved": "2026-12-11",
+  "credit_line": "تصوير: Hassan Hamdy wahidy / ويكيميديا كومنز — ملكية عامة"
+ }
 ]
