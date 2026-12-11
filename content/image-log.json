@@ -37,5 +37,31 @@
   "credit_line": "تصوير: Hassan Hamdy wahidy / ويكيميديا كومنز — ملكية عامة",
   "reuse_basis": "Public domain on Wikimedia Commons (uploader's own work, released PD): no permission or attribution needed. Credit given anyway.",
   "changes": "Rotated 90 degrees to upright, cropped to 16:9, resized to 1200x675, converted to WebP, plus a 1200x630 JPEG for link previews. No watermark or logo cropped out."
+ },
+ {
+  "slug": "sahure-burial-chamber-abusir-dec11",
+  "file": "/static/img/sahure-burial-chamber.webp",
+  "what": "Pyramid of Sahure at Abusir with the mortuary temple columns in front",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Sahure_at_Abusir.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/thumb/.../Pyramid_of_Sahure_at_Abusir.jpg (fetched at width 1600)",
+  "owner": "Chanel Wheeler",
+  "licence": "CC BY-SA 2.0",
+  "retrieved": "2026-12-11",
+  "credit_line": "تصوير: Chanel Wheeler / ويكيميديا كومنز — رخصة CC BY-SA 2.0",
+  "reuse_basis": "CC BY-SA 2.0 via Wikimedia Commons: reuse allowed, including commercial use, with credit to the photographer and the licence, adaptations shared under the same licence. Credit and licence shown under the picture.",
+  "changes": "Cropped to 16:9 and resized to 1200x675, converted to WebP, plus a 1200x630 JPEG for link previews. Nothing added or removed; no watermark cropped out."
+ },
+ {
+  "slug": "ahly-qamsan-coach-dec11",
+  "file": "/static/img/ahly-qamsan-coach.webp",
+  "what": "Sami Qamsan, Al Ahly head coach, in club training kit on the pitch",
+  "source_page": "https://www.alahlyegypt.com/ar/news/article/ (official club announcement, 11 Dec 2026)",
+  "source_file": "https://alahly-images.s3.us-east-2.amazonaws.com/Article/original/76879-6b0c3a27527c1.jpg",
+  "owner": "Al Ahly SC (official club website)",
+  "licence": "None granted - publisher photograph used under the site's editorial practice",
+  "retrieved": "2026-12-11",
+  "credit_line": "تصوير: الموقع الرسمي للنادي الأهلي",
+  "reuse_basis": "Publisher photograph from the club's own official announcement page. No licence granted and no permission requested: used under Belal's standing editorial practice of crediting the owner, with the risk accepted knowingly. No free photograph of this subject exists on Wikimedia Commons. Take down on request.",
+  "changes": "Cropped to 16:9 and resized to 1200x675, converted to WebP, plus a 1200x630 JPEG for link previews. Nothing added or removed; the club crest on the training top is part of the original picture, not added."
  }
 ]
