@@ -2,6 +2,7 @@
 """Static site generator for ترنداوي. No dependencies."""
 import json
 import re, html, pathlib, shutil, datetime, re, sys
+from urllib.parse import quote as qt
 
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "out"
@@ -103,7 +104,9 @@ def chip(p):
     c = CATS[p["category"]]
     return f'<a class="chip" style="--accent:{c["accent"]}" href="/category/{p["category"]}.html">{esc(c["name"])}</a>'
 
-def head(title, desc, canonical, extra="", og_image=None):
+def head(title, desc, canonical, extra="", og_image=None, og_title=None, og_type="website"):
+    ogt = og_title if og_title else title
+    ogimg = og_image if og_image else CFG["base"] + "/static/og-default.jpg"
     return f'''<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -113,13 +116,20 @@ def head(title, desc, canonical, extra="", og_image=None):
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{CFG["base"]}{canonical}">
 <meta name="google-site-verification" content="1sTBoAhXSh2XFjfjFvHQQxM1R_0UhxCC2Y4VDhHNyhg">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{esc(CFG["name"])}">
-<meta property="og:title" content="{esc(title)}">
+<meta property="og:title" content="{esc(ogt)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{CFG["base"]}{canonical}">
-<meta property="og:image" content="{esc(og_image) if og_image else CFG["base"] + "/static/og-default.webp"}">
+<meta property="og:image" content="{esc(ogimg)}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(ogt)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(ogt)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{esc(ogimg)}">
 <link rel="alternate" type="application/rss+xml" title="{esc(CFG["name"])}" href="/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -244,7 +254,7 @@ def build_article(p, posts, now):
         "publisher": {"@type": "Organization", "name": CFG["name"]},
         "mainEntityOfPage": f'{CFG["base"]}/article/{p["slug"]}.html',
     }, ensure_ascii=False)
-    body = f'''{head(p["title"] + " | " + CFG["name"], p["summary"], f'/article/{p["slug"]}.html', f'<script type="application/ld+json">{ld}</script>', og_image=(CFG["base"] + p["image"] if p.get("image") else None))}
+    body = f'''{head(p["title"] + " | " + CFG["name"], p["summary"], f'/article/{p["slug"]}.html', f'<script type="application/ld+json">{ld}</script>', og_image=(CFG["base"] + "/og/" + p["slug"] + ".jpg" if p.get("image") else None), og_title=p["title"], og_type="article")}
 {header(f'/category/{p["category"]}.html')}
 <main class="wrap article-wrap">
   <article class="article">
@@ -258,7 +268,7 @@ def build_article(p, posts, now):
     <div class="article-body">{"".join(blocks)}</div>
     <div class="sources"><h3>المصادر</h3><ul>{sources}</ul><p class="src-note">ننسب المعلومات إلى مصادرها، والصياغة هنا من تحرير {esc(CFG["name"])}.</p></div>
     <div class="tags">{tags}</div>
-    <div class="share"><span>شارك:</span><a href="https://wa.me/?text={esc(p["title"])}" target="_blank" rel="noopener">واتساب</a><a href="https://twitter.com/intent/tweet?text={esc(p["title"])}" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/sharer/sharer.php?u={CFG["base"]}/article/{p["slug"]}.html" target="_blank" rel="noopener">فيسبوك</a></div>
+    <div class="share"><span>شارك:</span><a href="https://wa.me/?text={esc(qt(p["title"] + " " + CFG["base"] + "/article/" + p["slug"], safe=""))}" target="_blank" rel="noopener">واتساب</a><a href="https://twitter.com/intent/tweet?text={esc(qt(p["title"], safe=""))}&url={esc(qt(CFG["base"] + "/article/" + p["slug"], safe=""))}" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/sharer/sharer.php?u={esc(qt(CFG["base"] + "/article/" + p["slug"], safe=""))}" target="_blank" rel="noopener">فيسبوك</a></div>
   </article>
   <aside class="rail article-rail">
     <div class="box"><h3 class="box-title">اقرأ كمان</h3>{"".join(f'<a class="rail-item" href="/article/{r["slug"]}.html"><b>{esc(r["title"])}</b><span>{rel(r["dt"], now)}</span></a>' for r in related)}</div>
@@ -345,6 +355,33 @@ def build_feeds(posts):
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {CFG['base']}/sitemap.xml\nSitemap: {CFG['base']}/sitemap-all.xml\n", encoding="utf-8")
 
 
+def build_og_images(posts):
+    """Share-preview JPEGs: 1200x630, centre-cropped from each post image. WhatsApp and
+    Facebook crawlers drop WebP previews, so og:image must be JPEG."""
+    from PIL import Image
+    ogdir = OUT / "og"
+    ogdir.mkdir(exist_ok=True)
+    def make(src, dst):
+        try:
+            im = Image.open(src).convert("RGB")
+        except Exception:
+            return
+        w, h = im.size
+        tr = 1200 / 630
+        if w / h > tr:
+            nw = int(h * tr); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+        else:
+            nh = int(w / tr); im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+        im.resize((1200, 630), Image.LANCZOS).save(dst, "JPEG", quality=88, optimize=True)
+    make(ROOT / "static" / "og-default.webp", OUT / "static" / "og-default.jpg")
+    for p in posts:
+        if not p.get("image"):
+            continue
+        src = ROOT / p["image"].lstrip("/")
+        if src.exists():
+            make(src, ogdir / (p["slug"] + ".jpg"))
+
+
 def clean_urls():
     """Rewrite emitted HTML to canonical clean URLs (no .html), matching Cloudflare Pages routing."""
     for f in OUT.rglob("*.html"):
@@ -360,6 +397,7 @@ def main():
     OUT.mkdir()
     shutil.copytree(ROOT / "static", OUT / "static")
     posts = load_posts()
+    build_og_images(posts)
     now = datetime.datetime.now(CAIRO)
     build_index(posts, now)
     for p in posts: build_article(p, posts, now)
