@@ -340,8 +340,9 @@ def build_feeds(posts):
         sm += f'<url><loc>{CFG["base"] + u}</loc><lastmod>{lm}</lastmod></url>'
     sm += "</urlset>"
     (OUT / "sitemap.xml").write_text(sm, encoding="utf-8")
+    (OUT / "sitemap-all.xml").write_text(sm, encoding="utf-8")
     (OUT / "3c1617088ed4ca3c50fa570894d5bb20.txt").write_text("3c1617088ed4ca3c50fa570894d5bb20", encoding="utf-8")
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {CFG['base']}/sitemap.xml\n", encoding="utf-8")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {CFG['base']}/sitemap.xml\nSitemap: {CFG['base']}/sitemap-all.xml\n", encoding="utf-8")
 
 
 def clean_urls():

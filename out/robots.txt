@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://trendawy.pages.dev/sitemap.xml
+Sitemap: https://trendawy.pages.dev/sitemap-all.xml
