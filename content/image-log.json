@@ -128,5 +128,18 @@
   "credit_line": "تصوير: عبد الرحمن 1990 / ويكيميديا كومنز — رخصة CC BY-SA 4.0",
   "reuse_basis": "CC BY-SA 4.0 via Wikimedia Commons: reuse allowed, including commercial use, with credit to the photographer and the licence, adaptations shared under the same licence. Credit and licence shown under the picture.",
   "changes": "Cropped from 1920x1080 to a 16:9 band centred on the building, resized to 1200x675, converted to WebP, plus the build's 1200x630 JPEG for link previews. Nothing added or removed; no watermark in the original."
+ },
+ {
+  "slug": "imf-final-reviews-2-3-billion-dec12",
+  "file": "/static/img/imf-final-reviews.webp",
+  "what": "The International Monetary Fund headquarters building in Washington, D.C.",
+  "source_page": "https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg",
+  "source_file": "https://commons.wikimedia.org/wiki/Special:FilePath/IMF_building_HR.jpg?width=1800",
+  "owner": "International Monetary Fund (IMF)",
+  "licence": "Public domain (IMF own photograph, released on Wikimedia Commons as public domain)",
+  "retrieved": "2026-12-12",
+  "credit_line": "تصوير: صندوق النقد الدولي — ملكية عامة",
+  "reuse_basis": "Public domain on Wikimedia Commons: no restrictions on reuse, commercial or otherwise. Credit given as a courtesy and for transparency.",
+  "changes": "Cropped from 1920x1517 to a 16:9 band on the building, resized to 1200x675, converted to WebP, plus the build's 1200x630 JPEG for link previews. Nothing added or removed."
  }
 ]
