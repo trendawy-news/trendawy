@@ -1,133 +1,56 @@
 [
  {
-  "title": "منخفض جوي",
-  "traffic": "2000+",
-  "score": 3162.3,
-  "published": "2026-12-11T19:40:00-08:00",
-  "news": [
-   {
-    "title": "تحذير من الأرصاد بشأن طقس الأسبوع المقبل بمصر.. منخفض جوي يضرب البلاد",
-    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/11/%D8%A8%D8%B9%D8%AF-%D9%85%D9%88%D8%AC%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D9%88%D9%8A-%D9%8A%D8%B6%D8%B1%D8%A8-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
-    "source": "العربية"
-   },
-   {
-    "title": "«هدوء ما قبل العاصفة».. الأرصاد تكشف تفاصيل حالة الطقس وموعد المنخفض الجوى القادم",
-    "url": "https://www.almasryalyoum.com/news/details/4435350",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "منخفض جوي قطبي جديد يضرب البلاد| الأرصاد تحذر من عودة الموجة الباردة الأسبوع المقبل",
-    "url": "https://gate.ahram.org.eg/News/6030929.aspx",
-    "source": "بوابة الأهرام"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "تحذير من الأرصاد بشأن طقس الأسبوع المقبل بمصر.. منخفض جوي يضرب البلاد"
- },
- {
-  "title": "إسرائيل",
-  "traffic": "2000+",
-  "score": 3128.8,
-  "published": "2026-12-11T19:30:00-08:00",
-  "news": [
-   {
-    "title": "تحليل: بعد إزاحته عن السلطة وانتقاله إلى المعارضة، نتنياهو يخطط للعودة إلى الحكم",
-    "url": "https://www.bbc.com/arabic/articles/cvrlgwgeg21po",
-    "source": "BBC"
-   },
-   {
-    "title": "رحيل نتنياهو ووصول إيزنكوت.. ما الذي سيتغير في غزة؟",
-    "url": "https://arabic.cnn.com/middle-east/video/2026/12/12/v206950-what-israels-new-prime-minister-means-for-gaza-pkg",
-    "source": "CNN Arabic"
-   },
-   {
-    "title": "الحكومة الإسرائيلية الـ38.. ماذا نعرف عن أبرز الوزراء ومواقفهم؟",
-    "url": "https://www.ajnet.me/news/2026/12/11/%D9%85%D9%86-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D9%84%D9%89-%D8%BA%D9%88%D9%84%D8%A7%D9%86-%D9%85%D9%86-%D9%87%D9%85-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%88%D8%AC%D9%88%D9%87",
-    "source": "الجزيرة نت"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "تحليل: بعد إزاحته عن السلطة وانتقاله إلى المعارضة، نتنياهو يخطط للعودة إلى الحكم"
- },
- {
-  "title": "погода",
+  "title": "سعر",
   "traffic": "1000+",
-  "score": 1709.3,
-  "published": "2026-12-11T20:50:00-08:00",
+  "score": 1883.9,
+  "published": "2026-12-12T00:10:00-08:00",
   "news": [
    {
-    "title": "Прогноз погоды в Израиле на неделю: дожди и снег - с передышками",
-    "url": "https://www.vesty.co.il/main/article/skwomw9gmg",
-    "source": "Vesty.co.il"
+    "title": "قبل عودة البنوك للعمل.. آخر سعر للدولار يسجل 54.38 جنيه للبيع",
+    "url": "https://www.youm7.com/story/2026/12/12/%D9%82%D8%A8%D9%84-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D9%84%D9%84%D8%B9%D9%85%D9%84-%D8%A2%D8%AE%D8%B1-%D8%B3%D8%B9%D8%B1-%D9%84%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%B3%D8%AC%D9%84-54-38/7651501",
+    "source": "اليوم السابع"
    },
    {
-    "title": "Израиль ждет перемена погоды - где пройдут дожди 12 декабря",
-    "url": "https://cursorinfo.co.il/israel-news/izrail-zhdet-peremena-pogody-gde-projdut-dozhdi-12-dekabrya/",
-    "source": "Cursorinfo"
+    "title": "سعر الدولار أمام الجنيه المصري اليوم السبت",
+    "url": "https://www.mubasher.info/news/21592423/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA",
+    "source": "مباشر"
    },
    {
-    "title": "Небольшая передышка перед новым циклоном: станет немного теплее",
-    "url": "https://news.israelinfo.co.il/150783",
-    "source": "Израиль на ладони - israelinfo"
+    "title": "تعرف على أسعار العملات اليوم الجمعة 11-12-2026 مقابل الجنيه",
+    "url": "https://almalnews.com/2153194/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-11/",
+    "source": "جريدة المال"
    }
-  ],
-  "status": "needs_draft",
-  "brief": "Прогноз погоды в Израиле на неделю: дожди и снег - с передышками"
- },
- {
-  "title": "milwaukee",
-  "traffic": "1000+",
-  "score": 1598.3,
-  "published": "2026-12-11T19:50:00-08:00",
-  "news": [
-   {
-    "title": "LIVE UPDATES | Milwaukee Islamic Dawah Center shooting: 2 dead, 1 hurt",
-    "url": "https://www.fox6now.com/live-blog/news/milwaukee-police-dec-11-2026",
-    "source": "FOX6 News Milwaukee"
-   },
-   {
-    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "url": "https://www.bbc.com/news/articles/cq4gnd3v81dro",
-    "source": "BBC"
-   },
-   {
-    "title": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead",
-    "url": "https://www.reuters.com/world/us/police-respond-shooting-milwaukee-islamic-center-ap-reports-2026-12-11/",
-    "source": "Reuters"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "LIVE UPDATES | Milwaukee Islamic Dawah Center shooting: 2 dead, 1 hurt"
+  ]
  },
  {
   "title": "wetter",
   "traffic": "500+",
-  "score": 918.5,
+  "score": 799.2,
   "published": "2026-12-11T21:50:00-08:00",
   "news": [
    {
-    "title": "Wetter: Wo es glatt werden kann - und wo es viel Schnee gibt",
-    "url": "https://www.zeit.de/news/2026-12/11/wo-es-glatt-werden-kann-und-wo-es-viel-schnee-gibt",
+    "title": "Wetter in Bayern: Schnee und Regen: Drittes Adventswochenende wird ungemütlich",
+    "url": "https://www.zeit.de/news/2026-12/12/schnee-und-regen-drittes-adventswochenende-wird-ungemuetlich",
     "source": "DIE ZEIT"
    },
    {
-    "title": "Berchtesgadener Alpen erwarten weiteren Schneefall mit bis zu 25 Zentimetern Neuschnee",
-    "url": "https://ms-aktuell.de/welt/schneefall-berchtesgadener-alpen-11-12-2026/",
-    "source": "Münster Aktuell"
+    "title": "Etwas Sonne und Sturmböen am Freitag",
+    "url": "https://www.langeoognews.de/langeoog-aktuell/aktuelles/etwas-sonne-und-sturmboeen-am-freitag/",
+    "source": "Langeoog News"
    },
    {
-    "title": "Warnung vor leichtem Schneefall für den Kreis Ravensburg, den Kreis Berchtesgadener Land und weitere Gebiete",
-    "url": "https://www.tixio.de/1389036-warnung-vor-leichtem-schneefall-fuer-den-kreis-ravensburg-den-kreis-berchtesgadener-land-und-weitere-gebiete.html",
-    "source": "tixio - Nachrichten"
+    "title": "So winterlich könnte Nürnbergs dritter Advent werden",
+    "url": "https://nuernberg.t-online.de/region/nuernberg/id_101571120/wetter-in-nuernberg-dwd-warnt-vor-glaette-schnee-moeglich.html",
+    "source": "t-online – Nürnberg"
    }
   ],
   "status": "needs_draft",
-  "brief": "Wetter: Wo es glatt werden kann - und wo es viel Schnee gibt"
+  "brief": "Wetter in Bayern: Schnee und Regen: Drittes Adventswochenende wird ungemütlich"
  },
  {
   "title": "نادي بترول أسيوط",
-  "traffic": "200+",
-  "score": 362.9,
+  "traffic": "500+",
+  "score": 790.6,
   "published": "2026-12-11T21:40:00-08:00",
   "news": [
    {
@@ -136,113 +59,188 @@
     "source": "اليوم السابع"
    },
    {
-    "title": "الدوري المصري - موعد مباراة الأهلي المقبلة ضد بترول أسيوط.. والقنوات الناقلة",
-    "url": "https://www.filgoal.com/articles/543855",
-    "source": "FilGoal"
-   },
-   {
     "title": "بعد الفوز على غزل المحلة.. موعد مباراة الأهلي القادمة",
     "url": "https://www.yallakora.com/egyptian-league/3031/news/577383/%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9-%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D9%85%D8%A9",
     "source": "يلاكورة"
+   },
+   {
+    "title": "الأهلى يطوى صفحة المحلة ويستعد لبترول أسيوط قمصان يصعد 3 ناشئين فى يناير.. واليوم افتتاح بطولة إفريقيا لسيدات السلة",
+    "url": "https://gate.ahram.org.eg/daily/News/205799/69/1038336/%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%89/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%89-%D9%8A%D8%B7%D9%88%D9%89-%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9-%D9%88%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D8%A3%D8%B3%D9%8A%D9%88%D8%B7%D9%82%D9%85%D8%B5%D8%A7%D9%86.aspx",
+    "source": "بوابة الأهرام"
    }
   ]
  },
  {
-  "title": "نفط",
+  "title": "هيثم حسن",
   "traffic": "200+",
-  "score": 345.9,
-  "published": "2026-12-11T21:00:00-08:00",
+  "score": 397.1,
+  "published": "2026-12-12T00:50:00-08:00",
   "news": [
    {
-    "title": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
-    "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-extend-build-to-four-weeks-ade512cb",
-    "source": "WSJ"
-   },
-   {
-    "title": "Grades mixed even as US data shows rise in domestic crude stocks",
-    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D1EC:0-grades-mixed-even-as-us-data-shows-rise-in-domestic-crude-stocks/",
-    "source": "TradingView"
-   },
-   {
-    "title": "EIA: US crude oil inventories up 3.3 million bbl",
-    "url": "https://www.ogj.com/general-interest/economics-markets/news/55422602/eia-us-crude-oil-inventories-up-33-million-bbl",
-    "source": "Oil & Gas Journal"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks"
- },
- {
-  "title": "خضار",
-  "traffic": "200+",
-  "score": 319.7,
-  "published": "2026-12-11T19:50:00-08:00",
-  "news": [
-   {
-    "title": "أسعار الخضروات والفاكهة اليوم الخميس 10-12-2026 في المنوفية",
-    "url": "https://www.youm7.com/story/2026/12/10/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D9%88%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%81%D8%A7%D9%83%D9%87%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-10-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9/7649929",
+    "title": "شبكة بريطانية: أزمة هيثم حسن فى سيلتيك تتصاعد.. والرحيل الحل الأقرب",
+    "url": "https://www.youm7.com/story/2026/12/11/%D8%B4%D8%A8%D9%83%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D8%B2%D9%85%D8%A9-%D9%87%D9%8A%D8%AB%D9%85-%D8%AD%D8%B3%D9%86-%D9%81%D9%89-%D8%B3%D9%8A%D9%84%D8%AA%D9%8A%D9%83-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%84/7651270",
     "source": "اليوم السابع"
    },
    {
-    "title": "السبانخ والجوافة بـ 25جنيها..أسعار أسواق التجزئة اليوم الجمعة فى الغربية",
-    "url": "https://gate.ahram.org.eg/News/6031046.aspx",
-    "source": "بوابة الأهرام"
+    "title": "الدوري الأوروبي - بدون هيثم حسن.. سيلتك يفوز على أومونيا نيقوسيا بثلاثية",
+    "url": "https://www.filgoal.com/articles/543854",
+    "source": "FilGoal"
    },
    {
-    "title": "أسعار الخضروات والفاكهة في سوق العبور اليوم.. ارتفاع الليمون",
-    "url": "https://www.masrawy.com/news/news_economy/details/2026/12/11/3092396/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D9%88%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%81%D8%A7%D9%83%D9%87%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%84%D9%8A%D9%85%D9%88%D9%86-",
-    "source": "Masrawy"
+    "title": "هل اقترب رحيل هيثم حسن عن سيلتيك بعد ما حدث في مباراة أومونيا القبرصي؟",
+    "url": "https://www.almasryalyoum.com/news/details/4435102",
+    "source": "المصري اليوم"
    }
   ],
   "status": "needs_draft",
-  "brief": "أسعار الخضروات والفاكهة اليوم الخميس 10-12-2026 في المنوفية"
+  "brief": "شبكة بريطانية: أزمة هيثم حسن فى سيلتيك تتصاعد.. والرحيل الحل الأقرب"
  },
  {
-  "title": "الكينج محمد منير",
-  "traffic": "100+",
-  "score": 150.1,
-  "published": "2026-12-11T18:50:00-08:00",
+  "title": "إفطار",
+  "traffic": "200+",
+  "score": 386.7,
+  "published": "2026-12-12T00:30:00-08:00",
   "news": [
    {
-    "title": "رابطة نقاد الفن بالصحفيين تناشد وسائل الإعلام تحرى الدقة فيما ينشر عن محمد منير",
-    "url": "https://www.youm7.com/story/2026/12/12/%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D9%86%D9%82%D8%A7%D8%AF-%D8%A7%D9%84%D9%81%D9%86-%D8%A8%D8%A7%D9%84%D8%B5%D8%AD%D9%81%D9%8A%D9%8A%D9%86-%D8%AA%D9%86%D8%A7%D8%B4%D8%AF-%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%AA%D8%AD%D8%B1%D9%89-%D8%A7%D9%84%D8%AF%D9%82%D8%A9-%D9%81%D9%8A%D9%85%D8%A7/7652077",
+    "title": "ارتفاع السكر بسبب الكربوهيدرات",
+    "url": "https://m.youm7.com/Tags/Index?id=3685734&tag=%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D9%83%D8%B1-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D9%83%D8%B1%D8%A8%D9%88%D9%87%D9%8A%D8%AF%D8%B1%D8%A7%D8%AA",
     "source": "اليوم السابع"
    },
    {
-    "title": "تحسن كبير في حالة الفنان محمد منير بعد أزمة السدة الرئوية",
-    "url": "https://www.alarabiya.net/culture-and-art/2026/12/11/%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%84%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-24-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%AA%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%A7%D9%85%D8%B1",
+    "title": "تحب الحلويات وتخشى على مستوى السكر في الدم؟.. 8 حيل تحد من ارتفاعه",
+    "url": "https://www.alarabiya.net/medicine-and-health/2026/12/06/%D8%AA%D8%AD%D8%A8-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D9%88%D9%84%D8%A7-%D8%AA%D8%B1%D9%8A%D8%AF-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D9%83%D8%B1-%D8%AB%D9%85%D8%A7%D9%86%D9%8A-%D8%AD%D9%8A%D9%84-%D8%A8%D8%B3%D9%8A%D8%B7%D8%A9-%D8%AA%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D9%81%D8%B1%D9%82",
     "source": "العربية"
    },
    {
-    "title": "حدث بالفن| أسرة محمد منير تصدر بيانا ويارا السكري تحتفل بعيد ميلاد العوضي",
-    "url": "https://www.masrawy.com/arts/zoom/details/2026/12/12/3092670/-%D8%AD%D8%AF%D8%AB-%D8%A8%D8%A7%D9%84%D9%81%D9%86-%D8%A3%D8%B3%D8%B1%D8%A9-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7-%D9%88%D9%8A%D8%A7%D8%B1%D8%A7-%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D9%8A-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%B9%D9%8A%D8%AF-%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%B6%D9%8A",
+    "title": "8 فوائد للشوفان.. ماذا يحدث لجسمك عند تناوله بانتظام؟...",
+    "url": "https://alghad.com/Section-182/%D8%AD%D9%8A%D8%A7%D8%AA%D9%86%D8%A7/8-%D9%81%D9%88%D8%A7%D8%A6%D8%AF-%D9%84%D9%84%D8%B4%D9%88%D9%81%D8%A7%D9%86-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%AD%D8%AF%D8%AB-%D9%84%D8%AC%D8%B3%D9%85%D9%83-%D8%B9%D9%86%D8%AF-%D8%AA%D9%86%D8%A7%D9%88%D9%84%D9%87-%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D9%85-2106965",
+    "source": "جريدة الغد"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "ارتفاع السكر بسبب الكربوهيدرات"
+ },
+ {
+  "title": "مورغان ستانلي",
+  "traffic": "200+",
+  "score": 358.5,
+  "published": "2026-12-11T23:30:00-08:00",
+  "news": [
+   {
+    "title": "سعر جرام الذهب عيار 21 يسجل هذا المستوى مع إجازة السوق",
+    "url": "https://www.youm7.com/story/2026/12/12/%D8%B3%D8%B9%D8%B1-%D8%AC%D8%B1%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%85%D8%B9-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9/7649535",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "العقود الآجلة للذهب إرتفعت خلال الدورة الأوروبيه",
+    "url": "https://sa.investing.com/news/commodities-news/article-3468364",
+    "source": "Investing.com"
+   },
+   {
+    "title": "ضغوط الفائدة الأمريكية تدفع الذهب للتراجع.. ومجلس الذهب العالمي يراهن على تعافي 2027",
+    "url": "https://www.almasryalyoum.com/news/details/4435154",
+    "source": "المصري اليوم"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "سعر جرام الذهب عيار 21 يسجل هذا المستوى مع إجازة السوق"
+ },
+ {
+  "title": "يارا السكري",
+  "traffic": "200+",
+  "score": 345.9,
+  "published": "2026-12-11T23:00:00-08:00",
+  "news": [
+   {
+    "title": "سجاله مع \"نمبر وان\" يعود من جديد.. العوضي: يتحدى بشخصيتين في رمضان",
+    "url": "https://www.alarabiya.net/culture-and-art/2026/12/10/%D8%B3%D8%AC%D8%A7%D9%84%D9%87-%D9%85%D8%B9-%D9%86%D9%85%D8%A8%D8%B1-%D9%88%D8%A7%D9%86-%D9%8A%D8%B9%D9%88%D8%AF-%D9%85%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%B6%D9%8A-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-%D8%A8%D8%B4%D8%AE%D8%B5%D9%8A%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%B1%D9%85%D8%B6%D8%A7%D9%86",
+    "source": "العربية"
+   },
+   {
+    "title": "يارا السكري تحتفل بعيد ميلاد أحمد العوضي",
+    "url": "https://www.masrawy.com/arts/zoom/details/2026/12/11/3092588/%D9%8A%D8%A7%D8%B1%D8%A7-%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D9%8A-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%B9%D9%8A%D8%AF-%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%B6%D9%8A",
     "source": "Masrawy"
+   },
+   {
+    "title": "استعانة «سلطان الديب» باللواء وليد السيسي.. رهان الواقعية الأمنية في دراما رمضان 2027",
+    "url": "https://almalnews.com/2153252/%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D9%86%D8%A9-%C2%AB%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%8A%D8%A8%C2%BB-%D8%A8%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1-%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D8%B1%D9%87%D8%A7%D9%86/",
+    "source": "جريدة المال"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "سجاله مع \"نمبر وان\" يعود من جديد.. العوضي: يتحدى بشخصيتين في رمضان"
+ },
+ {
+  "title": "إثيل كاترهام",
+  "traffic": "200+",
+  "score": 326.7,
+  "published": "2026-12-11T22:10:00-08:00",
+  "news": [
+   {
+    "title": "رحيل عميدة البشرية.. أكبر معمّرة في العالم تفارق الحياة عن 117 عاما",
+    "url": "https://www.alarabiya.net/last-page/2026/12/12/%D8%B1%D8%AD%D9%8A%D9%84-%D8%B9%D9%85%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D8%A7%D9%83%D8%A8%D8%B1-%D9%85%D8%B9%D9%85-%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%AA%D9%81%D8%A7%D8%B1%D9%82-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B9%D9%86-117-%D8%B9%D8%A7%D9%85%D8%A7",
+    "source": "العربية"
+   },
+   {
+    "title": "إثيل كاترهام.. رحيل أكبر معمّرة في العالم",
+    "url": "https://www.skynewsarabia.com/varieties/1910681-%D8%A5%D8%AB%D9%8A%D9%84-%D9%83%D8%A7%D8%AA%D8%B1%D9%87%D8%A7%D9%85-%D8%B1%D8%AD%D9%8A%D9%84-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D8%B9%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
+    "source": "سكاي نيوز عربية"
+   },
+   {
+    "title": "وفاة أكبر معمرة فى العالم عن عمر ناهز 117 عاما",
+    "url": "https://www.youm7.com/story/2026/12/11/%D9%88%D9%81%D8%A7%D8%A9-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D8%B9%D9%85%D8%B1%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%B9%D9%86-%D8%B9%D9%85%D8%B1-%D9%86%D8%A7%D9%87%D8%B2-117-%D8%B9%D8%A7%D9%85%D8%A7/7652027",
+    "source": "اليوم السابع"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "رحيل عميدة البشرية.. أكبر معمّرة في العالم تفارق الحياة عن 117 عاما"
+ },
+ {
+  "title": "مباراة اليوم",
+  "traffic": "100+",
+  "score": 193.3,
+  "published": "2026-12-12T00:30:00-08:00",
+  "news": [
+   {
+    "title": "بطولة إنكلترا: ماريسكا لا يستطيع الحديث عن رحيله عن تشلسي",
+    "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261211-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A5%D9%86%D9%83%D9%84%D8%AA%D8%B1%D8%A7-%D9%85%D8%A7%D8%B1%D9%8A%D8%B3%D9%83%D8%A7-%D9%84%D8%A7-%D9%8A%D8%B3%D8%AA%D8%B7%D9%8A%D8%B9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B9%D9%86-%D8%B1%D8%AD%D9%8A%D9%84%D9%87-%D8%B9%D9%86-%D8%AA%D8%B4%D9%84%D8%B3%D9%8A",
+    "source": "مونت كارلو الدولية"
+   },
+   {
+    "title": "جدول مباريات اليوم السبت 12 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-12-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt240b24e06e91648c",
+    "source": "Kooora"
+   },
+   {
+    "title": "صدام ناري بين مانشستر سيتي وتشيلسي فى الدوري الإنجليزي الليلة",
+    "url": "https://www.youm7.com/story/2026/12/12/%D8%B5%D8%AF%D8%A7%D9%85-%D9%86%D8%A7%D8%B1%D9%8A-%D8%A8%D9%8A%D9%86-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%88%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%8A-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9/7651111",
+    "source": "اليوم السابع"
    }
   ]
  },
  {
-  "title": "netflix",
+  "title": "pogoda",
   "traffic": "100+",
-  "score": 141.4,
-  "published": "2026-12-11T17:50:00-08:00",
+  "score": 163.4,
+  "published": "2026-12-11T22:10:00-08:00",
   "news": [
    {
-    "title": "Exclusive | Netflix wins rights to FIFA World Cup — as rival says deal puts US soccer momentum in ‘jeopardy’",
-    "url": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/",
-    "source": "New York Post"
+    "title": "Silne śnieżyce uderzą w Polskę. W tych regionach spadnie nawet 30 cm śniegu",
+    "url": "https://wiadomosci.onet.pl/pogoda/do-polski-nadciagaja-silne-sniezyce-wiemy-gdzie-bedzie-sypac-najmocniej-mapy/xtwn3en",
+    "source": "Wiadomości Onet"
    },
    {
-    "title": "Netflix Lands FIFA Men’s World Cup Streaming Rights for 2030 and 2034 for Almost $4 Billion",
-    "url": "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/",
-    "source": "Variety"
+    "title": "Pogoda na weekend. Śnieżyce, zamiecie i oblodzenie [PROGNOZA]",
+    "url": "https://wiadomosci.wp.pl/zima-wkrotce-zaatakuje-polske-nawet-30-cm-sniegu-i-zamiecie-7360524924672480a",
+    "source": "WP Wiadomości"
    },
    {
-    "title": "Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox",
-    "source": "Bloomberg"
+    "title": "Jest okazja, by lepić bałwana i robić orzełki. \"Kto nie musi, niech zrezygnuje z samochodu\"",
+    "url": "https://tvn24.pl/tvnmeteo/polska/jest-okazja-by-lepic-balwana-i-robic-orzelki-kto-nie-musi-niech-zrezygnuje-z-samochodu-w-polsce-spadl-snieg-relacje-st9384419",
+    "source": "TVN24"
    }
   ],
   "status": "needs_draft",
-  "brief": "Exclusive | Netflix wins rights to FIFA World Cup — as rival says deal puts US soccer momentum in ‘jeopardy’"
+  "brief": "Silne śnieżyce uderzą w Polskę. W tych regionach spadnie nawet 30 cm śniegu"
  }
 ]
