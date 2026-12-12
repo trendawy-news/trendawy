@@ -1,104 +1,56 @@
 [
  {
   "title": "سعر",
-  "traffic": "1000+",
-  "score": 1883.9,
+  "traffic": "2000+",
+  "score": 3265.8,
   "published": "2026-12-12T00:10:00-08:00",
   "news": [
    {
-    "title": "قبل عودة البنوك للعمل.. آخر سعر للدولار يسجل 54.38 جنيه للبيع",
-    "url": "https://www.youm7.com/story/2026/12/12/%D9%82%D8%A8%D9%84-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D9%84%D9%84%D8%B9%D9%85%D9%84-%D8%A2%D8%AE%D8%B1-%D8%B3%D8%B9%D8%B1-%D9%84%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%B3%D8%AC%D9%84-54-38/7651501",
+    "title": "سعر الذهب اليوم السبت في مصر.. استقرار عيار 21 وسط ترقب قرارات الفيدرالي",
+    "url": "https://www.youm7.com/story/2026/12/12/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%88%D8%B3%D8%B7/7649534",
     "source": "اليوم السابع"
    },
    {
-    "title": "سعر الدولار أمام الجنيه المصري اليوم السبت",
-    "url": "https://www.mubasher.info/news/21592423/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA",
-    "source": "مباشر"
-   },
-   {
-    "title": "تعرف على أسعار العملات اليوم الجمعة 11-12-2026 مقابل الجنيه",
-    "url": "https://almalnews.com/2153194/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-11/",
-    "source": "جريدة المال"
-   }
-  ]
- },
- {
-  "title": "wetter",
-  "traffic": "500+",
-  "score": 799.2,
-  "published": "2026-12-11T21:50:00-08:00",
-  "news": [
-   {
-    "title": "Wetter in Bayern: Schnee und Regen: Drittes Adventswochenende wird ungemütlich",
-    "url": "https://www.zeit.de/news/2026-12/12/schnee-und-regen-drittes-adventswochenende-wird-ungemuetlich",
-    "source": "DIE ZEIT"
-   },
-   {
-    "title": "Etwas Sonne und Sturmböen am Freitag",
-    "url": "https://www.langeoognews.de/langeoog-aktuell/aktuelles/etwas-sonne-und-sturmboeen-am-freitag/",
-    "source": "Langeoog News"
-   },
-   {
-    "title": "So winterlich könnte Nürnbergs dritter Advent werden",
-    "url": "https://nuernberg.t-online.de/region/nuernberg/id_101571120/wetter-in-nuernberg-dwd-warnt-vor-glaette-schnee-moeglich.html",
-    "source": "t-online – Nürnberg"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Wetter in Bayern: Schnee und Regen: Drittes Adventswochenende wird ungemütlich"
- },
- {
-  "title": "نادي بترول أسيوط",
-  "traffic": "500+",
-  "score": 790.6,
-  "published": "2026-12-11T21:40:00-08:00",
-  "news": [
-   {
-    "title": "الأهلي وبترول أسيوط.. موعد المباراة والقناة الناقلة فى الدوري المصري",
-    "url": "https://www.youm7.com/story/2026/12/12/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D8%A3%D8%B3%D9%8A%D9%88%D8%B7-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%88%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7651152",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "بعد الفوز على غزل المحلة.. موعد مباراة الأهلي القادمة",
-    "url": "https://www.yallakora.com/egyptian-league/3031/news/577383/%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9-%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D9%85%D8%A9",
-    "source": "يلاكورة"
-   },
-   {
-    "title": "الأهلى يطوى صفحة المحلة ويستعد لبترول أسيوط قمصان يصعد 3 ناشئين فى يناير.. واليوم افتتاح بطولة إفريقيا لسيدات السلة",
-    "url": "https://gate.ahram.org.eg/daily/News/205799/69/1038336/%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%89/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%89-%D9%8A%D8%B7%D9%88%D9%89-%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9-%D9%88%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D8%A3%D8%B3%D9%8A%D9%88%D8%B7%D9%82%D9%85%D8%B5%D8%A7%D9%86.aspx",
+    "title": "سعر الذهب اليوم السبت 12-12-2026 في مصر صباحًا",
+    "url": "https://gate.ahram.org.eg/News/6031468.aspx",
     "source": "بوابة الأهرام"
+   },
+   {
+    "title": "ارتفاع عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟",
+    "url": "https://www.masrawy.com/news_economy/news_economy/details/2026/12/10/3092140/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B9%D9%8A%D8%A7%D8%B1-24-%D9%83%D9%85-%D8%AA%D8%B3%D8%AC%D9%84-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%B3%D8%A8%D8%A7%D8%A6%D9%83-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-",
+    "source": "Masrawy"
    }
   ]
  },
  {
-  "title": "هيثم حسن",
-  "traffic": "200+",
-  "score": 397.1,
-  "published": "2026-12-12T00:50:00-08:00",
+  "title": "إثيوبيا",
+  "traffic": "1000+",
+  "score": 1836.0,
+  "published": "2026-12-12T01:50:00-08:00",
   "news": [
    {
-    "title": "شبكة بريطانية: أزمة هيثم حسن فى سيلتيك تتصاعد.. والرحيل الحل الأقرب",
-    "url": "https://www.youm7.com/story/2026/12/11/%D8%B4%D8%A8%D9%83%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D8%B2%D9%85%D8%A9-%D9%87%D9%8A%D8%AB%D9%85-%D8%AD%D8%B3%D9%86-%D9%81%D9%89-%D8%B3%D9%8A%D9%84%D8%AA%D9%8A%D9%83-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%84/7651270",
+    "title": "الري ترد على ادعاءات إثيوبيا بمؤتمر الأمم المتحدة للمياه: تتحدث عن التعاون وتمارس السيطرة",
+    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/12/3092720/%D8%A7%D9%84%D8%B1%D9%8A-%D8%AA%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D8%AF%D8%B9%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%A8%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%84%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D8%AA%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86",
+    "source": "Masrawy"
+   },
+   {
+    "title": "وزير الرى يرد على إدعاءات وفد إثيويبا بالأمم المتحدة: لن ننجر لحملات تشوه دورنا",
+    "url": "https://www.youm7.com/story/2026/12/12/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%89-%D9%8A%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A5%D8%AF%D8%B9%D8%A7%D8%A1%D8%A7%D8%AA-%D9%88%D9%81%D8%AF-%D8%A5%D8%AB%D9%8A%D9%88%D9%8A%D8%A8%D8%A7-%D8%A8%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%84%D9%86/7652304",
     "source": "اليوم السابع"
    },
    {
-    "title": "الدوري الأوروبي - بدون هيثم حسن.. سيلتك يفوز على أومونيا نيقوسيا بثلاثية",
-    "url": "https://www.filgoal.com/articles/543854",
-    "source": "FilGoal"
-   },
-   {
-    "title": "هل اقترب رحيل هيثم حسن عن سيلتيك بعد ما حدث في مباراة أومونيا القبرصي؟",
-    "url": "https://www.almasryalyoum.com/news/details/4435102",
-    "source": "المصري اليوم"
+    "title": "مصر: السد الإثيوبي يهدد أمننا المائي وقادرون على حماية مصالحنا",
+    "url": "https://www.aljazeera.net/news/2026/12/9/%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D8%AF-%D8%A7%D9%84%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A3%D9%85%D9%86%D9%86%D8%A7-%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A",
+    "source": "الجزيرة نت"
    }
   ],
   "status": "needs_draft",
-  "brief": "شبكة بريطانية: أزمة هيثم حسن فى سيلتيك تتصاعد.. والرحيل الحل الأقرب"
+  "brief": "الري ترد على ادعاءات إثيوبيا بمؤتمر الأمم المتحدة للمياه: تتحدث عن التعاون وتمارس السيطرة"
  },
  {
   "title": "إفطار",
-  "traffic": "200+",
-  "score": 386.7,
+  "traffic": "500+",
+  "score": 834.9,
   "published": "2026-12-12T00:30:00-08:00",
   "news": [
    {
@@ -121,84 +73,103 @@
   "brief": "ارتفاع السكر بسبب الكربوهيدرات"
  },
  {
-  "title": "مورغان ستانلي",
+  "title": "محمود الخطيب",
   "traffic": "200+",
-  "score": 358.5,
-  "published": "2026-12-11T23:30:00-08:00",
+  "score": 391.6,
+  "published": "2026-12-12T02:40:00-08:00",
   "news": [
    {
-    "title": "سعر جرام الذهب عيار 21 يسجل هذا المستوى مع إجازة السوق",
-    "url": "https://www.youm7.com/story/2026/12/12/%D8%B3%D8%B9%D8%B1-%D8%AC%D8%B1%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%85%D8%B9-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9/7649535",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "العقود الآجلة للذهب إرتفعت خلال الدورة الأوروبيه",
-    "url": "https://sa.investing.com/news/commodities-news/article-3468364",
-    "source": "Investing.com"
-   },
-   {
-    "title": "ضغوط الفائدة الأمريكية تدفع الذهب للتراجع.. ومجلس الذهب العالمي يراهن على تعافي 2027",
-    "url": "https://www.almasryalyoum.com/news/details/4435154",
-    "source": "المصري اليوم"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "سعر جرام الذهب عيار 21 يسجل هذا المستوى مع إجازة السوق"
- },
- {
-  "title": "يارا السكري",
-  "traffic": "200+",
-  "score": 345.9,
-  "published": "2026-12-11T23:00:00-08:00",
-  "news": [
-   {
-    "title": "سجاله مع \"نمبر وان\" يعود من جديد.. العوضي: يتحدى بشخصيتين في رمضان",
-    "url": "https://www.alarabiya.net/culture-and-art/2026/12/10/%D8%B3%D8%AC%D8%A7%D9%84%D9%87-%D9%85%D8%B9-%D9%86%D9%85%D8%A8%D8%B1-%D9%88%D8%A7%D9%86-%D9%8A%D8%B9%D9%88%D8%AF-%D9%85%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%B6%D9%8A-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-%D8%A8%D8%B4%D8%AE%D8%B5%D9%8A%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%B1%D9%85%D8%B6%D8%A7%D9%86",
-    "source": "العربية"
-   },
-   {
-    "title": "يارا السكري تحتفل بعيد ميلاد أحمد العوضي",
-    "url": "https://www.masrawy.com/arts/zoom/details/2026/12/11/3092588/%D9%8A%D8%A7%D8%B1%D8%A7-%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D9%8A-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%B9%D9%8A%D8%AF-%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%B6%D9%8A",
+    "title": "أول الراحلين عن الأهلي في يناير بقرار الخطيب",
+    "url": "https://www.masrawy.com/sports/sports_news/details/2026/12/12/3092708/%D8%A3%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D8%A7%D8%AD%D9%84%D9%8A%D9%86-%D8%B9%D9%86-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D8%A8",
     "source": "Masrawy"
    },
    {
-    "title": "استعانة «سلطان الديب» باللواء وليد السيسي.. رهان الواقعية الأمنية في دراما رمضان 2027",
-    "url": "https://almalnews.com/2153252/%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D9%86%D8%A9-%C2%AB%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%8A%D8%A8%C2%BB-%D8%A8%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1-%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D8%B1%D9%87%D8%A7%D9%86/",
-    "source": "جريدة المال"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "سجاله مع \"نمبر وان\" يعود من جديد.. العوضي: يتحدى بشخصيتين في رمضان"
- },
- {
-  "title": "إثيل كاترهام",
-  "traffic": "200+",
-  "score": 326.7,
-  "published": "2026-12-11T22:10:00-08:00",
-  "news": [
-   {
-    "title": "رحيل عميدة البشرية.. أكبر معمّرة في العالم تفارق الحياة عن 117 عاما",
-    "url": "https://www.alarabiya.net/last-page/2026/12/12/%D8%B1%D8%AD%D9%8A%D9%84-%D8%B9%D9%85%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D8%A7%D9%83%D8%A8%D8%B1-%D9%85%D8%B9%D9%85-%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%AA%D9%81%D8%A7%D8%B1%D9%82-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B9%D9%86-117-%D8%B9%D8%A7%D9%85%D8%A7",
-    "source": "العربية"
+    "title": "يلا كورة يكشف.. اجتماع في الأهلي لتحديد الراحلين والمطلوب لدعم الفريق والجهاز الفني",
+    "url": "https://www.yallakora.com/egyptian-league/3031/news/577519/%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B1%D8%A7%D8%AD%D9%84%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D9%88%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%B2-%D8%A7%D9%84%D9%81%D9%86%D9%8A",
+    "source": "يلاكورة"
    },
    {
-    "title": "إثيل كاترهام.. رحيل أكبر معمّرة في العالم",
-    "url": "https://www.skynewsarabia.com/varieties/1910681-%D8%A5%D8%AB%D9%8A%D9%84-%D9%83%D8%A7%D8%AA%D8%B1%D9%87%D8%A7%D9%85-%D8%B1%D8%AD%D9%8A%D9%84-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D8%B9%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
-    "source": "سكاي نيوز عربية"
-   },
-   {
-    "title": "وفاة أكبر معمرة فى العالم عن عمر ناهز 117 عاما",
-    "url": "https://www.youm7.com/story/2026/12/11/%D9%88%D9%81%D8%A7%D8%A9-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D8%B9%D9%85%D8%B1%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%B9%D9%86-%D8%B9%D9%85%D8%B1-%D9%86%D8%A7%D9%87%D8%B2-117-%D8%B9%D8%A7%D9%85%D8%A7/7652027",
+    "title": "الأهلي يعيد ترتيب أوراقه فى يناير.. صفقات محدودة أم ثورة تصحيح؟",
+    "url": "https://www.youm7.com/story/2026/12/12/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%B9%D9%8A%D8%AF-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A3%D9%88%D8%B1%D8%A7%D9%82%D9%87-%D9%81%D9%89-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%B5%D9%81%D9%82%D8%A7%D8%AA-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%D8%A9-%D8%A3%D9%85-%D8%AB%D9%88%D8%B1%D8%A9/7649219",
     "source": "اليوم السابع"
    }
   ],
   "status": "needs_draft",
-  "brief": "رحيل عميدة البشرية.. أكبر معمّرة في العالم تفارق الحياة عن 117 عاما"
+  "brief": "أول الراحلين عن الأهلي في يناير بقرار الخطيب"
+ },
+ {
+  "title": "الفنان محمد منير",
+  "traffic": "200+",
+  "score": 371.8,
+  "published": "2026-12-12T02:00:00-08:00",
+  "news": [
+   {
+    "title": "أسرة محمد منير تصدر بيانًا بشأن حالته الصحية وتحذر",
+    "url": "https://www.masrawy.com/arts/zoom/details/2026/12/11/3092614/%D8%A3%D8%B3%D8%B1%D8%A9-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AD%D8%A7%D9%84%D8%AA%D9%87-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%88%D8%AA%D8%AD%D8%B0%D8%B1",
+    "source": "Masrawy"
+   },
+   {
+    "title": "«هذا الصباح» يرصد حب أهالى أسوان للكينج محمد منير ودعواتهم له بالشفاء العاجل",
+    "url": "https://www.youm7.com/story/2026/12/12/%C2%AB%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%C2%BB-%D9%8A%D8%B1%D8%B5%D8%AF-%D8%AD%D8%A8-%D8%A3%D9%87%D8%A7%D9%84%D9%89-%D8%A3%D8%B3%D9%88%D8%A7%D9%86-%D9%84%D9%84%D9%83%D9%8A%D9%86%D8%AC-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D9%88%D8%AF%D8%B9%D9%88%D8%A7%D8%AA%D9%87%D9%85/7652293",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "الصفحة الرسمية لمحمد منير عن حالة الكينج: \"ما زال في غرفة الرعاية المركزة ويتلقى العلاج\"",
+    "url": "https://gate.ahram.org.eg/News/6031423.aspx",
+    "source": "بوابة الأهرام"
+   }
+  ]
+ },
+ {
+  "title": "مرتبات شهر ديسمبر",
+  "traffic": "200+",
+  "score": 345.7,
+  "published": "2026-12-12T01:00:00-08:00",
+  "news": [
+   {
+    "title": "آخر مرتب في 2026.. موعد صرف مرتبات ديسمبر وحقيقة الزيادة الجديدة في الأجور",
+    "url": "https://www.almasryalyoum.com/news/details/4435888",
+    "source": "المصري اليوم"
+   },
+   {
+    "title": "بعد 14 يوم..الحكومة تزف بشري للموظفين",
+    "url": "https://www.elbalad.news/7213052",
+    "source": "صدى البلد"
+   },
+   {
+    "title": "المتأخرات والأماكن لآخر رواتب العام.. موعد صرف مرتبات شهر ديسمبر 2026",
+    "url": "https://www.soutalomma.com/Article/1263167/%D8%A7%D9%84%D9%85%D8%AA%D8%A3%D8%AE%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%83%D9%86-%D9%84%D8%A2%D8%AE%D8%B1-%D8%B1%D9%88%D8%A7%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%85%D9%88%D8%B9%D8%AF-%D8%B5%D8%B1%D9%81-%D9%85%D8%B1%D8%AA%D8%A8%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1",
+    "source": "صوت الأمة"
+   }
+  ]
+ },
+ {
+  "title": "هيثم حسن",
+  "traffic": "200+",
+  "score": 341.7,
+  "published": "2026-12-12T00:50:00-08:00",
+  "news": [
+   {
+    "title": "شبكة بريطانية: أزمة هيثم حسن فى سيلتيك تتصاعد.. والرحيل الحل الأقرب",
+    "url": "https://www.youm7.com/story/2026/12/11/%D8%B4%D8%A8%D9%83%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D8%B2%D9%85%D8%A9-%D9%87%D9%8A%D8%AB%D9%85-%D8%AD%D8%B3%D9%86-%D9%81%D9%89-%D8%B3%D9%8A%D9%84%D8%AA%D9%8A%D9%83-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%84/7651270",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "سلتيك يخطف فوزا قاتلا من أمونيا بالدوري الأوروبي",
+    "url": "https://www.yallakora.com/europa-league/3052/news/577376/%D8%B3%D9%84%D8%AA%D9%8A%D9%83-%D9%8A%D8%AE%D8%B7%D9%81-%D9%81%D9%88%D8%B2%D8%A7-%D9%82%D8%A7%D8%AA%D9%84%D8%A7-%D9%85%D9%86-%D8%A3%D9%85%D9%88%D9%86%D9%8A%D8%A7-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A",
+    "source": "يلاكورة"
+   },
+   {
+    "title": "الدوري الأوروبي - بدون هيثم حسن.. سيلتك يفوز على أومونيا نيقوسيا بثلاثية",
+    "url": "https://www.filgoal.com/articles/543854",
+    "source": "FilGoal"
+   }
+  ]
  },
  {
   "title": "مباراة اليوم",
-  "traffic": "100+",
-  "score": 193.3,
+  "traffic": "200+",
+  "score": 334.0,
   "published": "2026-12-12T00:30:00-08:00",
   "news": [
    {
@@ -219,28 +190,53 @@
   ]
  },
  {
-  "title": "pogoda",
+  "title": "تكافل وكرامة",
   "traffic": "100+",
-  "score": 163.4,
-  "published": "2026-12-11T22:10:00-08:00",
+  "score": 201.1,
+  "published": "2026-12-12T03:00:00-08:00",
   "news": [
    {
-    "title": "Silne śnieżyce uderzą w Polskę. W tych regionach spadnie nawet 30 cm śniegu",
-    "url": "https://wiadomosci.onet.pl/pogoda/do-polski-nadciagaja-silne-sniezyce-wiemy-gdzie-bedzie-sypac-najmocniej-mapy/xtwn3en",
-    "source": "Wiadomości Onet"
+    "title": "وزيرة التضامن تشهد توقيع منح جديدة لأسر تكافل وكرامة.. توعية وشمول مالي وحرف تراثية",
+    "url": "https://www.youm7.com/story/2026/12/10/%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%AA%D8%B4%D9%87%D8%AF-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%85%D9%86%D8%AD-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%A3%D8%B3%D8%B1-%D8%AA%D9%83%D8%A7%D9%81%D9%84-%D9%88%D9%83%D8%B1%D8%A7%D9%85%D8%A9-%D8%AA%D9%88%D8%B9%D9%8A%D8%A9/7650710",
+    "source": "اليوم السابع"
    },
    {
-    "title": "Pogoda na weekend. Śnieżyce, zamiecie i oblodzenie [PROGNOZA]",
-    "url": "https://wiadomosci.wp.pl/zima-wkrotce-zaatakuje-polske-nawet-30-cm-sniegu-i-zamiecie-7360524924672480a",
-    "source": "WP Wiadomości"
+    "title": "التضامن توقع عقود منح مع 9 جمعيات لتعزيز الحقوق الاقتصادية للأسر الأولى بالرعاية",
+    "url": "https://www.youlyou.com/114448",
+    "source": "https://www.youlyou.com/"
    },
    {
-    "title": "Jest okazja, by lepić bałwana i robić orzełki. \"Kto nie musi, niech zrezygnuje z samochodu\"",
-    "url": "https://tvn24.pl/tvnmeteo/polska/jest-okazja-by-lepic-balwana-i-robic-orzelki-kto-nie-musi-niech-zrezygnuje-z-samochodu-w-polsce-spadl-snieg-relacje-st9384419",
-    "source": "TVN24"
+    "title": "الحكومة: إعادة تفعيل 4634 بطاقة «تكافل وكرامة» للأسر المستحقة",
+    "url": "https://www.youm7.com/story/2026/12/12/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D9%81%D8%B9%D9%8A%D9%84-4634-%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%C2%AB%D8%AA%D9%83%D8%A7%D9%81%D9%84-%D9%88%D9%83%D8%B1%D8%A7%D9%85%D8%A9%C2%BB-%D9%84%D9%84%D8%A3%D8%B3%D8%B1-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A9/7652248",
+    "source": "اليوم السابع"
    }
   ],
   "status": "needs_draft",
-  "brief": "Silne śnieżyce uderzą w Polskę. W tych regionach spadnie nawet 30 cm śniegu"
+  "brief": "وزيرة التضامن تشهد توقيع منح جديدة لأسر تكافل وكرامة.. توعية وشمول مالي وحرف تراثية"
+ },
+ {
+  "title": "وسام أبو علي",
+  "traffic": "100+",
+  "score": 193.2,
+  "published": "2026-12-12T02:30:00-08:00",
+  "news": [
+   {
+    "title": "الأهلي يحدد شروطه للموافقة على عودة وسام أبو علي",
+    "url": "https://www.elbalad.news/7214305",
+    "source": "صدى البلد"
+   },
+   {
+    "title": "الأهلي يحسم موقفه من عودة وسام أبو علي في يناير المقبل.. شوبير يكشف التفاصيل",
+    "url": "https://www.elwatannews.com/news/details/8415108",
+    "source": "الوطن"
+   },
+   {
+    "title": "ملايين مرعبة في الهواء.. كم أنفق الأهلي المصري لتعويض \"السفاح الأخير\"؟",
+    "url": "https://www.eremnews.com/sports/0s4pldk",
+    "source": "إرم نيوز"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "الأهلي يحدد شروطه للموافقة على عودة وسام أبو علي"
  }
 ]
