@@ -63,5 +63,31 @@
   "credit_line": "تصوير: الموقع الرسمي للنادي الأهلي",
   "reuse_basis": "Publisher photograph from the club's own official announcement page. No licence granted and no permission requested: used under Belal's standing editorial practice of crediting the owner, with the risk accepted knowingly. No free photograph of this subject exists on Wikimedia Commons. Take down on request.",
   "changes": "Cropped to 16:9 and resized to 1200x675, converted to WebP, plus a 1200x630 JPEG for link previews. Nothing added or removed; the club crest on the training top is part of the original picture, not added."
+ },
+ {
+  "slug": "egypt-weather-depression-dec12",
+  "file": "/static/img/egypt-weather-depression-dec12.webp",
+  "what": "Alexandria corniche on the Mediterranean, clear day (archive photo of the area the forecast covers, not of the coming weather)",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria,_The_Corniche_of_Alexandria,_Mediterranean_Sea.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/ (Special:FilePath, width 1600)",
+  "owner": "Vyacheslav Argenberg",
+  "licence": "CC BY 4.0",
+  "retrieved": "2026-12-12",
+  "credit_line": "تصوير: Vyacheslav Argenberg / ويكيميديا كومنز — رخصة CC BY 4.0",
+  "reuse_basis": "CC BY 4.0 via Wikimedia Commons: reuse allowed, including commercial use, with credit to the photographer and the licence. Credit and licence shown under the picture.",
+  "changes": "Cropped to 16:9 and resized to 1200x675, converted to WebP, plus a 1200x630 JPEG for link previews. Nothing added or removed; no watermark cropped out."
+ },
+ {
+  "slug": "netflix-world-cup-rights-2030-2034",
+  "file": "/static/img/netflix-world-cup-rights.webp",
+  "what": "Netflix headquarters building with the Netflix sign, Los Angeles",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Netflix_headquarters.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Netflix_headquarters.jpg",
+  "owner": "Coolcaesar",
+  "licence": "CC BY-SA 3.0",
+  "retrieved": "2026-12-12",
+  "credit_line": "تصوير: Coolcaesar / ويكيميديا كومنز — رخصة CC BY-SA 3.0",
+  "reuse_basis": "CC BY-SA 3.0 via Wikimedia Commons: reuse allowed, including commercial use, with credit to the photographer and the licence, adaptations shared under the same licence. Credit and licence shown under the picture.",
+  "changes": "Cropped to 16:9 and resized to 1200x675, converted to WebP, plus a 1200x630 JPEG for link previews. Nothing added or removed; the Netflix sign is part of the building, not added."
  }
 ]
