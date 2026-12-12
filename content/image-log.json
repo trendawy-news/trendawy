@@ -115,5 +115,18 @@
   "credit_line": "تصوير: غينيس للأرقام القياسية",
   "reuse_basis": "Publisher photograph of the actual subject. No free (Commons/CC) photograph of Ethel Caterham exists, so the picture is the one published by Guinness World Records with a visible Arabic credit naming the owner. Same posture as the Zamalek club photograph approved by Belal: credit is a courtesy, not a right, and the picture is removed on request. Nothing is watermarked in this file and nothing was removed from it.",
   "changes": "Cropped from 1065x600 to a 16:9 band keeping her face and the cushion, resized to 1200x675, converted to WebP. Nothing added or removed; no watermark or logo cropped out (this file carries none)."
+ },
+ {
+  "slug": "egypt-december-salaries-dec24-dec12",
+  "file": "/static/img/mof-salaries-dec12.webp",
+  "what": "The Ministry of Finance building in the Government District of the New Administrative Capital, Egypt",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Finance_(Egypt).jpg",
+  "source_file": "https://commons.wikimedia.org/wiki/Special:FilePath/Ministry_of_Finance_(Egypt).jpg?width=1800",
+  "owner": "Abdelrhman 1990",
+  "licence": "CC BY-SA 4.0",
+  "retrieved": "2026-12-12",
+  "credit_line": "تصوير: عبد الرحمن 1990 / ويكيميديا كومنز — رخصة CC BY-SA 4.0",
+  "reuse_basis": "CC BY-SA 4.0 via Wikimedia Commons: reuse allowed, including commercial use, with credit to the photographer and the licence, adaptations shared under the same licence. Credit and licence shown under the picture.",
+  "changes": "Cropped from 1920x1080 to a 16:9 band centred on the building, resized to 1200x675, converted to WebP, plus the build's 1200x630 JPEG for link previews. Nothing added or removed; no watermark in the original."
  }
 ]
