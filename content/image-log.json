@@ -154,5 +154,31 @@
   "credit_line": "تصوير: An. Anton / ويكيميديا كومنز — رخصة CC BY-SA 3.0",
   "reuse_basis": "CC BY-SA 3.0 via Wikimedia Commons: reuse allowed, including commercial use, with credit to the photographer and the licence, adaptations shared under the same licence. Credit and licence shown under the picture.",
   "changes": "Cropped from 1024x768 to a 16:9 band on the store and upscaled to 1200x675, converted to WebP, plus the build's 1200x630 JPEG for link previews. Nothing added or removed."
+ },
+ {
+  "slug": "el-khatib-pancreas-surgery-dec12",
+  "file": "/static/img/el-khatib-surgery.webp",
+  "what": "Mahmoud El-Khatib, Al Ahly club president, seated for a television interview with the Egyptian flag and the Al Ahly crest behind him",
+  "source_page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%83%D8%A7%D8%A8%D8%AA%D9%86_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D8%A8.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/8/86/%D8%A7%D9%84%D9%83%D8%A7%D8%A8%D8%AA%D9%86_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D8%A8.jpg",
+  "owner": "Al AHLY TV",
+  "licence": "CC BY 3.0",
+  "retrieved": "2026-12-12",
+  "credit_line": "تصوير: قناة الأهلي / ويكيميديا كومنز — رخصة CC BY 3.0",
+  "reuse_basis": "CC BY 3.0 via Wikimedia Commons: reuse allowed, including commercial use, with credit to the author and the licence. Credit and licence shown under the picture.",
+  "changes": "Cropped from 934x700 to a 16:9 band keeping his face and shoulders, upscaled to 1200x675, converted to WebP, plus the build's 1200x630 JPEG for link previews. Nothing added or removed."
+ },
+ {
+  "slug": "cairo-transport-fares-dec13",
+  "file": "/static/img/cairo-transport-fares.webp",
+  "what": "A red Cairo Transport Authority public bus with its driver in the doorway, in a Cairo street",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Public_Bus,_Cairo_02.JPG",
+  "source_file": "https://commons.wikimedia.org/wiki/Special:FilePath/Public_Bus,_Cairo_02.JPG?width=1800",
+  "owner": "Faris knight",
+  "licence": "CC BY-SA 3.0",
+  "retrieved": "2026-12-12",
+  "credit_line": "تصوير: Faris knight / ويكيميديا كومنز — رخصة CC BY-SA 3.0",
+  "reuse_basis": "CC BY-SA 3.0 via Wikimedia Commons: reuse allowed, including commercial use, with credit to the photographer and the licence, adaptations shared under the same licence. Credit and licence shown under the picture.",
+  "changes": "Cropped from 1920x1436 to a 16:9 band on the bus, resized to 1200x675, converted to WebP, plus the build's 1200x630 JPEG for link previews. Nothing added or removed."
  }
 ]
