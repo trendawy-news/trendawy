@@ -193,5 +193,18 @@
   "credit_line": "تصوير: Arne Müseler / ويكيميديا كومنز — رخصة CC BY-SA 3.0 de",
   "reuse_basis": "CC BY-SA 3.0 de via Wikimedia Commons: reuse allowed, including commercial use, with credit to the photographer and the licence, adaptations shared under the same licence. Credit and licence shown under the picture.",
   "changes": "Cropped from 1920x1280 to a 16:9 band on the stadium, resized to 1200x675, converted to WebP, plus the build's 1200x630 JPEG for link previews. Nothing added or removed."
+ },
+ {
+  "slug": "salah-injury-fenerbahce-dec13",
+  "file": "/static/img/salah-injury.webp",
+  "what": "Mohamed Salah in Egypt's red number 10 shirt at the 2021 Africa Cup of Nations final",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_2021_CAN_Final.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mohamed_Salah_2021_CAN_Final.jpg",
+  "owner": "HazemGM (crop) / Franco237 (original)",
+  "licence": "CC BY-SA 4.0",
+  "retrieved": "2026-12-13",
+  "credit_line": "تصوير: HazemGM / ويكيميديا كومنز — رخصة CC BY-SA 4.0",
+  "reuse_basis": "CC BY-SA 4.0 via Wikimedia Commons: reuse allowed, including commercial use, with credit to the photographer and the licence, adaptations shared under the same licence. Credit and licence shown under the picture.",
+  "changes": "Cropped from the 720x1281 portrait to a 16:9 band keeping his face and the shirt number, upscaled to 1200x675, converted to WebP, plus the build's 1200x630 JPEG for link previews. Nothing added or removed."
  }
 ]
