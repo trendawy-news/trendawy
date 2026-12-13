@@ -1,39 +1,14 @@
 [
  {
-  "title": "صراف آلي",
+  "title": "مطر",
   "traffic": "2000+",
-  "score": 2968.5,
-  "published": "2026-12-12T20:40:00-08:00",
+  "score": 4018.7,
+  "published": "2026-12-13T03:00:00-08:00",
   "news": [
    {
-    "title": "الدميسي لجماهير الوحدات: لست ماكينة صراف آلي...",
-    "url": "https://alghad.com/Section-140/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D8%A7%D9%84%D8%AF%D9%85%D9%8A%D8%B3%D9%8A-%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D9%84%D8%B3%D8%AA-%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9-%D8%B5%D8%B1%D8%A7%D9%81-%D8%A2%D9%84%D9%8A-2107130",
-    "source": "جريدة الغد"
-   },
-   {
-    "title": "الميركاتو الشتوي يشعل سباق رؤساء أندية الدوري الأردني",
-    "url": "https://twaslnews1.twaslnews.com/9292277/",
-    "source": "شبكة تواصل الإخبارية"
-   },
-   {
-    "title": "عاجل - عماد الدميسي : لست \"ماكينة صراف آلي\" .. ولن أكرر أخطاء الماضي",
-    "url": "https://nabaajordan.com/articles/516345",
-    "source": "نبأ الأردن"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "الدميسي لجماهير الوحدات: لست ماكينة صراف آلي..."
- },
- {
-  "title": "درجة حرارة",
-  "traffic": "2000+",
-  "score": 2625.3,
-  "published": "2026-12-12T18:30:00-08:00",
-  "news": [
-   {
-    "title": "الأرصاد تحذر: فرص أمطار رعدية ورياح مثيرة للأتربة اليوم بعدة مناطق",
-    "url": "https://www.youm7.com/story/2026/12/13/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%81%D8%B1%D8%B5-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%B1%D9%8A%D8%A7%D8%AD-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%A3%D8%AA%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A8%D8%B9%D8%AF%D8%A9/7653199",
-    "source": "اليوم السابع"
+    "title": "الأرصاد تحذر من تقلبات جوية وأمطار متفاوتة الشدة خلال الأيام المقبلة",
+    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/13/3093146/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D9%88%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA%D8%A9-%D8%A7%D9%84%D8%B4%D8%AF%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9",
+    "source": "Masrawy"
    },
    {
     "title": "تحذير من الأرصاد بشأن طقس الأسبوع المقبل بمصر.. منخفض جوي يضرب البلاد",
@@ -41,196 +16,178 @@
     "source": "العربية"
    },
    {
-    "title": "\"تغير المناخ\" يحذر من تقلبات جوية حادة: أمطار رعدية وعواصف في هذا الموعد",
-    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/13/3093127/-%D8%AA%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D8%AD%D8%A7%D8%AF%D8%A9-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%B9%D9%88%D8%A7%D8%B5%D9%81-%D9%81%D9%8A-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF",
-    "source": "Masrawy"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "الأرصاد تحذر: فرص أمطار رعدية ورياح مثيرة للأتربة اليوم بعدة مناطق"
- },
- {
-  "title": "سعر الصرف",
-  "traffic": "1000+",
-  "score": 1668.9,
-  "published": "2026-12-12T22:30:00-08:00",
-  "news": [
-   {
-    "title": "أعرف سعر الدولار بكام مقابل الجنيه قبل بدء التداول اليوم",
-    "url": "https://www.youm7.com/story/2026/12/13/%D8%A3%D8%B9%D8%B1%D9%81-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A8%D9%83%D8%A7%D9%85-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%82%D8%A8%D9%84-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%8A%D9%88%D9%85/7652795",
+    "title": "الأرصاد تحذر: فرص أمطار رعدية ورياح مثيرة للأتربة اليوم بعدة مناطق",
+    "url": "https://www.youm7.com/story/2026/12/13/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%81%D8%B1%D8%B5-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%B1%D9%8A%D8%A7%D8%AD-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%A3%D8%AA%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A8%D8%B9%D8%AF%D8%A9/7653199",
     "source": "اليوم السابع"
-   },
-   {
-    "title": "سعر الدولار مقابل الجنيه في 10 بنوك مع بداية تعاملات الأحد",
-    "url": "https://www.masrawy.com/news/news-banking/details/2026/12/13/3093169/-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-10-%D8%A8%D9%86%D9%88%D9%83-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF",
-    "source": "Masrawy"
-   },
-   {
-    "title": "تحديث رسمي.. أسعار العملات اليوم السبت 12-12-2026 في البنك المركزي",
-    "url": "https://almalnews.com/2153335/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B1%D8%B3%D9%85%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-12/",
-    "source": "جريدة المال"
    }
   ],
   "status": "needs_draft",
-  "brief": "أعرف سعر الدولار بكام مقابل الجنيه قبل بدء التداول اليوم"
+  "brief": "الأرصاد تحذر من تقلبات جوية وأمطار متفاوتة الشدة خلال الأيام المقبلة"
  },
  {
-  "title": "أحمد زكي",
-  "traffic": "1000+",
-  "score": 1413.2,
-  "published": "2026-12-12T19:50:00-08:00",
-  "news": [
-   {
-    "title": "بعد 20 عاما.. صابرين تعتذر لأحمد زكي وتكشف سر ندمها",
-    "url": "https://www.alarabiya.net/culture-and-art/2026/12/13/%D8%A8%D8%B9%D8%AF-20-%D8%B9%D8%A7%D9%85%D8%A7-%D8%B5%D8%A7%D8%A8%D8%B1%D9%8A%D9%86-%D8%AA%D8%B9%D8%AA%D8%B0%D8%B1-%D9%84%D8%A7%D8%AD%D9%85%D8%AF-%D8%B2%D9%83%D9%8A-%D9%88%D8%AA%D9%83%D8%B4%D9%81-%D8%B3%D8%B1-%D9%86%D8%AF%D9%85%D9%87%D8%A7",
-    "source": "العربية"
-   },
-   {
-    "title": "صابرين تكشف كواليس إغمائها في مسلسل «أم كلثوم» وموقف الأسرة من العمل",
-    "url": "https://www.youm7.com/story/2026/12/11/%D8%B5%D8%A7%D8%A8%D8%B1%D9%8A%D9%86-%D8%AA%D9%83%D8%B4%D9%81-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%A5%D8%BA%D9%85%D8%A7%D8%A6%D9%87%D8%A7-%D9%81%D9%8A-%D9%85%D8%B3%D9%84%D8%B3%D9%84-%C2%AB%D8%A3%D9%85-%D9%83%D9%84%D8%AB%D9%88%D9%85%C2%BB-%D9%88%D9%85%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9/7652036",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "«فوبيا الأمومة» و«قصة حب» اكتملت بعد 32 عامًا.. مشاهد مؤثرة من الحياة العائلية لـ صابرين",
-    "url": "https://www.almasryalyoum.com/news/details/4436452",
-    "source": "المصري اليوم"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "بعد 20 عاما.. صابرين تعتذر لأحمد زكي وتكشف سر ندمها"
- },
- {
-  "title": "ufc",
-  "traffic": "1000+",
-  "score": 1278.6,
-  "published": "2026-12-12T18:00:00-08:00",
-  "news": [
-   {
-    "title": "Wind At The Back Of Two Fighters Give Options",
-    "url": "https://bellyupsports.com/2026/12/wind-at-the-back/",
-    "source": "Belly Up Sports"
-   },
-   {
-    "title": "UFC 335 bonuses: Alex Pereira, 3 more earn $100,000",
-    "url": "https://www.sherdog.com/news/news/UFC-335-bonuses-Alex-Pereira-3-more-earn-36100000-203973",
-    "source": "Sherdog"
-   },
-   {
-    "title": "UFC 335 'Embedded,' No. 6: Alex Pereira gets 'ready for war' before weigh-ins, faceoffs",
-    "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/12/ufc-335-embedded-no-6-alex-pereira-gets-ready-for-war-before-weigh-ins-faceoffs/93210958007/",
-    "source": "MMA Junkie"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Wind At The Back Of Two Fighters Give Options"
- },
- {
-  "title": "صندوق النقد الدولي",
+  "title": "حمزه عبدالكريم",
   "traffic": "500+",
-  "score": 727.5,
-  "published": "2026-12-12T20:20:00-08:00",
+  "score": 917.3,
+  "published": "2026-12-13T01:50:00-08:00",
   "news": [
    {
-    "title": "صندوق النقد يقر المراجعتين الأخيرتين لبرنامجي مصر ويتيح 2.3 مليار دولار",
-    "url": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/12/%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D9%8A%D9%82%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%AE%D9%8A%D8%B1%D8%AA%D9%8A%D9%86-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%D9%8A-%D9%85%D8%B5%D8%B1-%D9%88%D9%8A%D8%AA%D9%8A%D8%AD-23-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
+    "title": "شروط غير مسبوقة من برشلونة لإعارة حمزة عبد الكريم.. تعرف عليها",
+    "url": "https://www.youm7.com/story/2026/12/13/%D8%B4%D8%B1%D9%88%D8%B7-%D8%BA%D9%8A%D8%B1-%D9%85%D8%B3%D8%A8%D9%88%D9%82%D8%A9-%D9%85%D9%86-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%84%D8%A5%D8%B9%D8%A7%D8%B1%D8%A9-%D8%AD%D9%85%D8%B2%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%AA%D8%B9%D8%B1%D9%81/7653252",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "ميدو ينصح حمزة عبد الكريم بمغادرة برشلونة والانتقال إلى فريقه السابق",
+    "url": "https://www.alarabiya.net/sport/2026/12/11/%D9%85%D9%8A%D8%AF%D9%88-%D9%8A%D9%86%D8%B5%D8%AD-%D8%AD%D9%85%D8%B2%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%A8%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A7%D9%84%D9%89-%D9%81%D8%B1%D9%8A%D9%82%D9%87-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-",
     "source": "العربية"
    },
    {
-    "title": "صندوق النقد يوافق على المراجعة الأخيرة لبرنامج مصر",
-    "url": "https://asharqbusiness.com/economics/160186/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B7%D9%88%D9%8A-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A8%D8%B3%D8%AD%D8%A8-2-3-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1/",
-    "source": "الشرق بلومبرغ"
+    "title": "أياكس يكشف لـ يلا كورة حقيقة التعاقد مع حمزة عبد الكريم في يناير",
+    "url": "https://www.yallakora.com/la-liga/3034/news/577597/%D8%A3%D9%8A%D8%A7%D9%83%D8%B3-%D9%8A%D9%83%D8%B4%D9%81-%D9%84%D9%80-%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-%D8%AD%D9%85%D8%B2%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1",
+    "source": "يلاكورة"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "شروط غير مسبوقة من برشلونة لإعارة حمزة عبد الكريم.. تعرف عليها"
+ },
+ {
+  "title": "أحمد شوبير",
+  "traffic": "500+",
+  "score": 442.0,
+  "published": "2026-12-13T01:40:00-08:00",
+  "news": []
+ },
+ {
+  "title": "lazio vs roma",
+  "traffic": "200+",
+  "score": 401.9,
+  "published": "2026-12-13T03:00:00-08:00",
+  "news": [
+   {
+    "title": "Italy Serie A results & fixtures (Matchday 15) - World - Sports",
+    "url": "https://english.ahram.org.eg/NewsContent/6/55/585596/Sports/World/Italy-Serie-A-results-amp;-fixtures-Matchday-.aspx",
+    "source": "Ahram Online"
    },
    {
-    "title": "صندوق النقد: مصر أحرزت تقدما ملموسا فى استعادة استقرار الاقتصاد",
-    "url": "https://www.youm7.com/story/2026/12/12/%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D9%85%D8%B5%D8%B1-%D8%A3%D8%AD%D8%B1%D8%B2%D8%AA-%D8%AA%D9%82%D8%AF%D9%85%D8%A7-%D9%85%D9%84%D9%85%D9%88%D8%B3%D8%A7-%D9%81%D9%89-%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/7652625",
+    "title": "Licensable picture: Serie A - Lazio v AS Roma",
+    "url": "https://www.reutersconnect.com/item/serie-a-lazio-v-as-roma/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QwVEhVM1E",
+    "source": "Reuters Connect"
+   },
+   {
+    "title": "Gasperini names 19 for the derby; Mancini left out",
+    "url": "https://www.tufutbolero.com/en/news/gasperini-names-19-for-the-derby-mancini-left-out-e4b7d0",
+    "source": "Tu Futbolero"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Italy Serie A results & fixtures (Matchday 15) - World - Sports"
+ },
+ {
+  "title": "لاتسيو ضد روما",
+  "traffic": "200+",
+  "score": 396.5,
+  "published": "2026-12-13T02:50:00-08:00",
+  "news": [
+   {
+    "title": "تغطية مباشرة لمباراة لاتسيو وروما في الدوري الإيطالي",
+    "url": "https://ajel.sa/sports/cbd38stap",
+    "source": "صحيفة عاجل"
+   },
+   {
+    "title": "غاسبيريني: غاتوزو يستحق الصدارة.. والأخير يرد: أنت الأفضل بعد ساكي",
+    "url": "https://www.alarabiya.net/sport/2026/12/12/%D8%BA%D8%A7%D8%B3%D8%A8%D9%8A%D8%B1%D9%8A%D9%86%D9%8A-%D8%BA%D8%A7%D8%AA%D9%88%D8%B2%D9%88-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%AE%D9%8A%D8%B1-%D9%8A%D8%B1%D8%AF-%D8%A7%D9%86%D8%AA-%D8%A7%D9%84%D8%A7%D9%81%D8%B6%D9%84-%D8%A8%D8%B9%D8%AF-%D8%B3%D8%A7%D9%83%D9%8A",
+    "source": "العربية"
+   },
+   {
+    "title": "من يملك النفس الأطول في السباق الخماسي على الكالتشيو؟",
+    "url": "https://www.alquds.co.uk/%D9%85%D9%86-%D9%8A%D9%85%D9%84%D9%83-%D8%A7%D9%84%D9%86%D9%81%D8%B3-%D8%A7%D9%84%D8%A3%D8%B7%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%AE%D9%85%D8%A7%D8%B3%D9%8A/",
+    "source": "القدس العربي"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "تغطية مباشرة لمباراة لاتسيو وروما في الدوري الإيطالي"
+ },
+ {
+  "title": "جامعة القاهرة الأهلية",
+  "traffic": "200+",
+  "score": 349.5,
+  "published": "2026-12-13T01:10:00-08:00",
+  "news": [
+   {
+    "title": "170 ألف جنيه للطب.. مصروفات جامعة القاهرة الأهلية للعام الجامعي 2026-2027",
+    "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/13/3093139/170-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D9%84%D9%84%D8%B7%D8%A8-%D9%85%D8%B5%D8%B1%D9%88%D9%81%D8%A7%D8%AA-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A-2026-2027",
+    "source": "Masrawy"
+   },
+   {
+    "title": "الأربعاء.. فتح باب قبول دفعة جديدة في 6 كليات بجامعة القاهرة الأهلية بينهم الطب البشري",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=12122026&id=cd2104f3-dc28-4907-ba8e-c76bb49f0b71",
+    "source": "بوابة الشروق"
+   },
+   {
+    "title": "جامعة القاهرة الأهلية تعلن فتح باب القبول لدفعة جديدة بالفصل الدراسى الثانى",
+    "url": "https://www.youm7.com/7651136",
     "source": "اليوم السابع"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "170 ألف جنيه للطب.. مصروفات جامعة القاهرة الأهلية للعام الجامعي 2026-2027"
+ },
+ {
+  "title": "اختبار دراسي",
+  "traffic": "100+",
+  "score": 200.9,
+  "published": "2026-12-13T03:00:00-08:00",
+  "news": [
+   {
+    "title": "الأزهر يوضح شروط النجاح في صفوف النقل وقواعد دخول الدور الثاني",
+    "url": "https://www.youm7.com/story/2026/12/12/%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D9%8A%D9%88%D8%B6%D8%AD-%D8%B4%D8%B1%D9%88%D8%B7-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%AD-%D9%81%D9%8A-%D8%B5%D9%81%D9%88%D9%81-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%AF%D8%AE%D9%88%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%B1/7644564",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "جدول امتحانات الأزهر الشريف الترم الأول 2027 لجميع الصفوف والمراحل التعليمية",
+    "url": "https://www.almasryalyoum.com/news/details/4436753",
+    "source": "المصري اليوم"
+   },
+   {
+    "title": "جامعة الأزهر: سحب المحمول من الطلاب 3 أشهر حال اصطحابه في لجان الامتحانات",
+    "url": "https://www.masrawy.com/news/education-alazhareducation/details/2026/12/11/3092369/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%88%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-3-%D8%A3%D8%B4%D9%87%D8%B1-%D8%AD%D8%A7%D9%84-%D8%A7%D8%B5%D8%B7%D8%AD%D8%A7%D8%A8%D9%87-%D9%81%D9%8A-%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA",
+    "source": "Masrawy"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "الأزهر يوضح شروط النجاح في صفوف النقل وقواعد دخول الدور الثاني"
+ },
+ {
+  "title": "تهريب",
+  "traffic": "100+",
+  "score": 190.6,
+  "published": "2026-12-13T02:20:00-08:00",
+  "news": [
+   {
+    "title": "من سوريا إلى إسرائيل.. تفاصيل تفكيك شبكة تهريب أسلحة تضم جنودا",
+    "url": "https://www.skynewsarabia.com/middle-east/1910909-%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%B4%D8%A8%D9%83%D8%A9-%D9%84%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
+    "source": "سكاي نيوز عربية"
+   },
+   {
+    "title": "عاجل. فضيحة تهريب أسلحة تهز إسرائيل.. الشاباك يعتقل عشرات الجنود والضباط المتورطين بنقل أسلحة من سوريا",
+    "url": "https://arabic.euronews.com/2026/12/13/arms-smuggling-scandal-rocks-israel-shin-bet-arrests-dozens-of-soldiers-and-officers-invo",
+    "source": "Euronews.com"
+   },
+   {
+    "title": "الشاباك: اعتقال جنود إسرائيليين تورطوا بتهريب أسلحة من سوريا إلى إسرائيل",
+    "url": "https://gate.ahram.org.eg/News/6032165.aspx",
+    "source": "بوابة الأهرام"
    }
   ]
  },
  {
-  "title": "إيتمار بن غفير",
-  "traffic": "500+",
-  "score": 699.9,
-  "published": "2026-12-12T19:40:00-08:00",
-  "news": [
-   {
-    "title": "مظاهرة معارِضة لحكومة آيزنكوت في إسرائيل و ثانية مؤيدة لها",
-    "url": "https://www.bbc.com/arabic/articles/ckreg449drglo",
-    "source": "BBC"
-   },
-   {
-    "title": "إسرائيل: تبدل ساحات الاحتجاج لكن الحكومة الجديدة تواصل النهج العسكري لنتانياهو في لبنان وغزة",
-    "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261213-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%A8%D8%AF%D9%84-%D8%B3%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D9%84%D9%83%D9%86-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%84%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%BA%D8%B2%D8%A9",
-    "source": "مونت كارلو الدولية"
-   },
-   {
-    "title": "أعمال شغب بتل أبيب.. الشرطة ترش بن غفير بالمياه العادمة وتعتقل متظاهرين",
-    "url": "https://www.alarabiya.net/arab-and-world/2026/12/13/%D8%A7%D8%B9%D9%85%D8%A7%D9%84-%D8%B4%D8%BA%D8%A8-%D8%A8%D8%AA%D9%84-%D8%A7%D8%A8%D9%8A%D8%A8-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D8%B1%D8%B4-%D8%A8%D9%86-%D8%BA%D9%81%D9%8A%D8%B1-%D8%A8%D8%AE%D8%B1%D8%A7%D8%B7%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D9%88%D8%AA%D8%B9%D8%AA%D9%82%D9%84-%D9%85%D8%AD%D8%AA%D8%AC%D9%8A%D9%86",
-    "source": "العربية"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "مظاهرة معارِضة لحكومة آيزنكوت في إسرائيل و ثانية مؤيدة لها"
- },
- {
-  "title": "اصابة محمد صلاح",
-  "traffic": "200+",
-  "score": 315.9,
-  "published": "2026-12-12T21:40:00-08:00",
-  "news": [
-   {
-    "title": "قمة نارية بين طرابزون سبور وفنربخشة.. وغموض حول مشاركة صلاح",
-    "url": "https://www.youm7.com/story/2026/12/13/%D9%82%D9%85%D8%A9-%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1-%D9%88%D9%81%D9%86%D8%B1%D8%A8%D8%AE%D8%B4%D8%A9-%D9%88%D8%BA%D9%85%D9%88%D8%B6-%D8%AD%D9%88%D9%84-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%B5%D9%84%D8%A7%D8%AD/7652510",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "قبل مواجهة فنربخشة.. طبيب يوضح تفاصيل إصابة محمد صلاح",
-    "url": "https://www.elconsolto.com/cases-reports/cases-reports-news/details/2026/12/12/3092875/%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%81%D9%86%D8%B1%D8%A8%D8%AE%D8%B4%D8%A9-%D8%B7%D8%A8%D9%8A%D8%A8-%D9%8A%D9%88%D8%B6%D8%AD-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD",
-    "source": "الكونسلتو"
-   },
-   {
-    "title": "ما القنوات الناقلة لمباراة فنربخشه وطرابزون سبور في الدوري التركي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
-    "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%81%D9%86%D8%B1%D8%A8%D8%AE%D8%B4%D9%87-%D9%88%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/bltf69fcdc0a66d3cdb",
-    "source": "Goal.com"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "قمة نارية بين طرابزون سبور وفنربخشة.. وغموض حول مشاركة صلاح"
- },
- {
-  "title": "kelsey grammer",
-  "traffic": "200+",
-  "score": 245.1,
-  "published": "2026-12-12T17:10:00-08:00",
-  "news": [
-   {
-    "title": "Kelsey Grammer: The American Dream is not over",
-    "url": "https://www.foxnews.com/video/6409495048112",
-    "source": "Fox News"
-   },
-   {
-    "title": "Kelsey Grammer American Dream — Hollywood Actor Slams Socialism and Youth Hardship",
-    "url": "https://en.koreadaily.com/kelsey-grammer-american-dream/",
-    "source": "The Korea Daily"
-   },
-   {
-    "title": "Avengers: Doomsday’s Kelsey Grammer Reacts to Backlash Over Viral ‘Get a Second Job’ Comments",
-    "url": "https://www.yahoo.com/entertainment/celebrity/articles/avengers-doomsday-kelsey-grammer-reacts-204435636.html",
-    "source": "Yahoo"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Kelsey Grammer: The American Dream is not over"
- },
- {
   "title": "استمارة الثانوية العامة",
   "traffic": "100+",
-  "score": 190.6,
+  "score": 165.0,
   "published": "2026-12-13T00:20:00-08:00",
   "news": [
    {
-    "title": "امتحانات الثانوية العامة 2027.. خطوات تسجيل الاستمارة بشكل صحيح",
-    "url": "https://www.youm7.com/story/2026/12/13/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-2027-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B4%D9%83%D9%84-%D8%B5%D8%AD%D9%8A%D8%AD/7653236",
+    "title": "الأوراق المطلوبة للتقدم لامتحانات الثانوية العامة 2027",
+    "url": "https://www.youm7.com/story/2026/12/13/%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9-%D9%84%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-2027/7653189",
     "source": "اليوم السابع"
    },
    {
@@ -239,12 +196,35 @@
     "source": "بوابة الأهرام"
    },
    {
-    "title": "إرشادات هامة بشأن ترتيب صفحات استمارة الثانوية العامة 2027 ..ماذا أعلنت المدارس؟",
-    "url": "https://www.elbalad.news/7215468",
-    "source": "صدى البلد"
+    "title": "استمارة الثانوية العامة 2027.. تعرف على أماكن وضع الصور الشخصية والمستندات المطلوبة",
+    "url": "https://www.almasryalyoum.com/news/details/4436718",
+    "source": "المصري اليوم"
+   }
+  ]
+ },
+ {
+  "title": "سامو زين",
+  "traffic": "100+",
+  "score": 154.6,
+  "published": "2026-12-12T23:20:00-08:00",
+  "news": [
+   {
+    "title": "سامو زين يخرج عن صمته.. ويعلق على أنباء بلاغه ضد زوجته",
+    "url": "https://www.alarabiya.net/culture-and-art/2026/12/13/%D8%B3%D8%A7%D9%85%D9%88-%D8%B2%D9%8A%D9%86-%D9%8A%D8%AE%D8%B1%D8%AC-%D8%B9%D9%86-%D8%B5%D9%85%D8%AA%D9%87-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%A8%D8%A7%D8%A1-%D8%A8%D9%84%D8%A7%D8%BA%D9%87-%D8%B6%D8%AF-%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D9%8A%D8%B1%D8%AC%D9%89-%D8%AA%D9%88%D8%AE%D9%8A-%D8%A7%D9%84%D8%AD%D8%B0%D8%B1",
+    "source": "العربية"
+   },
+   {
+    "title": "سامو زين يحسم الجدل حول بلاغ ضد زوجته.. ماذا حدث؟",
+    "url": "https://www.okaz.com.sa/culture/art/2280369",
+    "source": "عكاظ"
+   },
+   {
+    "title": "تفاصيل بلاغ سامو زين ضد زوجته في الشيخ زايد.. اتهامات بالسب والقذف",
+    "url": "https://www.masrawy.com/news/news_cases/details/2026/12/12/3092868/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A8%D9%84%D8%A7%D8%BA-%D8%B3%D8%A7%D9%85%D9%88-%D8%B2%D9%8A%D9%86-%D8%B6%D8%AF-%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B2%D8%A7%D9%8A%D8%AF-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B3%D8%A8-%D9%88%D8%A7%D9%84%D9%82%D8%B0%D9%81",
+    "source": "Masrawy"
    }
   ],
   "status": "needs_draft",
-  "brief": "امتحانات الثانوية العامة 2027.. خطوات تسجيل الاستمارة بشكل صحيح"
+  "brief": "سامو زين يخرج عن صمته.. ويعلق على أنباء بلاغه ضد زوجته"
  }
 ]
