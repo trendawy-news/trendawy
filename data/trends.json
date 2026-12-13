@@ -1,250 +1,230 @@
 [
  {
-  "title": "مطر",
-  "traffic": "5000+",
-  "score": 8635.3,
-  "published": "2026-12-13T03:00:00-08:00",
-  "news": [
-   {
-    "title": "أمطار رعدية وغزيرة متوقعة اليوم.. الأرصاد تكشف خريطة سقوطها وشدتها",
-    "url": "https://www.youm7.com/story/2026/12/13/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D9%83%D8%B4%D9%81-%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%B3%D9%82%D9%88%D8%B7%D9%87%D8%A7-%D9%88%D8%B4%D8%AF%D8%AA%D9%87%D8%A7/7653292",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "الأرصاد تحذر من تقلبات جوية وأمطار متفاوتة الشدة خلال الأيام المقبلة",
-    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/13/3093146/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D9%88%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA%D8%A9-%D8%A7%D9%84%D8%B4%D8%AF%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9",
-    "source": "Masrawy"
-   },
-   {
-    "title": "تحذير من الأرصاد بشأن طقس الأسبوع المقبل بمصر.. منخفض جوي يضرب البلاد",
-    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/11/%D8%A8%D8%B9%D8%AF-%D9%85%D9%88%D8%AC%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D9%88%D9%8A-%D9%8A%D8%B6%D8%B1%D8%A8-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
-    "source": "العربية"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "أمطار رعدية وغزيرة متوقعة اليوم.. الأرصاد تكشف خريطة سقوطها وشدتها"
- },
- {
-  "title": "أتلتيكو مدريد ضد فالنسيا",
-  "traffic": "2000+",
-  "score": 3810.8,
-  "published": "2026-12-13T04:20:00-08:00",
-  "news": [
-   {
-    "title": "تغطية مباشرة لمباراة أتلتيكو مدريد وفالنسيا في الدوري الإسباني",
-    "url": "https://ajel.sa/sports/lx2nwgnl0",
-    "source": "صحيفة عاجل"
-   },
-   {
-    "title": "أتلتيكو مدريد ضد فالنسيا.. تشكيل الروخي بلانكوس فى الدوري الإسباني",
-    "url": "https://www.youm7.com/story/2026/12/13/%D8%A3%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%B6%D8%AF-%D9%81%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%A7-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D9%88%D8%AE%D9%8A-%D8%A8%D9%84%D8%A7%D9%86%D9%83%D9%88%D8%B3-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A/7653671",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "سيميوني يستبعد جوليان ألفاريز من قائمة مباراة فالنسيا",
-    "url": "https://www.yallakora.com/la-liga/3034/news/577610/%D8%B3%D9%8A%D9%85%D9%8A%D9%88%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D8%A8%D8%B9%D8%AF-%D8%AC%D9%88%D9%84%D9%8A%D8%A7%D9%86-%D8%A3%D9%84%D9%81%D8%A7%D8%B1%D9%8A%D8%B2-%D9%85%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%81%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%A7",
-    "source": "يلاكورة"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "تغطية مباشرة لمباراة أتلتيكو مدريد وفالنسيا في الدوري الإسباني"
- },
- {
-  "title": "سعر الدولار اليوم مقابل الجنيه المصري",
+  "title": "brighton vs everton",
   "traffic": "1000+",
-  "score": 1982.2,
-  "published": "2026-12-13T04:50:00-08:00",
+  "score": 1792.2,
+  "published": "2026-12-13T05:30:00-08:00",
   "news": [
    {
-    "title": "هبوط سعر الدولار مقابل الجنيه خلال تعاملات الأحد بعد موافقة الصندوق على صرف 2.3 مليار دولار لمصر",
-    "url": "https://www.masrawy.com/news/news-banking/details/2026/12/13/3093201/%D9%87%D8%A8%D9%88%D8%B7-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%AE%D9%84%D8%A7%D9%84-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D8%A8%D8%B9%D8%AF-%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%B9%D9%84%D9%89-%D8%B5%D8%B1%D9%81-2-3-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D9%85%D8%B5%D8%B1-",
-    "source": "Masrawy"
+    "title": "Brighton & Hove Albion vs Everton: Premier League preview, team news, stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cr1ew2d6j3lwt",
+    "source": "BBC"
    },
    {
-    "title": "تحديث رسمي.. أسعار العملات اليوم السبت 12-12-2026 في البنك المركزي",
-    "url": "https://almalnews.com/2153335/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B1%D8%B3%D9%85%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-12/",
-    "source": "جريدة المال"
+    "title": "Everton Team News Revealed For Brighton Trip",
+    "url": "https://www.evertonfc.com/news/2026/december/11/everton-team-news-revealed-for-brighton-trip/",
+    "source": "Everton FC"
    },
    {
-    "title": "تراجع سعر الدولار مقابل الجنيه فى مستهل التعاملات الصباحية",
-    "url": "https://www.youm7.com/story/2026/12/13/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%89-%D9%85%D8%B3%D8%AA%D9%87%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%D9%8A%D8%A9/7653383",
-    "source": "اليوم السابع"
+    "title": "Tony Cascarino questions 'weird' Fabian Hurzeler reveal that may benefit Everton vs Brighton",
+    "url": "https://www.goodisonnews.com/match/tony-cascarino-questions-weird-fabian-hurzeler-reveal-that-may-benefit-everton-vs-brighton",
+    "source": "Goodison News"
    }
   ],
   "status": "needs_draft",
-  "brief": "هبوط سعر الدولار مقابل الجنيه خلال تعاملات الأحد بعد موافقة الصندوق على صرف 2.3 مليار دولار لمصر"
+  "brief": "Brighton & Hove Albion vs Everton: Premier League preview, team news, stats & head-to-head"
  },
  {
-  "title": "الدوري الايطالي",
-  "traffic": "1000+",
-  "score": 1930.3,
-  "published": "2026-12-13T04:30:00-08:00",
+  "title": "sunderland vs nottm forest",
+  "traffic": "500+",
+  "score": 918.4,
+  "published": "2026-12-13T05:50:00-08:00",
   "news": [
    {
-    "title": "انتفاضة في 6 دقائق.. بصمة نيكو باز تقود كومو لمعاقبة بولونيا",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%86%D8%AA%D9%81%D8%A7%D8%B6%D8%A9-%D9%81%D9%8A-6-%D8%AF%D9%82%D8%A7%D9%8A%D9%94%D9%82--%D8%A8%D8%B5%D9%85%D8%A9-%D9%86%D9%8A%D9%83%D9%88-%D8%A8%D8%A7%D8%B2-%D8%AA%D9%82%D9%88%D8%AF-%D9%83%D9%88%D9%85%D9%88-%D9%84%D9%85%D8%B9%D8%A7%D9%82%D8%A8%D8%A9-%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7/bltf6735f19dd45ac93",
-    "source": "Kooora"
+    "title": "Mainz vs. Freiburg (Dec 13, 2026) Team Stats",
+    "url": "https://www.espn.com/soccer/team-stats/_/gameId/401884706/league/ger.1",
+    "source": "ESPN"
    },
    {
-    "title": "كومو يقلب الطاولة على بولونيا في 6 دقائق بالدوري الإيطالي.. فيديو",
-    "url": "https://www.youm7.com/story/2026/12/13/%D9%83%D9%88%D9%85%D9%88-%D9%8A%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-6-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A/7653123",
-    "source": "اليوم السابع"
+    "title": "Luis Ángel Firpo 1-0 Inter ST (13 Dec, 2026) Final Score",
+    "url": "https://www.espn.com.sg/football/match/_/gameId/401937655/internacional-santa-tecla-luis-angel-firpo",
+    "source": "ESPN Singapore"
    },
    {
-    "title": "زورتيا: أسلوب لعبنا يتطلب جهداً بدنياً كبيراً، لذا من الطبيعي أن نتراجع في الشوط الثاني",
-    "url": "https://m.dongqiudi.com/ar/article/100088403",
+    "title": "Central Arkansas 72-70 Colorado (Dec 12, 2026) Game Recap",
+    "url": "https://www.espn.com/mens-college-basketball/recap?gameId=401909766",
+    "source": "ESPN"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Mainz vs. Freiburg (Dec 13, 2026) Team Stats"
+ },
+ {
+  "title": "inter vs torino",
+  "traffic": "500+",
+  "score": 918.4,
+  "published": "2026-12-13T05:50:00-08:00",
+  "news": [
+   {
+    "title": "Inter vs Torino Prediction, Betting Tips, Odds & Lineups (13 Dec 2026)",
+    "url": "https://footballpredictions.com/footballpredictions/serieapredictions/inter-vs-torino-prediction-13-12-2026/",
+    "source": "FootballPredictions.com"
+   },
+   {
+    "title": "Serie A - Inter Milan v Torino",
+    "url": "https://www.reutersconnect.com/item/serie-a-inter-milan-v-torino/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxM09TQzk",
+    "source": "Reuters Connect"
+   },
+   {
+    "title": "Duvan Zapata faces Inter at San Siro two years after his injury",
+    "url": "https://www.tufutbolero.com/en/news/duvan-zapata-faces-inter-at-san-siro-two-years-after-his-8e7966",
+    "source": "Tu Futbolero"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Inter vs Torino Prediction, Betting Tips, Odds & Lineups (13 Dec 2026)"
+ },
+ {
+  "title": "سندرلاند ضد نوتينغهام فورست",
+  "traffic": "1000+",
+  "score": 874.2,
+  "published": "2026-12-13T05:30:00-08:00",
+  "news": []
+ },
+ {
+  "title": "ديبورتيفو ضد أتلتيك بيلباو",
+  "traffic": "200+",
+  "score": 391.7,
+  "published": "2026-12-13T06:40:00-08:00",
+  "news": [
+   {
+    "title": "توقعات مباراة ديبورتيفو لا كورونيا ضد أتلتيك بلباو: من المتوقع أن تكون المباراة حافلة بالأهداف.",
+    "url": "https://www.vietnam.vn/ar/nhan-dinh-deportivo-la-coruna-vs-athletic-club-hua-hen-man-doi-cong",
+    "source": "Vietnam.vn"
+   },
+   {
+    "title": "مشاهدة مباراة ديبورتيفو لاكورونيا وأتلتيك بلباو في الدوري الإسباني بث مباشر",
+    "url": "https://twaslnews1.twaslnews.com/9460043/",
+    "source": "شبكة تواصل الإخبارية"
+   },
+   {
+    "title": "غرناطة ضد أتلتيك بلباو: تحليل وتقديم المباراة والمواجهات المباشرة والإحصائيات",
+    "url": "https://m.dongqiudi.com/ar/preview/54546902",
     "source": "懂球帝"
    }
   ],
   "status": "needs_draft",
-  "brief": "انتفاضة في 6 دقائق.. بصمة نيكو باز تقود كومو لمعاقبة بولونيا"
+  "brief": "توقعات مباراة ديبورتيفو لا كورونيا ضد أتلتيك بلباو: من المتوقع أن تكون المباراة حافلة بالأهداف."
  },
  {
-  "title": "atlético vs valencia",
-  "traffic": "1000+",
-  "score": 1905.4,
-  "published": "2026-12-13T04:20:00-08:00",
+  "title": "قبرص",
+  "traffic": "200+",
+  "score": 391.7,
+  "published": "2026-12-13T06:40:00-08:00",
   "news": [
    {
-    "title": "El Atlético busca aire ante el Valencia en el Metropolitano",
-    "url": "https://www.tufutbolero.com/novedades/el-atletico-busca-aire-ante-el-valencia-en-el-metropolitano-3b4005",
-    "source": "Tu Futbolero"
+    "title": "وزير العمل يعلن عن فرص عمل للمصريين في قبرص برواتب تصل إلى 1090 يورو شهريا",
+    "url": "https://www.youm7.com/story/2026/12/12/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D9%81%D8%B1%D8%B5-%D8%B9%D9%85%D9%84-%D9%84%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%A8%D8%B1%D8%B5-%D8%A8%D8%B1%D9%88%D8%A7%D8%AA%D8%A8/7652339",
+    "source": "اليوم السابع"
    },
    {
-    "title": "Javier Aguirre explica la sorprendente suplencia de Pepelu y da un toque a Kang-in Lee: \"Sus peluqueros tendrían que estar en la cárcel\"",
-    "url": "https://www.eldesmarque.com/futbol/liga-1a-division/20261213/javier-aguirre-pepelu-kang-lee_18_020953806.html",
-    "source": "El Desmarque"
-   },
-   {
-    "title": "Descubre las alineaciones titulares del Atlético de Madrid-Valencia CF",
-    "url": "https://www.atleticodemadrid.com/noticias/descubre-las-alineaciones-titulares-del-atletico-de-madrid-valencia-cf",
-    "source": "Página oficial del Atlético de Madrid"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "El Atlético busca aire ante el Valencia en el Metropolitano"
- },
- {
-  "title": "lazio vs roma",
-  "traffic": "1000+",
-  "score": 1727.1,
-  "published": "2026-12-13T03:00:00-08:00",
-  "news": [
-   {
-    "title": "Donyell Malen levels the Rome derby at 31' and matches Van Basten",
-    "url": "https://www.tufutbolero.com/en/news/donyell-malen-levels-the-rome-derby-at-31-and-matches-van-ae7417",
-    "source": "Tu Futbolero"
-   },
-   {
-    "title": "Licensable picture: Serie A - Lazio v AS Roma",
-    "url": "https://www.reutersconnect.com/item/serie-a-lazio-v-as-roma/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QwWkZONkY",
-    "source": "Reuters Connect"
-   },
-   {
-    "title": "Lazio vs Roma Confirmed Lineups",
-    "url": "https://www.whoscored.com/news/2FeN-j3v20eoSob2OoD-AA/show/cng112-20261213-lazio-vs-roma-confirmed-lineup-1797159324",
-    "source": "WhoScored.com"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "Donyell Malen levels the Rome derby at 31' and matches Van Basten"
- },
- {
-  "title": "حسن شحاتة",
-  "traffic": "500+",
-  "score": 894.9,
-  "published": "2026-12-13T03:30:00-08:00",
-  "news": [
-   {
-    "title": "محمود الخطيب يخضع لجراحة عاجلة.. ما طبيعة ورم البنكرياس؟",
-    "url": "https://www.elconsolto.com/chronic/chronic-news/details/2026/12/12/3092933/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D8%A8-%D9%8A%D8%AE%D8%B6%D8%B9-%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%85%D8%A7-%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9-%D9%88%D8%B1%D9%85-%D8%A7%D9%84%D8%A8%D9%86%D9%83%D8%B1%D9%8A%D8%A7%D8%B3-",
-    "source": "الكونسلتو"
-   },
-   {
-    "title": "اتحاد الطائرة يوجه رسالة دعم للخطيب: دعواتنا بالشفاء العاجل",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=13122026&id=f3c455e4-c2a1-4efe-b21d-c8bf734d9600",
+    "title": "وزارة العمل: اليوم آخر موعد للتقديم على 29 فرصة عمل في قبرص برواتب تصل إلى 1090 يورو",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=13122026&id=b4ca895e-714a-4bf7-8c1c-8aa19600bd55",
     "source": "بوابة الشروق"
    },
    {
-    "title": "جراحة عاجلة للخطيب وموسيماني يفتح باب العودة.. ماذا حدث في الأهلي؟",
-    "url": "https://www.masrawy.com/sports/sports_news/details/2026/12/13/3093125/%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%84%D9%84%D8%AE%D8%B7%D9%8A%D8%A8-%D9%88%D9%85%D9%88%D8%B3%D9%8A%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D9%85%D8%A7%D8%B0%D8%A7-%D8%AD%D8%AF%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-",
-    "source": "Masrawy"
+    "title": "29 وظيفة للمصريين في قبرص براتب 1090 يورو.. الشروط والتقديم",
+    "url": "https://www.elbalad.news/7214846",
+    "source": "صدى البلد"
    }
   ]
  },
  {
-  "title": "جوزتيبي ضد كونياسبور",
+  "title": "الفنانة مادلين طبر",
   "traffic": "200+",
-  "score": 386.1,
-  "published": "2026-12-13T04:30:00-08:00",
+  "score": 376.7,
+  "published": "2026-12-13T06:10:00-08:00",
   "news": [
    {
-    "title": "مصطفى محمد على مقاعد بدلاء كونيا سبور ضد جوزتيبي بالدوري التركي",
-    "url": "https://www.youm7.com/story/2026/12/13/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D9%84%D9%89-%D9%85%D9%82%D8%A7%D8%B9%D8%AF-%D8%A8%D8%AF%D9%84%D8%A7%D8%A1-%D9%83%D9%88%D9%86%D9%8A%D8%A7-%D8%B3%D8%A8%D9%88%D8%B1-%D8%B6%D8%AF-%D8%AC%D9%88%D8%B2%D8%AA%D9%8A%D8%A8%D9%8A-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A/7653698",
-    "source": "اليوم السابع"
+    "title": "بعد جراحة دقيقة في المخ.. مادلين طبر تطمئن جمهورها",
+    "url": "https://www.alarabiya.net/culture-and-art/2026/12/13/%D9%85%D8%A7%D8%AF%D9%84%D9%8A%D9%86-%D8%B7%D8%A8%D8%B1-%D8%AA%D8%B7%D9%85%D8%A6%D9%86-%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%87%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AE-",
+    "source": "العربية"
    },
    {
-    "title": "جدو يكشف موقف بيراميدز من ضم مصطفى محمد في يناير",
-    "url": "https://www.yallakora.com/egyptian-league/3031/news/577550/%D8%AC%D8%AF%D9%88-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D9%88%D9%82%D9%81-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%85%D9%86-%D8%B6%D9%85-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1",
+    "title": "بعد نزيف المخ.. أول ظهور لمادلين طبر يكشف تطورات حالتها",
+    "url": "https://www.okaz.com.sa/culture/art/2280373",
+    "source": "عكاظ"
+   },
+   {
+    "title": "مرض مادلين طبر.. تطورات حالتها الصحية بعد نقلها للعناية المركزة",
+    "url": "https://www.elconsolto.com/chronic/chronic-news/details/2026/12/12/3092880/%D9%85%D8%B1%D8%B6-%D9%85%D8%A7%D8%AF%D9%84%D9%8A%D9%86-%D8%B7%D8%A8%D8%B1-%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%AD%D8%A7%D9%84%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D9%86%D9%82%D9%84%D9%87%D8%A7-%D9%84%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D8%A9",
+    "source": "الكونسلتو"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "بعد جراحة دقيقة في المخ.. مادلين طبر تطمئن جمهورها"
+ },
+ {
+  "title": "انتر ميلان",
+  "traffic": "100+",
+  "score": 198.5,
+  "published": "2026-12-13T06:50:00-08:00",
+  "news": [
+   {
+    "title": "لابورتا: برشلونة حاول التعاقد مع هالاند قبل انتقاله لمانشستر سيتي",
+    "url": "https://www.yallakora.com/la-liga/3034/news/577709/%D9%84%D8%A7%D8%A8%D9%88%D8%B1%D8%AA%D8%A7-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%AD%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-%D9%87%D8%A7%D9%84%D8%A7%D9%86%D8%AF-%D9%82%D8%A8%D9%84-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%87-%D9%84%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A",
     "source": "يلاكورة"
    },
    {
-    "title": "عرض من الدوري المصري لخطف «الأناكوندا» من تركيا",
-    "url": "https://www.alkhaleej.ae/2026-12-12/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%B9%D8%B1%D8%B6-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%84%D8%AE%D8%B7%D9%81-%D8%A7%D9%84%D8%A3%D9%86%D8%A7%D9%83%D9%88%D9%86%D8%AF%D8%A7-%D9%85%D9%86-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7",
+    "title": "لابورتا: رايولا حاول نقل هالاند إلى برشلونة لآخر لحظة.. ونريد دوري الأبطال بأي ثمن",
+    "url": "https://www.filgoal.com/articles/543997",
+    "source": "FilGoal"
+   },
+   {
+    "title": "المدرب طلبه بالاسم.. نادٍ جديد يدخل سباق هالاند!",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%A8-%D8%B7%D9%84%D8%A8%D9%87-%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D9%85--%D9%86%D8%A7%D8%AF%D9%8D-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%AF%D8%AE%D9%84-%D8%B3%D8%A8%D8%A7%D9%82-%D9%87%D8%A7%D9%84%D8%A7%D9%86%D8%AF/blt5a597f7c8c0a163f",
+    "source": "Kooora"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "لابورتا: برشلونة حاول التعاقد مع هالاند قبل انتقاله لمانشستر سيتي"
+ },
+ {
+  "title": "مباريات اليوم في مصر",
+  "traffic": "100+",
+  "score": 195.9,
+  "published": "2026-12-13T06:40:00-08:00",
+  "news": [
+   {
+    "title": "مواعيد مباريات اليوم.. فنربخشة مع طرابزون سبور وقمة نابولى أمام ميلان",
+    "url": "https://www.youm7.com/story/2026/12/13/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%86%D8%B1%D8%A8%D8%AE%D8%B4%D8%A9-%D9%85%D8%B9-%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1-%D9%88%D9%82%D9%85%D8%A9-%D9%86%D8%A7%D8%A8%D9%88%D9%84%D9%89-%D8%A3%D9%85%D8%A7%D9%85/7652766",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "جدول مباريات اليوم الأحد 13 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D9%94%D8%AD%D8%AF-13-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt49747d0ab00e4676",
+    "source": "Kooora"
+   },
+   {
+    "title": "مواعيد مباريات اليوم.. نهائي كأس العالم للناشئين.. أرسنال ضد بورنموث.. وظهور محتمل لمحمد صلاح",
+    "url": "https://www.yallakora.com/epl/3033/news/577699/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D9%8A%D9%86-%D8%A3%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D8%B6%D8%AF-%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB-%D9%88%D8%B8%D9%87%D9%88%D8%B1-%D9%85%D8%AD%D8%AA%D9%85%D9%84-%D9%84%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD",
+    "source": "يلاكورة"
+   }
+  ]
+ },
+ {
+  "title": "سيريا أي",
+  "traffic": "100+",
+  "score": 179.2,
+  "published": "2026-12-13T05:30:00-08:00",
+  "news": [
+   {
+    "title": "نابولي يستضيف ميلان فى لقاء خارج التوقعات بالدوري الإيطالي",
+    "url": "https://www.youm7.com/story/2026/12/13/%D9%86%D8%A7%D8%A8%D9%88%D9%84%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D9%85%D9%8A%D9%84%D8%A7%D9%86-%D9%81%D9%89-%D9%84%D9%82%D8%A7%D8%A1-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A/7652663",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "موعد مباراة نابولي وميلان في الدوري الإيطالي والقنوات الناقلة",
+    "url": "https://gate.ahram.org.eg/News/6032107.aspx",
+    "source": "بوابة الأهرام"
+   },
+   {
+    "title": "قمتان كبيرتان في الدوري الإيطالي بمدينتي روما ونابولي",
+    "url": "https://www.alkhaleej.ae/2026-12-12/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D9%82%D9%85%D8%AA%D8%A7%D9%86-%D9%83%D8%A8%D9%8A%D8%B1%D8%AA%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A-%D8%A8%D9%85%D8%AF%D9%8A%D9%86%D8%AA%D9%8A-%D8%B1%D9%88%D9%85%D8%A7-%D9%88%D9%86%D8%A7%D8%A8%D9%88%D9%84%D9%8A",
     "source": "صحيفة الخليج"
    }
   ],
   "status": "needs_draft",
-  "brief": "مصطفى محمد على مقاعد بدلاء كونيا سبور ضد جوزتيبي بالدوري التركي"
- },
- {
-  "title": "بي اس في ضد تلستار",
-  "traffic": "100+",
-  "score": 198.2,
-  "published": "2026-12-13T04:50:00-08:00",
-  "news": [
-   {
-    "title": "توقعات مباراة آيندهوفن ضد تيلستار: يُعتبر الفريق المضيف هو المرشح للفوز.",
-    "url": "https://www.vietnam.vn/ar/nhan-dinh-psv-eindhoven-vs-telstar-chu-nha-duoc-danh-gia-cao-hon",
-    "source": "Vietnam.vn"
-   },
-   {
-    "title": "آيندهوفن ضد تلستار: تاريخ المواجهات المباشرة والنتائج",
-    "url": "https://m.dongqiudi.com/ar/h2h/50001297-50001323",
-    "source": "懂球帝"
-   },
-   {
-    "title": "بث مباشر آيندهوفن ضد تلستار – موعد المباراة والتشكيلة والنتيجة المباشرة (الدوري الهولندي) | All Football",
-    "url": "https://m.dongqiudi.com/ar/live/psv-eindhoven-vs-telstar/50001297-50001323",
-    "source": "懂球帝"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "توقعات مباراة آيندهوفن ضد تيلستار: يُعتبر الفريق المضيف هو المرشح للفوز."
- },
- {
-  "title": "serie a",
-  "traffic": "100+",
-  "score": 193.0,
-  "published": "2026-12-13T04:30:00-08:00",
-  "news": [
-   {
-    "title": "LIVE Lazio-Roma 1-0: Noslin vicinissimo alla doppietta, giallorossi in difficoltà",
-    "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/13-12-2026/lazio-roma-live-risultato-e-gol-in-diretta-serie-a.shtml",
-    "source": "La Gazzetta dello Sport"
-   },
-   {
-    "title": "Noslin segna ed esulta come un pazzo sotto la Sud: Frattesi e Zaccagni gli rispondono così...",
-    "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153262006/noslin_segna_ed_esulta_come_un_pazzo_sotto_la_sud_frattesi_e_zaccagni_gli_rispondono_cos_",
-    "source": "Corriere dello Sport"
-   },
-   {
-    "title": "Rigore Tavares e gol annullato a Soulé: la moviola di Luca Marelli a DAZN sul primo tempo del derby",
-    "url": "https://www.dazn.com/it-IT/news/calcio/rigore-tavares-e-gol-annullato-a-soule-la-moviola-di-luca-marelli-a-dazn-sul-primo-tempo-del-derby/9rtbcho14h361jridjm2eu018",
-    "source": "DAZN"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "LIVE Lazio-Roma 1-0: Noslin vicinissimo alla doppietta, giallorossi in difficoltà"
+  "brief": "نابولي يستضيف ميلان فى لقاء خارج التوقعات بالدوري الإيطالي"
  }
 ]
