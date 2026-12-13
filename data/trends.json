@@ -1,8 +1,8 @@
 [
  {
   "title": "صراف آلي",
-  "traffic": "1000+",
-  "score": 1687.9,
+  "traffic": "2000+",
+  "score": 2968.5,
   "published": "2026-12-12T20:40:00-08:00",
   "news": [
    {
@@ -25,9 +25,59 @@
   "brief": "الدميسي لجماهير الوحدات: لست ماكينة صراف آلي..."
  },
  {
+  "title": "درجة حرارة",
+  "traffic": "2000+",
+  "score": 2625.3,
+  "published": "2026-12-12T18:30:00-08:00",
+  "news": [
+   {
+    "title": "الأرصاد تحذر: فرص أمطار رعدية ورياح مثيرة للأتربة اليوم بعدة مناطق",
+    "url": "https://www.youm7.com/story/2026/12/13/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%81%D8%B1%D8%B5-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%B1%D9%8A%D8%A7%D8%AD-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%A3%D8%AA%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A8%D8%B9%D8%AF%D8%A9/7653199",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "تحذير من الأرصاد بشأن طقس الأسبوع المقبل بمصر.. منخفض جوي يضرب البلاد",
+    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/11/%D8%A8%D8%B9%D8%AF-%D9%85%D9%88%D8%AC%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D9%88%D9%8A-%D9%8A%D8%B6%D8%B1%D8%A8-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
+    "source": "العربية"
+   },
+   {
+    "title": "\"تغير المناخ\" يحذر من تقلبات جوية حادة: أمطار رعدية وعواصف في هذا الموعد",
+    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/13/3093127/-%D8%AA%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D8%AD%D8%A7%D8%AF%D8%A9-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%B9%D9%88%D8%A7%D8%B5%D9%81-%D9%81%D9%8A-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF",
+    "source": "Masrawy"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "الأرصاد تحذر: فرص أمطار رعدية ورياح مثيرة للأتربة اليوم بعدة مناطق"
+ },
+ {
+  "title": "سعر الصرف",
+  "traffic": "1000+",
+  "score": 1668.9,
+  "published": "2026-12-12T22:30:00-08:00",
+  "news": [
+   {
+    "title": "أعرف سعر الدولار بكام مقابل الجنيه قبل بدء التداول اليوم",
+    "url": "https://www.youm7.com/story/2026/12/13/%D8%A3%D8%B9%D8%B1%D9%81-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A8%D9%83%D8%A7%D9%85-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%82%D8%A8%D9%84-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%8A%D9%88%D9%85/7652795",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "سعر الدولار مقابل الجنيه في 10 بنوك مع بداية تعاملات الأحد",
+    "url": "https://www.masrawy.com/news/news-banking/details/2026/12/13/3093169/-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-10-%D8%A8%D9%86%D9%88%D9%83-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF",
+    "source": "Masrawy"
+   },
+   {
+    "title": "تحديث رسمي.. أسعار العملات اليوم السبت 12-12-2026 في البنك المركزي",
+    "url": "https://almalnews.com/2153335/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B1%D8%B3%D9%85%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-12/",
+    "source": "جريدة المال"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "أعرف سعر الدولار بكام مقابل الجنيه قبل بدء التداول اليوم"
+ },
+ {
   "title": "أحمد زكي",
   "traffic": "1000+",
-  "score": 1596.6,
+  "score": 1413.2,
   "published": "2026-12-12T19:50:00-08:00",
   "news": [
    {
@@ -50,84 +100,34 @@
   "brief": "بعد 20 عاما.. صابرين تعتذر لأحمد زكي وتكشف سر ندمها"
  },
  {
-  "title": "درجة حرارة",
-  "traffic": "1000+",
-  "score": 1469.4,
-  "published": "2026-12-12T18:30:00-08:00",
-  "news": [
-   {
-    "title": "تحذير من الأرصاد بشأن طقس الأسبوع المقبل بمصر.. منخفض جوي يضرب البلاد",
-    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/11/%D8%A8%D8%B9%D8%AF-%D9%85%D9%88%D8%AC%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D9%88%D9%8A-%D9%8A%D8%B6%D8%B1%D8%A8-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
-    "source": "العربية"
-   },
-   {
-    "title": "\"تغير المناخ\" يحذر من تقلبات جوية حادة: أمطار رعدية وعواصف في هذا الموعد",
-    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/13/3093127/-%D8%AA%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D8%AD%D8%A7%D8%AF%D8%A9-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%B9%D9%88%D8%A7%D8%B5%D9%81-%D9%81%D9%8A-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF",
-    "source": "Masrawy"
-   },
-   {
-    "title": "72 ساعة صعبة.. الأرصاد تحذر من حالة الطقس الأيام المقبلة (منخفض جوي يضرب البلاد)",
-    "url": "https://www.almasryalyoum.com/news/details/4436500",
-    "source": "المصري اليوم"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "تحذير من الأرصاد بشأن طقس الأسبوع المقبل بمصر.. منخفض جوي يضرب البلاد"
- },
- {
   "title": "ufc",
   "traffic": "1000+",
-  "score": 1426.8,
+  "score": 1278.6,
   "published": "2026-12-12T18:00:00-08:00",
   "news": [
-   {
-    "title": "Main Card Results | UFC 335: Oliveira vs Lopes",
-    "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results",
-    "source": "UFC.com"
-   },
-   {
-    "title": "Charles Oliveira's 58-second shock.",
-    "url": "https://www.vietnam.vn/en/cu-soc-58-giay-cua-charles-oliveira",
-    "source": "Vietnam.vn"
-   },
    {
     "title": "Wind At The Back Of Two Fighters Give Options",
     "url": "https://bellyupsports.com/2026/12/wind-at-the-back/",
     "source": "Belly Up Sports"
+   },
+   {
+    "title": "UFC 335 bonuses: Alex Pereira, 3 more earn $100,000",
+    "url": "https://www.sherdog.com/news/news/UFC-335-bonuses-Alex-Pereira-3-more-earn-36100000-203973",
+    "source": "Sherdog"
+   },
+   {
+    "title": "UFC 335 'Embedded,' No. 6: Alex Pereira gets 'ready for war' before weigh-ins, faceoffs",
+    "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/12/ufc-335-embedded-no-6-alex-pereira-gets-ready-for-war-before-weigh-ins-faceoffs/93210958007/",
+    "source": "MMA Junkie"
    }
   ],
   "status": "needs_draft",
-  "brief": "Main Card Results | UFC 335: Oliveira vs Lopes"
- },
- {
-  "title": "سعر الصرف",
-  "traffic": "500+",
-  "score": 965.4,
-  "published": "2026-12-12T22:30:00-08:00",
-  "news": [
-   {
-    "title": "أعرف سعر الدولار بكام مقابل الجنيه قبل بدء التداول اليوم",
-    "url": "https://www.youm7.com/story/2026/12/13/%D8%A3%D8%B9%D8%B1%D9%81-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A8%D9%83%D8%A7%D9%85-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%82%D8%A8%D9%84-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%8A%D9%88%D9%85/7652795",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "تحديث رسمي.. أسعار العملات اليوم السبت 12-12-2026 في البنك المركزي",
-    "url": "https://almalnews.com/2153335/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B1%D8%B3%D9%85%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-12/",
-    "source": "جريدة المال"
-   },
-   {
-    "title": "استقرار سعر الدولار في البنوك المصرية اليوم الأحد 13 ديسمبر 2026 (تفاصيل)",
-    "url": "https://www.almasryalyoum.com/news/details/4436598",
-    "source": "المصري اليوم"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "أعرف سعر الدولار بكام مقابل الجنيه قبل بدء التداول اليوم"
+  "brief": "Wind At The Back Of Two Fighters Give Options"
  },
  {
   "title": "صندوق النقد الدولي",
-  "traffic": "200+",
-  "score": 330.0,
+  "traffic": "500+",
+  "score": 727.5,
   "published": "2026-12-12T20:20:00-08:00",
   "news": [
    {
@@ -136,32 +136,32 @@
     "source": "العربية"
    },
    {
+    "title": "صندوق النقد يوافق على المراجعة الأخيرة لبرنامج مصر",
+    "url": "https://asharqbusiness.com/economics/160186/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B7%D9%88%D9%8A-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A8%D8%B3%D8%AD%D8%A8-2-3-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1/",
+    "source": "الشرق بلومبرغ"
+   },
+   {
     "title": "صندوق النقد: مصر أحرزت تقدما ملموسا فى استعادة استقرار الاقتصاد",
     "url": "https://www.youm7.com/story/2026/12/12/%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D9%85%D8%B5%D8%B1-%D8%A3%D8%AD%D8%B1%D8%B2%D8%AA-%D8%AA%D9%82%D8%AF%D9%85%D8%A7-%D9%85%D9%84%D9%85%D9%88%D8%B3%D8%A7-%D9%81%D9%89-%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/7652625",
     "source": "اليوم السابع"
-   },
-   {
-    "title": "2.3 مليار دولار لمصر فى ختام برنامج صندوق النقد",
-    "url": "https://gate.ahram.org.eg/daily/News/205801/5/1038561/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D9%85%D8%B5%D8%B1-%D9%81%D9%89-%D8%AE%D8%AA%D8%A7%D9%85-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%82%D8%AF-.aspx",
-    "source": "بوابة الأهرام"
    }
   ]
  },
  {
   "title": "إيتمار بن غفير",
-  "traffic": "200+",
-  "score": 315.9,
+  "traffic": "500+",
+  "score": 699.9,
   "published": "2026-12-12T19:40:00-08:00",
   "news": [
    {
-    "title": "آلاف في تل أبيب في تظاهرتين مؤيدة لحكومة آيزنكوت ومعارضة لها",
+    "title": "مظاهرة معارِضة لحكومة آيزنكوت في إسرائيل و ثانية مؤيدة لها",
     "url": "https://www.bbc.com/arabic/articles/ckreg449drglo",
     "source": "BBC"
    },
    {
-    "title": "فيديو.. بن غفير يتعرض للرش برذاذ المياه خلال تظاهرات تل أبيب",
-    "url": "https://www.skynewsarabia.com/world/1910841-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A8%D9%86-%D8%BA%D9%81%D9%8A%D8%B1-%D9%8A%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D8%AE%D8%B1%D8%A7%D8%B7%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D9%88%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D8%AE%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%8A%D9%86",
-    "source": "سكاي نيوز عربية"
+    "title": "إسرائيل: تبدل ساحات الاحتجاج لكن الحكومة الجديدة تواصل النهج العسكري لنتانياهو في لبنان وغزة",
+    "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261213-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%A8%D8%AF%D9%84-%D8%B3%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D9%84%D9%83%D9%86-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%84%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%BA%D8%B2%D8%A9",
+    "source": "مونت كارلو الدولية"
    },
    {
     "title": "أعمال شغب بتل أبيب.. الشرطة ترش بن غفير بالمياه العادمة وتعتقل متظاهرين",
@@ -170,13 +170,13 @@
    }
   ],
   "status": "needs_draft",
-  "brief": "آلاف في تل أبيب في تظاهرتين مؤيدة لحكومة آيزنكوت ومعارضة لها"
+  "brief": "مظاهرة معارِضة لحكومة آيزنكوت في إسرائيل و ثانية مؤيدة لها"
  },
  {
-  "title": "اصابه محمد صلاح",
-  "traffic": "100+",
-  "score": 193.1,
-  "published": "2026-12-12T22:30:00-08:00",
+  "title": "اصابة محمد صلاح",
+  "traffic": "200+",
+  "score": 315.9,
+  "published": "2026-12-12T21:40:00-08:00",
   "news": [
    {
     "title": "قمة نارية بين طرابزون سبور وفنربخشة.. وغموض حول مشاركة صلاح",
@@ -199,8 +199,8 @@
  },
  {
   "title": "kelsey grammer",
-  "traffic": "100+",
-  "score": 136.1,
+  "traffic": "200+",
+  "score": 245.1,
   "published": "2026-12-12T17:10:00-08:00",
   "news": [
    {
@@ -223,28 +223,28 @@
   "brief": "Kelsey Grammer: The American Dream is not over"
  },
  {
-  "title": "avengers doomsday",
+  "title": "استمارة الثانوية العامة",
   "traffic": "100+",
-  "score": 136.1,
-  "published": "2026-12-12T17:10:00-08:00",
+  "score": 190.6,
+  "published": "2026-12-13T00:20:00-08:00",
   "news": [
    {
-    "title": "Avengers: Doomsday cleared for Kerala release after single-screen owners' revenue-sharing standoff | Hollywood",
-    "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-cleared-for-kerala-release-after-single-screen-owners-revenue-sharing-standoff-jiostar-feuok-marvel-studios-101796970293748.html",
-    "source": "Hindustan Times"
+    "title": "امتحانات الثانوية العامة 2027.. خطوات تسجيل الاستمارة بشكل صحيح",
+    "url": "https://www.youm7.com/story/2026/12/13/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-2027-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B4%D9%83%D9%84-%D8%B5%D8%AD%D9%8A%D8%AD/7653236",
+    "source": "اليوم السابع"
    },
    {
-    "title": "\"You Said Your Ninth-Grade Son Was Going to a Group Screening\"... 'The Avengers' Advance Ticket Sales Top 1.03 Million",
-    "url": "https://en.fnnews.com/news/202612121635410685",
-    "source": "파이낸셜뉴스"
+    "title": "لطلاب الثانوية العامة بالقاهرة.. موعد غلق الموقع الإلكتروني الخاص بتسجيل الاستمارة الإلكترونية",
+    "url": "https://gate.ahram.org.eg/News/6031507.aspx",
+    "source": "بوابة الأهرام"
    },
    {
-    "title": "Avengers: Doomsday Trailer: Watch the Final Trailer and Every Teaser",
-    "url": "https://adigitalboom.com/culture/avengers-doomsday-trailer/",
-    "source": "Digital Boom"
+    "title": "إرشادات هامة بشأن ترتيب صفحات استمارة الثانوية العامة 2027 ..ماذا أعلنت المدارس؟",
+    "url": "https://www.elbalad.news/7215468",
+    "source": "صدى البلد"
    }
   ],
   "status": "needs_draft",
-  "brief": "Avengers: Doomsday cleared for Kerala release after single-screen owners' revenue-sharing standoff | Hollywood"
+  "brief": "امتحانات الثانوية العامة 2027.. خطوات تسجيل الاستمارة بشكل صحيح"
  }
 ]
