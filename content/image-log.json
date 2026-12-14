@@ -245,5 +245,18 @@
   "credit_line": "تصوير: Ahmed Yousry Mahfouz / ويكيميديا كومنز — رخصة CC BY-SA 4.0",
   "reuse_basis": "CC BY-SA 4.0 via Wikimedia Commons: reuse allowed, including commercial use, with credit to the photographer and the licence, adaptations shared under the same licence. Credit and licence shown under the picture.",
   "changes": "Cropped from 1920x1281 to a 16:9 band on the hall, resized to 1200x675, converted to WebP, plus the build's 1200x630 JPEG for link previews. Nothing added or removed."
+ },
+ {
+  "slug": "meta-whatsapp-instagram-facebook-outage-dec14",
+  "file": "/static/img/meta-headquarters-outage-dec14.webp",
+  "what": "Archival photograph of the Meta headquarters sign in Menlo Park",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+  "source_file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Meta_Headquarters_Sign.jpg/960px-Meta_Headquarters_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220623131725",
+  "owner": "Nokia621",
+  "licence": "CC BY-SA 4.0",
+  "retrieved": "2026-12-14",
+  "credit_line": "تصوير: Nokia621 / ويكيميديا كومنز (CC BY-SA 4.0)",
+  "reuse_basis": "CC BY-SA 4.0. Creator, source and license credited and linked in the article. The resized and cropped versions retain the same license.",
+  "changes": "Cropped and resized from 960x720 for the 1200x675 WebP and JPEG share preview; the full sign and its logo remain visible."
  }
 ]
