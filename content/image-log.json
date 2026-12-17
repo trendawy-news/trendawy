@@ -557,5 +557,31 @@
   "credit_line": "صورة: بوابة أخبار اليوم",
   "reuse_basis": "Publisher photograph of the minister who made the announcement, used under the outlet-credit rule with the source named in Arabic under the picture and recorded here.",
   "changes": "Cropped to 16:9, upscaled from 600x400 to 1200x675 WebP with a mild unsharp mask, plus a matching JPEG share preview."
+ },
+ {
+  "slug": "short-selling-launch-dec17",
+  "file": "short-selling-launch-dec17.webp",
+  "what": "Attendees at the FRA launch event for the short-selling mechanism",
+  "source_page": "https://fra.gov.eg/fra_news/%d8%a8%d8%ad%d8%b6%d9%88%d8%b1-%d9%86%d8%a7%d8%a6%d8%a8-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%88%d9%88%d8%b2%d9%8a%d8%b1%d9%8a-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ab/",
+  "source_file": "https://fra.gov.eg/wp-content/uploads/2026/12/1000309647.jpg",
+  "owner": "الهيئة العامة للرقابة المالية",
+  "licence": "صورة صحفية من الجهة المنظمة، مستخدمة مع ذكر المصدر تحت الصورة",
+  "retrieved": "2026-12-17",
+  "credit_line": "صورة: الهيئة العامة للرقابة المالية",
+  "reuse_basis": "Official body press photograph of the event being reported, used under the outlet-credit rule with the source named in Arabic under the picture and recorded here.",
+  "changes": "Cropped to 16:9 and resized from 1600x1200 to 1200x675 WebP, plus a matching JPEG share preview."
+ },
+ {
+  "slug": "shams-el-sanaa-solar-initiative-dec17",
+  "file": "shams-el-sanaa-solar-initiative-dec17.webp",
+  "what": "Press conference of the industry and finance ministers on the Shams El Sanaa initiative",
+  "source_page": "https://mof.gov.eg/ar/media/press-releases/news-110",
+  "source_file": "https://media.mof.gov.eg/mof-prd/Whats_App_Image_2026_12_17_at_2_36_55_PM_1_807602f68a.jpeg",
+  "owner": "وزارة المالية",
+  "licence": "صورة صحفية من الوزارة، مستخدمة مع ذكر المصدر تحت الصورة",
+  "retrieved": "2026-12-17",
+  "credit_line": "صورة: وزارة المالية",
+  "reuse_basis": "Government press photograph released with the announcement being reported, used under the outlet-credit rule with the source named in Arabic under the picture and recorded here.",
+  "changes": "Cropped to 16:9 and resized from 1280x851 to 1200x675 WebP, plus a matching JPEG share preview."
  }
 ]
