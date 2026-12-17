@@ -531,5 +531,18 @@
   "credit_line": "صورة أعلنتها جنرال موتورز مصر، ونشرتها القاهرة مباشر",
   "reuse_basis": "Manufacturer press image for the model launch, published by Cairo Mubasher; credited to GM Egypt as the source of the image rather than to the outlet as photographer.",
   "changes": "Cropped and resized from 2048x910 to 1200x675 WebP and the matching JPEG share preview."
+ },
+ {
+  "slug": "cbe-holds-rates-dec17",
+  "file": "cbe-holds-rates-dec17.webp",
+  "what": "Central Bank of Egypt headquarters building, Cairo",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Egyptian_Central_Bank_building.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/7/70/Egyptian_Central_Bank_building.jpg",
+  "owner": "Ibrahim.ID (Wikimedia Commons)",
+  "licence": "CC BY 4.0",
+  "retrieved": "2026-12-17",
+  "credit_line": "تصوير: Ibrahim.ID / ويكيميديا كومنز، رخصة CC BY 4.0",
+  "reuse_basis": "Free licence (CC BY 4.0) permitting reuse with attribution; credited under the picture as the licence requires.",
+  "changes": "Cropped to 16:9 and resized from 893x645 to 1200x675 WebP, plus a matching JPEG share preview."
  }
 ]
