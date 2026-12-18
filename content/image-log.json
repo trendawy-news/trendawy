@@ -596,5 +596,18 @@
   "credit_line": "صورة: اليوم السابع",
   "reuse_basis": "Publisher photograph of the bridge being reported, used under the outlet-credit rule with the outlet named in Arabic under the picture and recorded here.",
   "changes": "Cropped to 16:9 and resized from 1600x1200 to 1200x675 WebP, plus a matching JPEG share preview."
+ },
+ {
+  "slug": "bank-certificate-rates-dec18",
+  "file": "bank-certificate-rates-dec18.webp",
+  "what": "National Bank of Egypt towers on the Nile in Cairo",
+  "source_page": "https://commons.wikimedia.org/wiki/File:National_Bank_of_Egypt-2020.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/e/eb/National_Bank_of_Egypt-2020.jpg",
+  "owner": "Faris El-Gwely (Wikimedia Commons)",
+  "licence": "CC BY-SA 4.0",
+  "retrieved": "2026-12-18",
+  "credit_line": "تصوير: Faris El-Gwely / ويكيميديا كومنز، رخصة CC BY-SA 4.0",
+  "reuse_basis": "Free licence (CC BY-SA 4.0) permitting reuse with attribution and share-alike; credited under the picture as the licence requires.",
+  "changes": "Cropped to 16:9, resized from 958x690 to 1200x675 WebP with a mild unsharp mask, plus a matching JPEG share preview."
  }
 ]
