@@ -1,202 +1,152 @@
 [
  {
-  "title": "أنور قرقاش",
-  "traffic": "2000+",
-  "score": 3032.0,
-  "published": "2026-12-18T03:10:00-08:00",
-  "news": [
-   {
-    "title": "ببيت شعر عربي.. ساويرس يعلق على منشور قرقاش بشأن \"الترفع عن الإسفاف\"",
-    "url": "https://arabic.cnn.com/middle-east/article/2026/12/18/sawiris-comments-gargash-post-ignoring-insults",
-    "source": "CNN Arabic"
-   },
-   {
-    "title": "قرقاش: يخطئ من يعتقد أن بإمكانه فرض سقف زجاجي على طموح الإمارات",
-    "url": "https://emarat-news.ae/1338766/%D9%82%D8%B1%D9%82%D8%A7%D8%B4-%D9%8A%D8%AE%D8%B7%D8%A6-%D9%85%D9%86-%D9%8A%D8%B9%D8%AA%D9%82%D8%AF-%D8%A3%D9%86-%D8%A8%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%87-%D9%81%D8%B1%D8%B6-%D8%B3%D9%82%D9%81/",
-    "source": "الإمارات نيوز"
-   },
-   {
-    "title": "\"سيأتي الاعتذار المستحق\".. قرقاش يرد على تصريحات منسوبة لرئيس دولة بحق الإمارات",
-    "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/18/3095837/-%D8%B3%D9%8A%D8%A3%D8%AA%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%82-%D9%82%D8%B1%D9%82%D8%A7%D8%B4-%D9%8A%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D9%85%D9%86%D8%B3%D9%88%D8%A8%D8%A9-%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AF%D9%88%D9%84%D8%A9-%D8%A8%D8%AD%D9%82-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-",
-    "source": "Masrawy"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "ببيت شعر عربي.. ساويرس يعلق على منشور قرقاش بشأن \"الترفع عن الإسفاف\""
- },
- {
-  "title": "نيفين مندور",
-  "traffic": "1000+",
-  "score": 1598.0,
-  "published": "2026-12-18T04:00:00-08:00",
-  "news": [
-   {
-    "title": "منزل نجمة \"اللي بالي بالك\" بلا مشترين.. والسر وفاتها داخله",
-    "url": "https://www.alarabiya.net/culture-and-art/2026/12/18/%D9%85%D9%86%D8%B2%D9%84-%D9%86%D9%8A%D9%81%D9%8A%D9%86-%D9%85%D9%86%D8%AF%D9%88%D8%B1-%D8%A8%D9%84%D8%A7-%D9%85%D8%B4%D8%AA%D8%B1%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%B3%D8%B1-%D9%88%D9%81%D8%A7%D8%AA%D9%87%D8%A7-%D8%AF%D8%A7%D8%AE%D9%84-%D8%A7%D9%84%D8%B4%D9%82%D8%A9",
-    "source": "العربية"
-   },
-   {
-    "title": "في ذكرى رحيلها الأولى.. نيفين مندور «فيحاء» التي صنعت شهرتها بشخصية لا تُنسى وتُوفيت في حريق مأساوي",
-    "url": "https://www.almasryalyoum.com/news/details/4440608",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "حريق «فيحاء» يطارد ميراثها..لماذا يرفض مشترون شقة نيفين مندور بالإسكندرية؟",
-    "url": "https://www.alkhaleej.ae/2026-12-18/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A%D8%AD%D8%A7%D8%A1-%D9%8A%D8%B7%D8%A7%D8%B1%D8%AF-%D9%85%D9%8A%D8%B1%D8%A7%D8%AB%D9%87%D8%A7%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B1%D9%81%D8%B6-%D9%85%D8%B4%D8%AA%D8%B1%D9%88%D9%86-%D8%B4%D9%82%D8%A9-%D9%86%D9%8A%D9%81%D9%8A%D9%86-%D9%85%D9%86%D8%AF%D9%88%D8%B1-%D8%A8%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9",
-    "source": "صحيفة الخليج"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "منزل نجمة \"اللي بالي بالك\" بلا مشترين.. والسر وفاتها داخله"
- },
- {
-  "title": "تامر حسني",
-  "traffic": "1000+",
-  "score": 1531.7,
-  "published": "2026-12-18T03:20:00-08:00",
-  "news": [
-   {
-    "title": "آدم ينهار باكياً على المسرح.. وتامر حسني مصدوم: دا بجد؟",
-    "url": "https://www.alarabiya.net/culture-and-art/2026/12/18/%D8%A7%D8%AF%D9%85-%D9%8A%D9%86%D9%87%D8%A7%D8%B1-%D8%A8%D8%A7%D9%83%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD-%D9%88%D8%AA%D8%A7%D9%85%D8%B1-%D8%AD%D8%B3%D9%86%D9%8A-%D9%85%D8%B5%D8%AF%D9%88%D9%85-%D8%AF%D8%A7-%D8%A8%D8%AC%D8%AF-",
-    "source": "العربية"
-   },
-   {
-    "title": "«دموعك غالية عليا».. تامر حسني يتفاعل مع آدم بعد بكائه على المسرح عقب غناء «قال فاكرني»",
-    "url": "https://www.almasryalyoum.com/news/details/4441506",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "الشامي يصل إلى الكويت… فمَن سيُبكي الجمهور أكثر، هو أم آدم؟",
-    "url": "https://coulissemag.com/%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A-%D9%8A%D8%B5%D9%84-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%81%D9%85%D9%8E%D9%86-%D8%B3%D9%8A%D9%8F%D8%A8%D9%83%D9%8A-%D8%A7%D9%84/",
-    "source": "منصة كوليس"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "آدم ينهار باكياً على المسرح.. وتامر حسني مصدوم: دا بجد؟"
- },
- {
-  "title": "سماح السعيد",
+  "title": "bayern vs werder",
   "traffic": "500+",
-  "score": 953.9,
-  "published": "2026-12-18T06:30:00-08:00",
+  "score": 984.3,
+  "published": "2026-12-18T10:50:00-08:00",
   "news": [
    {
-    "title": "تعرف على آخر تطورات الحالة الصحية للفنانة سماح السعيد",
-    "url": "https://www.youm7.com/story/2026/12/17/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A2%D8%AE%D8%B1-%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%84%D9%84%D9%81%D9%86%D8%A7%D9%86%D8%A9-%D8%B3%D9%85%D8%A7%D8%AD-%D8%A7%D9%84%D8%B3%D8%B9%D9%8A%D8%AF/7659146",
+    "title": "Bundesliga-Liveticker: Bayern München trifft auf Werder Bremen - Alle Highlights!",
+    "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bayern-muenchen-werder-bremen-liveticker-bundesliga-highlights-saison-2026-27-102.html",
+    "source": "ZDFheute"
+   },
+   {
+    "title": "FC Bayern: Pavlovic fehlt – Urbig und Gnabry starten",
+    "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-pavlovic-fehlt-urbig-und-gnabry-starten",
+    "source": "SPORT1"
+   },
+   {
+    "title": "Alle Infos und Aufstellungen zum 14. Spieltag: Jetzt fällt dieser Bundesliga-Star aus!",
+    "url": "https://www.bild.de/sport/fussball/alle-infos-und-aufstellungen-zum-14-spieltag-jetzt-faellt-dieser-bundesliga-star-aus-6b24f4a26c464769a4e83831",
+    "source": "BILD"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Bundesliga-Liveticker: Bayern München trifft auf Werder Bremen - Alle Highlights!"
+ },
+ {
+  "title": "سبيكة ذهب",
+  "traffic": "500+",
+  "score": 946.5,
+  "published": "2026-12-18T10:20:00-08:00",
+  "news": [
+   {
+    "title": "سعر الذهب اليوم الجمعة 18-12-2026 في مصر صباحًا",
+    "url": "https://gate.ahram.org.eg/News/6035251.aspx",
+    "source": "بوابة الأهرام"
+   },
+   {
+    "title": "سعر عيار 21 في الصاغة الآن",
+    "url": "https://www.elbalad.news/7221419",
+    "source": "صدى البلد"
+   },
+   {
+    "title": "الذهب فى مصر يستعيد اتجاهه الصاعد.. ارتفاع جميع الأعيرة والجنيه الذهب",
+    "url": "https://www.youm7.com/story/2026/12/18/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%A7%D8%AA%D8%AC%D8%A7%D9%87%D9%87-%D8%A7%D9%84%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AC%D9%85%D9%8A%D8%B9-%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87/7659790",
+    "source": "اليوم السابع"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "سعر الذهب اليوم الجمعة 18-12-2026 في مصر صباحًا"
+ },
+ {
+  "title": "فروزينوني كالتشيو ضد لاتسيو",
+  "traffic": "500+",
+  "score": 878.8,
+  "published": "2026-12-18T09:20:00-08:00",
+  "news": [
+   {
+    "title": "عمر فايد في اختبار ناري مع فروزينوني أمام لاتسيو بالدوري الإيطالي",
+    "url": "https://www.youm7.com/story/2026/12/18/%D8%B9%D9%85%D8%B1-%D9%81%D8%A7%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%86%D8%A7%D8%B1%D9%8A-%D9%85%D8%B9-%D9%81%D8%B1%D9%88%D8%B2%D9%8A%D9%86%D9%88%D9%86%D9%8A-%D8%A3%D9%85%D8%A7%D9%85-%D9%84%D8%A7%D8%AA%D8%B3%D9%8A%D9%88-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A/7659038",
     "source": "اليوم السابع"
    },
    {
-    "title": "سماح السعيد تخضع لجراحة دقيقة بعد إصابتها بورم.. إليكم التفاصيل",
-    "url": "https://elfann.com/arab-celebrities/1431079/%D8%B3%D9%85%D8%A7%D8%AD-%D8%A7%D9%84%D8%B3%D8%B9%D9%8A%D8%AF-%D8%AA%D8%AE%D8%B6%D8%B9-%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B5%D8%A7%D8%A8%D8%AA%D9%87%D8%A7-%D8%A8%D9%88%D8%B1%D9%85-%D8%A5%D9%84%D9%8A",
-    "source": "Elfann"
+    "title": "تغطية مباشرة لمباراة فروزينوني ولاتسيو في الدوري الإيطالي",
+    "url": "https://ajel.sa/sports/xf515kion",
+    "source": "صحيفة عاجل"
    },
    {
-    "title": "ابنة سماح السعيد تطمئن جمهورها على الحالة الصحية لوالدتها بعد خضوعها لجراحة",
-    "url": "https://gate.ahram.org.eg/News/6034611.aspx",
-    "source": "بوابة الأهرام"
+    "title": "غاتوزو يحذر لاتسيو من مواجهة فروسينوني: علينا ارتداء خوذاتنا",
+    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5353985-%D8%BA%D8%A7%D8%AA%D9%88%D8%B2%D9%88-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%84%D8%A7%D8%AA%D8%B3%D9%8A%D9%88-%D9%85%D9%86-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%81%D8%B1%D9%88%D8%B3%D9%8A%D9%86%D9%88%D9%86%D9%8A-%D8%B9%D9%84%D9%8A%D9%86%D8%A7-%D8%A7%D8%B1%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AE%D9%88%D8%B0%D8%A7%D8%AA%D9%86%D8%A7",
+    "source": "الشرق الأوسط"
    }
   ],
   "status": "needs_draft",
-  "brief": "تعرف على آخر تطورات الحالة الصحية للفنانة سماح السعيد"
+  "brief": "عمر فايد في اختبار ناري مع فروزينوني أمام لاتسيو بالدوري الإيطالي"
  },
  {
-  "title": "أحمد حسام ميدو",
-  "traffic": "500+",
-  "score": 807.8,
-  "published": "2026-12-18T04:10:00-08:00",
-  "news": [
-   {
-    "title": "ميدو يشكف سبب رحيله عن الزمالك.. رفض 5 صفقات.. اختلاف مع جون بشأن شيكابالا",
-    "url": "https://www.yallakora.com/egyptian-league/3031/news/578421/%D9%85%D9%8A%D8%AF%D9%88-%D9%8A%D8%B4%D9%83%D9%81-%D8%B3%D8%A8%D8%A8-%D8%B1%D8%AD%D9%8A%D9%84%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%B1%D9%81%D8%B6-5-%D8%B5%D9%81%D9%82%D8%A7%D8%AA-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D9%85%D8%B9-%D8%AC%D9%88%D9%86-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B4%D9%8A%D9%83%D8%A7%D8%A8%D8%A7%D9%84%D8%A7",
-    "source": "يلاكورة"
-   },
-   {
-    "title": "ميدو يكشف سبب تقدمه ببلاغ إلى النائب العام ضد إدارة الزمالك",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=18122026&id=fe450886-a298-4344-b097-2b1e64fd6400",
-    "source": "بوابة الشروق"
-   },
-   {
-    "title": "«الهرم الكروي».. ميدو يطرح مشروعًا لتطوير الكرة المصرية",
-    "url": "https://www.almasryalyoum.com/news/details/4441217",
-    "source": "المصري اليوم"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "ميدو يشكف سبب رحيله عن الزمالك.. رفض 5 صفقات.. اختلاف مع جون بشأن شيكابالا"
- },
- {
-  "title": "وسام أبو علي",
+  "title": "جامعه كيان",
   "traffic": "200+",
-  "score": 402.4,
-  "published": "2026-12-18T07:10:00-08:00",
+  "score": 369.1,
+  "published": "2026-12-18T10:00:00-08:00",
   "news": [
    {
-    "title": "مصدر من الأهلي يوضح لـ في الجول سبب تواجد وسام أبو علي في مران الأهلي",
-    "url": "https://www.filgoal.com/articles/544393/%D9%85%D8%B5%D8%AF%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D9%88%D8%B6%D8%AD-%D9%84%D9%80-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84-%D8%B3%D8%A8%D8%A8-%D8%AA%D9%88%D8%A7%D8%AC%D8%AF-%D9%88%D8%B3%D8%A7%D9%85-%D8%A3%D8%A8%D9%88-%D8%B9%D9%84%D9%8A-%D9%81%D9%8A-%D9%85%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A",
-    "source": "FilGoal"
-   },
-   {
-    "title": "وسام أبو علي يظهر في مدينة نصر ويحضر مران الأهلي",
-    "url": "https://www.youm7.com/story/2026/12/18/%D9%88%D8%B3%D8%A7%D9%85-%D8%A3%D8%A8%D9%88-%D8%B9%D9%84%D9%8A-%D9%8A%D8%B8%D9%87%D8%B1-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%86%D8%B5%D8%B1-%D9%88%D9%8A%D8%AD%D8%B6%D8%B1-%D9%85%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A/7660160",
+    "title": "جامعة كفر الشيخ: فتح باب التقدم لمنح جامعة كيان للترم الثانى الجامعي 26-2027",
+    "url": "https://www.youm7.com/story/2026/12/18/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D9%84%D9%85%D9%86%D8%AD-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%83%D9%8A%D8%A7%D9%86-%D9%84%D9%84%D8%AA%D8%B1%D9%85/7660305",
     "source": "اليوم السابع"
    },
    {
-    "title": "ظهور مفاجيء لوسام أبو علي في تدريبات الأهلي بمدينة نصر",
-    "url": "https://gate.ahram.org.eg/News/6035536.aspx",
-    "source": "بوابة الأهرام"
+    "title": "جامعة كيان تعلن تقديم 700 منحة دراسية للفصل الدراسي الثاني بكليات الطب والهندسة والحاسبات",
+    "url": "https://www.cairo24.com/2550137",
+    "source": "القاهرة 24"
+   },
+   {
+    "title": "إعلان هام لطلاب جامعة طنطا: منح دراسية للالتحاق بجامعة كيان اعتبارًا من الفصل الدراسي الثاني للعام الجامعي ٢٠٢٦/ ٢٠٢٧",
+    "url": "https://tanta.edu.eg/News_Details.aspx?New_id=107819",
+    "source": "جامعة طنطا"
    }
   ],
   "status": "needs_draft",
-  "brief": "مصدر من الأهلي يوضح لـ في الجول سبب تواجد وسام أبو علي في مران الأهلي"
+  "brief": "جامعة كفر الشيخ: فتح باب التقدم لمنح جامعة كيان للترم الثانى الجامعي 26-2027"
  },
  {
-  "title": "الإمارات العربية المتحدة",
+  "title": "frosinone vs lazio",
   "traffic": "200+",
-  "score": 372.0,
-  "published": "2026-12-18T06:10:00-08:00",
+  "score": 369.1,
+  "published": "2026-12-18T10:00:00-08:00",
   "news": [
    {
-    "title": "2.9 مليون دولار صافي مبيعات الأجانب في أسهم الإمارات خلال أسبوع",
-    "url": "https://www.mubasher.info/news/21593661/2-9-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%B5%D8%A7%D9%81%D9%8A-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AC%D8%A7%D9%86%D8%A8-%D9%81%D9%8A-%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9",
-    "source": "مباشر"
+    "title": "Friday's Serie A predictions including Frosinone vs. Lazio",
+    "url": "https://www.sportsmole.co.uk/football/lazio/serie-a-predictions/feature/will-lazio-slip-up-at-frosinone-fridays-serie-a-predictions_611416.html",
+    "source": "Sports Mole"
    },
    {
-    "title": "10 ملايين دولار صافي مبيعات الأجانب في أسهم الإمارات.. الخميس",
-    "url": "https://www.mubasher.info/news/21593560/10-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%B5%D8%A7%D9%81%D9%8A-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AC%D8%A7%D9%86%D8%A8-%D9%81%D9%8A-%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3",
-    "source": "مباشر"
+    "title": "Licensable picture: Frosinone Calcio v SS Lazio - Serie A Enilive",
+    "url": "https://www.reutersconnect.com/item/frosinone-calcio-v-ss-lazio-serie-a-enilive/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFVMV0E5OQ",
+    "source": "Reuters Connect"
    },
    {
-    "title": "44.8 مليون دولار صافي مشتريات الأجانب في أسهم الإمارات.. الإثنين",
-    "url": "https://www.mubasher.info/news/21592934/44-8-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%B5%D8%A7%D9%81%D9%8A-%D9%85%D8%B4%D8%AA%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AC%D8%A7%D9%86%D8%A8-%D9%81%D9%8A-%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86",
-    "source": "مباشر"
+    "title": "Frosinone test like a dental appointment: Gattuso",
+    "url": "https://www.beinsports.com/en-nz/football/serie-a/articles/frosinone-test-like-a-dental-appointment-gattuso-2026-12-17",
+    "source": "beIN SPORTS"
    }
   ],
   "status": "needs_draft",
-  "brief": "2.9 مليون دولار صافي مبيعات الأجانب في أسهم الإمارات خلال أسبوع"
+  "brief": "Friday's Serie A predictions including Frosinone vs. Lazio"
  },
  {
-  "title": "حرارة",
+  "title": "ايمن منصور",
   "traffic": "100+",
-  "score": 190.8,
-  "published": "2026-12-18T06:30:00-08:00",
+  "score": 177.9,
+  "published": "2026-12-18T09:30:00-08:00",
   "news": [
    {
-    "title": "بريطانيا: 2026 سيكون العام الأكثر حرارة على الإطلاق",
-    "url": "https://gate.ahram.org.eg/News/6034850.aspx",
-    "source": "بوابة الأهرام"
+    "title": "بعد جراحة العمود الفقري.. أيمن منصور يكشف تطورات حالته الصحية",
+    "url": "https://www.almasryalyoum.com/news/details/4441172",
+    "source": "المصري اليوم"
    },
    {
-    "title": "اتخاذ إجراءات مبكرة للاستجابة لخطر الجفاف الناجم عن ظاهرة النينيو في المرتفعات الوسطى.",
-    "url": "https://www.vietnam.vn/ar/hanh-dong-som-ung-pho-nguy-co-han-han-do-el-nino-tai-tay-nguyen",
-    "source": "Vietnam.vn"
+    "title": "شوبير يعتذر لـ أيمن منصور ويدعو لدعمه في أزمته الصحية",
+    "url": "https://www.elbalad.news/7220633",
+    "source": "صدى البلد"
    },
    {
-    "title": "عام 2026.. الأكثر حَراً في تاريخ المملكة المتحدة",
-    "url": "https://www.emaratalyoum.com/life/four-sides/HHZPYFE7LNLTNE2AU5XGGIXNWI/",
-    "source": "الإمارات اليوم"
+    "title": "تعليق أيمن منصور على ردود الفعل بشأن حالته الصحية .. ويشكر هؤلاء",
+    "url": "https://www.zamalektoday.com/index.php?go=news&more=190036",
+    "source": "الزمالك اليوم"
    }
   ],
   "status": "needs_draft",
-  "brief": "بريطانيا: 2026 سيكون العام الأكثر حرارة على الإطلاق"
+  "brief": "بعد جراحة العمود الفقري.. أيمن منصور يكشف تطورات حالته الصحية"
  }
 ]

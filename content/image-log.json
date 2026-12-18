@@ -648,5 +648,18 @@
   "credit_line": "صورة: المصري اليوم",
   "reuse_basis": "Publisher archive photograph of the ration cards being reported on, used under the outlet-credit rule with the outlet named in Arabic under the picture and recorded here.",
   "changes": "Cropped to 16:9, upscaled from 596x335 to 1200x675 WebP with a mild unsharp mask, plus a matching JPEG share preview."
+ },
+ {
+  "slug": "kayan-scholarships-dec18",
+  "file": "kayan-scholarships-dec18.webp",
+  "what": "Gate of Tanta University",
+  "source_page": "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B7%D9%86%D8%B7%D8%A7.jpg",
+  "source_file": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B5%D9%88%D8%B1%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B7%D9%86%D8%B7%D8%A7.jpg?width=1400",
+  "owner": "جامعة طنطا (Wikimedia Commons)",
+  "licence": "CC0",
+  "retrieved": "2026-12-18",
+  "credit_line": "تصوير: جامعة طنطا / ويكيميديا كومنز، رخصة CC0",
+  "reuse_basis": "CC0 public-domain dedication: no rights reserved, credited to the uploader for transparency.",
+  "changes": "Cropped to 16:9 and resized from 1280x960 to 1200x675 WebP, plus a matching JPEG share preview."
  }
 ]
