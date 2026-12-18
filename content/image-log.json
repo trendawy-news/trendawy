@@ -635,5 +635,18 @@
   "credit_line": "صورة: فيتو",
   "reuse_basis": "Publisher photograph of the player named in the club statement, used under the outlet-credit rule with the outlet named in Arabic under the picture and recorded here.",
   "changes": "Resized from the 800x450 WebP to a 1200x675 WebP, plus a matching JPEG share preview."
+ },
+ {
+  "slug": "tamween-card-criteria-dec18",
+  "file": "tamween-card-criteria-dec18.webp",
+  "what": "Stack of Egyptian ration cards",
+  "source_page": "https://www.almasryalyoum.com/news/details/4441163",
+  "source_file": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/17/2175975.webp",
+  "owner": "المصري اليوم",
+  "licence": "صورة أرشيفية من الناشر، مستخدمة مع ذكر المصدر تحت الصورة",
+  "retrieved": "2026-12-18",
+  "credit_line": "صورة: المصري اليوم",
+  "reuse_basis": "Publisher archive photograph of the ration cards being reported on, used under the outlet-credit rule with the outlet named in Arabic under the picture and recorded here.",
+  "changes": "Cropped to 16:9, upscaled from 596x335 to 1200x675 WebP with a mild unsharp mask, plus a matching JPEG share preview."
  }
 ]
