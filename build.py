@@ -243,6 +243,7 @@ def build_article(p, posts, now):
         elif b["t"] == "ul": blocks.append("<ul>" + "".join(f"<li>{esc(i)}</li>" for i in b["items"]) + "</ul>")
         elif b["t"] == "quote": blocks.append(f'<blockquote>{esc(b["x"])}</blockquote>')
         elif b["t"] == "note": blocks.append(f'<p class="note">{esc(b["x"])}</p>')
+        elif b["t"] == "link": blocks.append(f'<p class="inline-link"><a href="{esc(b["url"])}" rel="nofollow noopener" target="_blank">{esc(b["x"])}</a></p>')
     sources = "".join(f'<li><a href="{esc(s["url"])}" rel="nofollow noopener" target="_blank">{esc(s["name"])}</a></li>' for s in p.get("sources", []))
     tags = "".join(f'<a class="tag" href="/">{esc(t)}</a>' for t in p.get("tags", []))
     ld = json.dumps({

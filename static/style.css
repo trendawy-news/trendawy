@@ -127,6 +127,8 @@ img{max-width:100%; display:block}
 .article-body ul{padding-inline-start:20px; margin:0 0 18px}
 .article-body li{margin-bottom:8px}
 .article-body .note{background:var(--paper-2); border:1px solid var(--line); border-radius:10px; padding:14px 16px; font-size:15.5px; color:var(--ink-2)}
+.article-body .inline-link{font-size:15.5px}
+.article-body .inline-link a{color:var(--accent,#0f7b52); font-weight:700; text-decoration:underline}
 .article-body blockquote{margin:0 0 18px; padding:14px 18px; background:var(--paper-2); border-inline-start:4px solid var(--ink); font-size:17px}
 .sources{margin:34px 0 0; background:var(--paper-2); border:1px solid var(--line); border-radius:var(--radius); padding:18px 20px}
 .sources h3{margin:0 0 8px; font-size:15px}
