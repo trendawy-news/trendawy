@@ -804,5 +804,18 @@
   "credit_line": "صورة: النهار اللبنانية",
   "reuse_basis": "No free photograph of the subject exists on Wikimedia Commons or elsewhere; the standing editorial rule permits a real publisher photograph of the subject with an Arabic credit line under the picture and an entry in this log.",
   "changes": "Resized and cropped to 1200x675 WebP from a 1416x805 original, plus a matching JPEG share preview."
+ },
+ {
+  "slug": "saqqara-burial-shaft-discovery",
+  "file": "saqqara-burial-shaft-discovery.webp",
+  "what": "The Step Pyramid and Saqqara necropolis",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Saqqara_pyramid_ver_2.jpg",
+  "source_file": "https://commons.wikimedia.org/wiki/Special:FilePath/Saqqara_pyramid_ver_2.jpg?width=1600",
+  "owner": "Charles J. Sharp (Wikimedia Commons)",
+  "licence": "CC BY-SA 3.0",
+  "retrieved": "2026-12-20",
+  "credit_line": "تصوير: Charles J. Sharp / ويكيميديا كومنز، رخصة CC BY-SA 3.0",
+  "reuse_basis": "Free licence (CC BY-SA 3.0) permitting reuse with attribution and share-alike; credited under the picture as the licence requires.",
+  "changes": "Cropped to 16:9 and resized from 3036x2024 to 1200x675 WebP, plus a matching JPEG share preview."
  }
 ]
