@@ -351,9 +351,22 @@ def build_feeds(posts):
         sm += f'<url><loc>{CFG["base"] + u}</loc><lastmod>{lm}</lastmod></url>'
     sm += "</urlset>"
     (OUT / "sitemap.xml").write_text(sm, encoding="utf-8")
-    (OUT / "sitemap-all.xml").write_text(sm, encoding="utf-8")
     (OUT / "3c1617088ed4ca3c50fa570894d5bb20.txt").write_text("3c1617088ed4ca3c50fa570894d5bb20", encoding="utf-8")
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {CFG['base']}/sitemap.xml\nSitemap: {CFG['base']}/sitemap-all.xml\n", encoding="utf-8")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {CFG['base']}/sitemap.xml\n", encoding="utf-8")
+
+
+def build_404(now):
+    body = f'''{head("الصفحة غير موجودة | " + CFG["name"], "الصفحة التي تبحث عنها غير موجودة على ترنداوي.", "/404.html", extra='<meta name="robots" content="noindex">')}
+{header("")}
+<main class="wrap narrow">
+  <h1 class="page-title">الصفحة غير موجودة</h1>
+  <div class="article-body static-body">
+    <p>الرابط الذي فتحته لم يعد موجودًا، أو أنه لم يكن صحيحًا من الأصل. يمكن أن يكون الخبر قد نُقل إلى رابط آخر، أو أن هناك خطأ في الكتابة.</p>
+    <p>من هنا تقدر تكمل: <a href="/">الرئيسية</a> فيها آخر الأخبار، أو تختار القسم من الأقسام في أعلى الصفحة.</p>
+  </div>
+</main>
+{footer()}'''
+    (OUT / "404.html").write_text(body, encoding="utf-8")
 
 
 def build_og_images(posts):
@@ -405,6 +418,7 @@ def main():
     for k in CATS: build_category(k, posts, now)
     build_pages(now)
     build_feeds(posts)
+    build_404(now)
     clean_urls()
     print(f"built {len(posts)} posts, {len(list(OUT.rglob('*.html')))} html files -> {OUT}")
 
