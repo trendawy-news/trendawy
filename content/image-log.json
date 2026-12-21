@@ -908,5 +908,18 @@
     "credit_line": "تصوير: Alaa Helaly / ويكيميديا كومنز، رخصة CC BY-SA 4.0",
     "reuse_basis": "Free licence (CC BY-SA 4.0) permitting reuse with attribution and share-alike; credited under the picture as the licence requires.",
     "changes": "Cropped to 16:9 and resized from 1600x1082 to 1200x675 WebP, plus a matching JPEG share preview. Nothing added or removed."
+  },
+  {
+    "slug": "mounir-funeral-dec21",
+    "file": "mounir-funeral-dec21.webp",
+    "what": "Funeral procession for Mohamed Mounir, with mourners carrying large portraits of him along the road",
+    "source_page": "https://www.vetogate.com/5796032",
+    "source_file": "https://cdn.vetogate.com/UploadCache/libfiles/605/5/1200x675o/630.webp",
+    "owner": "Veto (vetogate.com)",
+    "licence": "Publisher photograph, used with credit",
+    "retrieved": "2026-12-21",
+    "credit_line": "تصوير: موقع فيتو",
+    "reuse_basis": "No free photograph of the funeral exists yet. Real publisher photograph of the event, credited in Arabic under the picture as the standing rule allows; the outlet's own watermark was left in place and not cropped.",
+    "changes": "Resized to 1200x675 WebP from the publisher's 1200x675 original, plus a matching JPEG share preview. Nothing added, nothing removed, watermark retained."
   }
 ]
