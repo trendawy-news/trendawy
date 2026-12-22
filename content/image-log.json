@@ -986,5 +986,18 @@
   "credit_line": "تصوير: Bryan Berlin / ويكيميديا كومنز، رخصة CC BY-SA 4.0",
   "reuse_basis": "Free licence (CC BY-SA 4.0, own work), the actual subject of the article; chosen over every press picture of him, several of which are agency frames.",
   "changes": "Cropped from the 3333x5000 original to a 1200x675 landscape band and converted to WebP. Nothing added or removed, no watermark present."
+ },
+ {
+  "slug": "saqqara-tremor-construction-dec22",
+  "file": "saqqara-tremor-dec22.webp",
+  "what": "Wide view of the Saqqara archaeological complex in Giza, showing the excavated ground between stone ruins",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Saqqara_archaeological_complex,_Ancient_Egypt.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/5/52/Saqqara_archaeological_complex%2C_Ancient_Egypt.jpg",
+  "owner": "Vyacheslav Argenberg",
+  "licence": "CC BY 4.0",
+  "retrieved": "2026-12-22",
+  "credit_line": "تصوير: Vyacheslav Argenberg / ويكيميديا كومنز، رخصة CC BY 4.0",
+  "reuse_basis": "Free licence (CC BY 4.0, own work). A different Saqqara frame from the one used in the morning cache story, so the two pieces of the day do not repeat the same picture.",
+  "changes": "Cropped from the 3072x2048 original to a 1200x675 landscape band and converted to WebP. Nothing added or removed, no watermark present."
  }
 ]
