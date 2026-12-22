@@ -999,5 +999,18 @@
   "credit_line": "تصوير: Vyacheslav Argenberg / ويكيميديا كومنز، رخصة CC BY 4.0",
   "reuse_basis": "Free licence (CC BY 4.0, own work). A different Saqqara frame from the one used in the morning cache story, so the two pieces of the day do not repeat the same picture.",
   "changes": "Cropped from the 3072x2048 original to a 1200x675 landscape band and converted to WebP. Nothing added or removed, no watermark present."
+ },
+ {
+  "slug": "cairo-airport-departure-fee-30-dollars-jan2027",
+  "file": "cairo-airport-fee-dec22.webp",
+  "what": "Facade of Terminal 3 at Cairo International Airport with travellers, luggage carts and cars outside",
+  "source_page": "https://commons.wikimedia.org/wiki/File:CairoIntlAirportTerminal3.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/b/bd/CairoIntlAirportTerminal3.jpg",
+  "owner": "Roland Unger",
+  "licence": "CC BY-SA 3.0",
+  "retrieved": "2026-12-22",
+  "credit_line": "تصوير: Roland Unger / ويكيميديا كومنز، رخصة CC BY-SA 3.0",
+  "reuse_basis": "Free licence (CC BY-SA 3.0, own work); a real photograph of the airport the story is about.",
+  "changes": "Cropped from the 1800x1200 original to a 1200x675 landscape band and converted to WebP. Nothing added or removed, no watermark present."
  }
 ]
