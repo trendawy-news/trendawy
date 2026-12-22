@@ -947,5 +947,18 @@
     "credit_line": "تصوير: Berthold Werner / ويكيميديا كومنز، رخصة CC BY 3.0",
     "reuse_basis": "Free licence (CC BY 3.0) permitting reuse with attribution; credited under the picture as the licence requires.",
     "changes": "Cropped to 16:9 and resized from 1920x1280 to 1200x675 WebP, plus a matching JPEG share preview. Nothing added or removed."
+  },
+  {
+    "slug": "dollar-falls-40-piastres-dec22",
+    "file": "dollar-dec15.webp",
+    "what": "Photograph of the Banque Misr building in Cairo",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Banque_Misr_building_Cairo.jpg",
+    "source_file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Banque_Misr_building_Cairo.jpg/960px-Banque_Misr_building_Cairo.jpg",
+    "owner": "Boubloub",
+    "licence": "CC BY-SA 4.0",
+    "retrieved": "2026-12-15",
+    "credit_line": "تصوير: Boubloub / ويكيميديا كومنز (CC BY-SA 4.0)",
+    "reuse_basis": "CC BY-SA 4.0, same clean Commons photograph of Banque Misr already used on the 15 December FX post; reused rather than any watermarked press picture.",
+    "changes": "Reused the existing 1200x675 WebP crop. Nothing added or removed."
   }
 ]
