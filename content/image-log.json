@@ -934,5 +934,18 @@
     "credit_line": "تصوير: Euku / ويكيميديا كومنز، رخصة CC BY-SA 3.0",
     "reuse_basis": "Free licence (CC BY-SA 3.0) permitting reuse with attribution and share-alike; same clean Commons portrait already used on the death report, reused here rather than any watermarked press picture.",
     "changes": "Reused the existing 1200x675 WebP cropped from 1920x2224. Nothing added or removed."
+  },
+  {
+    "slug": "saqqara-khaemweset-cache-dec22",
+    "file": "saqqara-khaemweset-cache-dec22.webp",
+    "what": "A stone building in the Saqqara archaeological area, Giza",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Saqqara_BW_1.jpg",
+    "source_file": "https://commons.wikimedia.org/wiki/Special:FilePath/Saqqara%20BW%201.jpg?width=1600",
+    "owner": "Berthold Werner (Wikimedia Commons)",
+    "licence": "CC BY 3.0",
+    "retrieved": "2026-12-22",
+    "credit_line": "تصوير: Berthold Werner / ويكيميديا كومنز، رخصة CC BY 3.0",
+    "reuse_basis": "Free licence (CC BY 3.0) permitting reuse with attribution; credited under the picture as the licence requires.",
+    "changes": "Cropped to 16:9 and resized from 1920x1280 to 1200x675 WebP, plus a matching JPEG share preview. Nothing added or removed."
   }
 ]
