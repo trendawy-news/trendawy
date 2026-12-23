@@ -1,202 +1,127 @@
 [
  {
-  "title": "موعد اذان المغرب",
-  "traffic": "20000+",
-  "score": 38070.9,
-  "published": "2026-12-22T06:30:00-08:00",
+  "title": "وزارة البيئة",
+  "traffic": "2000+",
+  "score": 3226.4,
+  "published": "2026-12-22T20:10:00-08:00",
   "news": [
    {
-    "title": "مواقيت الصلاة اليوم الثلاثاء 22 ديسمبر 2026 بمحافظات الجمهورية",
-    "url": "https://www.youm7.com/story/2026/12/22/%D9%85%D9%88%D8%A7%D9%82%D9%8A%D8%AA-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-22-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9/7663016",
-    "source": "اليوم السابع"
+    "title": "وزارة البيئة تحذر المواطنين في بيان رسمي من تراجع جودة الهواء يومي 23 و24 ديسمبر| تفاصيل",
+    "url": "https://gate.ahram.org.eg/News/6038173.aspx",
+    "source": "بوابة الأهرام"
    },
    {
-    "title": "«العصر في الإسكندرية 02.44».. مواقيت الصلوات في محافظات مصر غداً الثلاثاء 22 ديسمبر 2026",
-    "url": "https://www.almasryalyoum.com/news/details/4444701",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "مواقيت الصلاة اليوم الإثنين 21 ديسمبر 2026 في القاهرة والمحافظات",
-    "url": "https://akhbarelyom.com/news/newdetails/4926355/1/%D9%85%D9%88%D8%A7%D9%82%D9%8A%D8%AA-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-21-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-20",
-    "source": "بوابة أخبار اليوم الإلكترونية"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "مواقيت الصلاة اليوم الثلاثاء 22 ديسمبر 2026 بمحافظات الجمهورية"
- },
- {
-  "title": "منطقة آثار سقارة",
-  "traffic": "5000+",
-  "score": 8430.5,
-  "published": "2026-12-22T04:50:00-08:00",
-  "news": [
-   {
-    "title": "اكتشاف أثري يكشف أسرارا جديدة عن ابن رمسيس الثاني",
-    "url": "https://www.skynewsarabia.com/varieties/1912744-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%A3%D8%AB%D8%B1%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D8%A8%D9%86-%D8%B1%D9%85%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A",
-    "source": "سكاي نيوز عربية"
-   },
-   {
-    "title": "مصطفى وزيرى: كشف جنوب سقارة يضم توابيت للأمير خاع إم واست ووالدته",
-    "url": "https://www.youm7.com/story/2026/12/22/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%88%D8%B2%D9%8A%D8%B1%D9%89-%D9%83%D8%B4%D9%81-%D8%AC%D9%86%D9%88%D8%A8-%D8%B3%D9%82%D8%A7%D8%B1%D8%A9-%D9%8A%D8%B6%D9%85-%D8%AA%D9%88%D8%A7%D8%A8%D9%8A%D8%AA-%D9%84%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D8%AE%D8%A7%D8%B9-%D8%A5%D9%85/7665016",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "مصر تعلن كشفا أثريا جديدا في سقارة بالتعاون مع جامعة مصر للعلوم والتكنولوجيا",
-    "url": "https://www.ajnet.me/culture/2026/12/21/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B9%D9%84%D9%86-%D9%83%D8%B4%D9%81%D8%A7-%D8%A3%D8%AB%D8%B1%D9%8A%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D9%81%D9%8A-%D8%B3%D9%82%D8%A7%D8%B1%D8%A9-%D9%8A%D8%B6%D9%85",
-    "source": "الجزيرة نت"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "اكتشاف أثري يكشف أسرارا جديدة عن ابن رمسيس الثاني"
- },
- {
-  "title": "طيران مدني",
-  "traffic": "200+",
-  "score": 390.8,
-  "published": "2026-12-22T06:50:00-08:00",
-  "news": [
-   {
-    "title": "تحصيل رسوم جديدة من كل راكب يغادر مصر.. قرار جديد من «الطيران المدني»",
-    "url": "https://www.almasryalyoum.com/news/details/4445435",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "مصر تفرض رسوما جديدة على مغادري البلاد.. تبدأ بـ30 دولارًا من يناير 2027",
-    "url": "https://al-sharq.com/article/22/12/2026/%D9%85%D8%B5%D8%B1-%D8%AA%D9%81%D8%B1%D8%B6-%D8%B1%D8%B3%D9%88%D9%85%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D9%8A-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A8%D9%8030-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7-%D9%85%D9%86-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-2027",
-    "source": "جريدة الشرق"
-   },
-   {
-    "title": "مع بدء العام الجديد .. مصر تفرض رسوما جديدة على مغادري البلاد",
-    "url": "https://www.khaberni.com/news/878704-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF--%D9%85%D8%B5%D8%B1-%D8%AA%D9%81%D8%B1%D8%B6-%D8%B1%D8%B3%D9%88%D9%85%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D9%8A-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF",
-    "source": "خبرني - ننقل لك أخبار الأردن والعالم بموثوقية وتميّز"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "تحصيل رسوم جديدة من كل راكب يغادر مصر.. قرار جديد من «الطيران المدني»"
- },
- {
-  "title": "المغرب اليوم",
-  "traffic": "200+",
-  "score": 380.7,
-  "published": "2026-12-22T06:30:00-08:00",
-  "news": [
-   {
-    "title": "قضاء إيطاليا يحقق في مقتل مغربية",
-    "url": "https://www.hespress.com/%D9%82%D8%B6%D8%A7%D8%A1-%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D9%8A%D8%AD%D9%82%D9%82-%D9%81%D9%8A-%D9%85%D9%82%D8%AA%D9%84-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-1859207.html",
-    "source": "Hespress"
-   },
-   {
-    "title": "تحقيق قضائي في وفاة غامضة لمغربية داخل شقتها بإيطاليا.. وفرضية القتل تتصدر التحريات",
-    "url": "https://al3omk.com/1221288.html",
-    "source": "العمق المغربي"
-   },
-   {
-    "title": "إيطاليا.. العثور على مغربية جثة هامدة داخل شقتها وفتح تحقيق لكشف ملابسات وفاتها",
-    "url": "https://24saa.com/%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D8%B9%D8%AB%D9%88%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AC%D8%AB%D8%A9-%D9%87%D8%A7%D9%85%D8%AF%D8%A9-%D8%AF%D8%A7/",
-    "source": "24saa.com"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "قضاء إيطاليا يحقق في مقتل مغربية"
- },
- {
-  "title": "مجلس الشيوخ",
-  "traffic": "200+",
-  "score": 380.7,
-  "published": "2026-12-22T06:30:00-08:00",
-  "news": [
-   {
-    "title": "وزير المجالس النيابية يحسم الجدل في \"الشيوخ\": لا مخاطبة مباشرة للبنوك ولا تواصل أجنبي خارج القنوات الرسمية",
-    "url": "https://www.youm7.com/story/2026/12/22/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D9%8A%D8%A9-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D9%84%D8%A7-%D9%85%D8%AE%D8%A7%D8%B7%D8%A8%D8%A9-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9/7664575",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "النائبة يوستينا رامي تطالب بضمانات صارمة للسرية وحماية البيانات في المعلومات الضريبية",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=22122026&id=a796cd7b-5def-4452-8da0-9a190c4d8f43",
+    "title": "البحيرة ترفع الاستعداد وتناشد المواطنين توخي الحذر تزامنا مع تأثر جودة الهواء اليوم وغدا",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=23122026&id=21112c70-ffef-4191-9ccb-c03921e2251c",
     "source": "بوابة الشروق"
    },
    {
-    "title": "ملاحظات بالشيوخ حول ضمانات تطبيق قانون تبادل المعلومات الضريبية ورفض تقرير سنوي للبرلمان",
-    "url": "https://almalnews.com/2155590/%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D8%AD%D9%88%D9%84-%D8%B6%D9%85%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84/",
-    "source": "جريدة المال"
+    "title": "نصائح صحية لتجنب أضرار الأتربة بعد تحذير البيئة",
+    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/23/3098026/%D9%86%D8%B5%D8%A7%D8%A6%D8%AD-%D8%B5%D8%AD%D9%8A%D8%A9-%D9%84%D8%AA%D8%AC%D9%86%D8%A8-%D8%A3%D8%B6%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%AA%D8%B1%D8%A8%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D8%A9",
+    "source": "Masrawy"
    }
   ],
   "status": "needs_draft",
-  "brief": "وزير المجالس النيابية يحسم الجدل في \"الشيوخ\": لا مخاطبة مباشرة للبنوك ولا تواصل أجنبي خارج القنوات الرسمية"
+  "brief": "وزارة البيئة تحذر المواطنين في بيان رسمي من تراجع جودة الهواء يومي 23 و24 ديسمبر| تفاصيل"
  },
  {
-  "title": "هالة زايد",
-  "traffic": "200+",
-  "score": 366.5,
-  "published": "2026-12-22T06:00:00-08:00",
+  "title": "محافظ اسوان",
+  "traffic": "500+",
+  "score": 964.8,
+  "published": "2026-12-22T22:40:00-08:00",
   "news": [
    {
-    "title": "نقل هالة زايد إلى العناية المركزة.. وحالتها حرجة",
-    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/22/%D8%AD%D8%A7%D9%84%D8%A9-%D9%87%D8%A7%D9%84%D8%A9-%D8%B2%D8%A7%D9%8A%D8%AF-%D8%AD%D8%B1%D8%AC%D8%A9-%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9",
+    "title": "محمد صلاح يودع محمد منير بصورة وقلب مفطور",
+    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/22/%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D9%8A%D9%86%D8%B9%D9%8A-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D8%A8%D8%B5%D9%88%D8%B1%D8%A9-%D9%85%D8%A4%D8%AB%D8%B1%D8%A9-%D9%82%D9%84%D8%A8-%D9%85%D9%83%D8%B3%D9%88%D8%B1-%D9%8A%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AD%D8%B2%D9%86%D9%87-%D8%B9%D9%84%D9%89-%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D9%8A%D9%86%D8%BA",
     "source": "العربية"
    },
    {
-    "title": "عملية جراحية حرجة.. تفاصيل الحالة الصحية للدكتورة هالة زايد",
-    "url": "https://www.elbalad.news/7227756",
-    "source": "صدى البلد"
+    "title": "عبد الفتاح الجرينى: فقدان محمد منير صعب علينا وربنا يصبرنا على فراقه",
+    "url": "https://www.youm7.com/story/2026/12/23/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D9%86%D9%89-%D9%81%D9%82%D8%AF%D8%A7%D9%86-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D8%B5%D8%B9%D8%A8-%D8%B9%D9%84%D9%8A%D9%86%D8%A7-%D9%88%D8%B1%D8%A8%D9%86%D8%A7-%D9%8A%D8%B5%D8%A8%D8%B1%D9%86%D8%A7/7664911",
+    "source": "اليوم السابع"
    },
    {
-    "title": "«دخلت العناية المركزة».. تفاصيل تطورات الحالة الصحية لهالة زايد وزيرة الصحة السابقة",
-    "url": "https://www.almasryalyoum.com/news/details/4445488",
+    "title": "(الكينج) والجنازة الشعبية",
+    "url": "https://www.almasryalyoum.com/news/details/4445872",
     "source": "المصري اليوم"
    }
   ],
   "status": "needs_draft",
-  "brief": "نقل هالة زايد إلى العناية المركزة.. وحالتها حرجة"
+  "brief": "محمد صلاح يودع محمد منير بصورة وقلب مفطور"
  },
  {
-  "title": "اذان",
-  "traffic": "100+",
-  "score": 195.4,
-  "published": "2026-12-22T06:50:00-08:00",
+  "title": "كلينت إيستوود",
+  "traffic": "500+",
+  "score": 894.6,
+  "published": "2026-12-22T21:40:00-08:00",
   "news": [
    {
-    "title": "للصائمين، موعد أذان المغرب اليوم الثلاثاء \"﻿13 رجب\" في القاهرة والمحافظات",
-    "url": "https://www.vetogate.com/5789489",
-    "source": "فيتو"
+    "title": "وفاة عملاق هوليوود كلينت إيستوود عن 96 عاماً",
+    "url": "https://aawsat.com/%D9%8A%D9%88%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D9%82/5355850-%D9%88%D9%81%D8%A7%D8%A9-%D8%B9%D9%85%D9%84%D8%A7%D9%82-%D9%87%D9%88%D9%84%D9%8A%D9%88%D9%88%D8%AF-%D9%83%D9%84%D9%8A%D9%86%D8%AA-%D8%A5%D9%8A%D8%B3%D8%AA%D9%88%D9%88%D8%AF-%D8%B9%D9%86-96-%D8%B9%D8%A7%D9%85%D8%A7%D9%8B",
+    "source": "الشرق الأوسط"
    },
    {
-    "title": "موعد أذان المغرب اليوم الأحد \"﻿11 رجب 1448 هـ\" في القاهرة والمحافظات",
-    "url": "https://www.vetogate.com/5787414",
-    "source": "فيتو"
+    "title": "هوليوود تطوي صفحة أحد عمالقتها.. رحيل كلينت إيستوود",
+    "url": "https://www.okaz.com.sa/culture/na/2282180",
+    "source": "عكاظ"
    },
    {
-    "title": "موعد أذان المغرب اليوم الجمعة في القاهرة والمحافظات",
-    "url": "https://www.vetogate.com/5785997",
-    "source": "فيتو"
+    "title": "وفاة أسطورة هوليوود كلينت إيستوود عن عمر ناهز 96 عامًا",
+    "url": "https://www.youm7.com/story/2026/12/23/%D9%88%D9%81%D8%A7%D8%A9-%D8%A3%D8%B3%D8%B7%D9%88%D8%B1%D8%A9-%D9%87%D9%88%D9%84%D9%8A%D9%88%D9%88%D8%AF-%D9%83%D9%84%D9%8A%D9%86%D8%AA-%D8%A5%D9%8A%D8%B3%D8%AA%D9%88%D9%88%D8%AF-%D8%B9%D9%86-%D8%B9%D9%85%D8%B1-%D9%86%D8%A7%D9%87%D8%B2-96-%D8%B9%D8%A7%D9%85%D9%8B%D8%A7/7665482",
+    "source": "اليوم السابع"
    }
   ],
   "status": "needs_draft",
-  "brief": "للصائمين، موعد أذان المغرب اليوم الثلاثاء \"﻿13 رجب\" في القاهرة والمحافظات"
+  "brief": "وفاة عملاق هوليوود كلينت إيستوود عن 96 عاماً"
  },
  {
-  "title": "موعد المغرب",
-  "traffic": "100+",
-  "score": 190.4,
-  "published": "2026-12-22T06:30:00-08:00",
+  "title": "موعد اذان الفجر اليوم",
+  "traffic": "200+",
+  "score": 302.8,
+  "published": "2026-12-22T19:10:00-08:00",
   "news": [
    {
-    "title": "دوري أبطال إفريقيا - كاف يحدد موعد مباراتي بيراميدز ضد الهلال والمغرب الفاسي",
-    "url": "https://www.filgoal.com/articles/544622",
-    "source": "FilGoal"
-   },
-   {
-    "title": "كاف يحدد موعد مباراة المغرب الفاسي وبيراميدز فى مكناس",
-    "url": "https://www.youm7.com/story/2026/12/21/%D9%83%D8%A7%D9%81-%D9%8A%D8%AD%D8%AF%D8%AF-%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D9%88%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%89-%D9%85%D9%83%D9%86%D8%A7%D8%B3/7663716",
+    "title": "موعد صيام الأيام البيض في رجب 1448.. دار الإفتاء توضح فضلها والأيام المستحبة",
+    "url": "https://www.youm7.com/story/2026/12/21/%D9%85%D9%88%D8%B9%D8%AF-%D8%B5%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6-%D9%81%D9%8A-%D8%B1%D8%AC%D8%A8-1448-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A5%D9%81%D8%AA%D8%A7%D8%A1-%D8%AA%D9%88%D8%B6%D8%AD/7664031",
     "source": "اليوم السابع"
    },
    {
-    "title": "الكاف يحدد موعد مباراة بيراميدز والمغرب الفاسي بدوري أبطال إفريقيا",
-    "url": "https://gate.ahram.org.eg/News/6037246.aspx",
-    "source": "بوابة الأهرام"
+    "title": "ثواب صيام الأيام البيض.. هل يعادل صيام الدهر كله؟.. دار الإفتاء تجيب",
+    "url": "https://akhbarelyom.com/news/newdetails/4926624/1/%D8%AB%D9%88%D8%A7%D8%A8-%D8%B5%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6-%D9%87%D9%84-%D9%8A%D8%B9%D8%A7%D8%AF%D9%84-%D8%B5%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%AF",
+    "source": "بوابة أخبار اليوم الإلكترونية"
+   },
+   {
+    "title": "دار الإفتاء توضح حكم من أفطر ناسيا في صيام التطوع.. هل يجب عليه القضاء؟",
+    "url": "https://www.elwatannews.com/news/details/8421535",
+    "source": "الوطن"
    }
   ],
   "status": "needs_draft",
-  "brief": "دوري أبطال إفريقيا - كاف يحدد موعد مباراتي بيراميدز ضد الهلال والمغرب الفاسي"
+  "brief": "موعد صيام الأيام البيض في رجب 1448.. دار الإفتاء توضح فضلها والأيام المستحبة"
+ },
+ {
+  "title": "poverty",
+  "traffic": "100+",
+  "score": 156.2,
+  "published": "2026-12-22T19:40:00-08:00",
+  "news": [
+   {
+    "title": "Egypt's poverty rate rises to 36.6% in first full survey results since 2020",
+    "url": "https://www.reuters.com/world/africa/egypts-poverty-rate-rises-366-first-full-survey-results-since-2020-2026-12-22/",
+    "source": "Reuters"
+   },
+   {
+    "title": "Egypt’s monetary poverty rate rises to 36.6%: CAPMAS - Economy - Business",
+    "url": "https://english.ahram.org.eg/News/586492.aspx",
+    "source": "Ahram Online"
+   },
+   {
+    "title": "Egypt’s poverty rate rises to 36.6% as inflation erodes household incomes",
+    "url": "https://businessday.ng/africa/article/egypts-poverty-rate-rises-to-36-6-as-inflation-erodes-household-incomes/",
+    "source": "Business News Nigeria"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Egypt's poverty rate rises to 36.6% in first full survey results since 2020"
  }
 ]
