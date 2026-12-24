@@ -6,8 +6,8 @@
  "kicker": "الدوري المصري",
  "category": "sport",
  "author": "فريق ترنداوي",
- "hero": "/img/ahly-ceramica-dec24.webp",
- "image": "/img/ahly-ceramica-dec24.webp",
+ "hero": false,
+ "image": "/static/img/ahly-ceramica-dec24.webp",
  "image_alt": "لاعبو الأهلي في التشكيل الأساسي قبل مواجهة سيراميكا كليوباترا في الجولة الثانية عشرة من الدوري المصري",
  "image_credit": "صورة: الموقع الرسمي للنادي الأهلي",
  "tags": [
