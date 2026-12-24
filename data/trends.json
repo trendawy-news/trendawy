@@ -1,131 +1,58 @@
 [
  {
-  "title": "أفغانستان",
-  "traffic": "5000+",
-  "score": 7577.2,
-  "published": "2026-12-23T21:10:00-08:00",
+  "title": "مجتبى خامنئي",
+  "traffic": "500+",
+  "score": 939.1,
+  "published": "2026-12-24T02:20:00-08:00",
   "news": [
    {
-    "title": "أكثر من عشرة قتلى بضربات باكستانية في شرق أفغانستان",
-    "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261223-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%B9%D8%B4%D8%B1%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%A8%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B4%D8%B1%D9%82-%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
-    "source": "مونت كارلو الدولية"
+    "title": "قائد الثورة: راية إيران الإسلامية تُعدّ اليوم لواءً للإسلام",
+    "url": "https://www.tasnimnews.ir/ar/news/2026/12/23/3779521/%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%B1%D8%A7%DB%8C%D8%A9-%D8%A5%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%DB%8C%D8%A9-%D8%AA%D9%8F%D8%B9%D8%AF%D9%91-%D8%A7%D9%84%DB%8C%D9%88%D9%85-%D9%84%D9%88%D8%A7%D8%A1%D9%8B-%D9%84%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85",
+    "source": "Tasnim"
    },
    {
-    "title": "الدفاع الأفغانية: نفذنا غارات جوية استهدفت مخابرات باكستان وأهدافا بإقليم خيبر بختون",
-    "url": "https://www.youm7.com/story/2026/12/23/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D9%8A%D8%A9-%D9%86%D9%81%D8%B0%D9%86%D8%A7-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%88%D8%A3%D9%87%D8%AF%D8%A7%D9%81%D8%A7-%D8%A8%D8%A5%D9%82%D9%84%D9%8A%D9%85/7666678",
-    "source": "اليوم السابع"
+    "title": "رئیس السلطة القضائیة: رسالة قائد الثورة الإسلامیة المستنیرة ضاعفت بهجة الشعب الإیرانی",
+    "url": "https://nournews.ir/ar/news/377176/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%86%D9%8A%D8%B1%D8%A9-%D8%B6%D8%A7%D8%B9%D9%81%D8%AA-%D8%A8%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A",
+    "source": "نورنیوز"
    },
    {
-    "title": "حكومة طالبان الأفغانية: مقتل 12 شخصا في غارة جوية باكستانية",
-    "url": "https://www.skynewsarabia.com/world/1913038-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%82%D8%AA%D9%84-12-%D8%B4%D8%AE%D8%B5%D8%A7-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%AC%D9%88%D9%8A%D8%A9-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D9%8A%D8%A9",
-    "source": "سكاي نيوز عربية"
+    "title": "قائد الثورة الإسلامية: الاقتداء بالإمام علي سبيل لإحباط مؤامرات أعداء إيران",
+    "url": "https://ana.ir/ar/news/10255/%D9%82%D8%A7%D9%8A%D8%AF-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%AF%D8%A7%D8%A1-%D8%A8%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%85-%D8%B9%D9%84%D9%8A-%D8%B3%D8%A8%D9%8A%D9%84-%D9%84%D8%A7%D8%AD%D8%A8%D8%A7%D8%B7-%D9%85%D9%88%D8%A7%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AF%D8%A7%D8%A1-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86",
+    "source": "خبرگزاری آنا"
    }
   ],
   "status": "needs_draft",
-  "brief": "أكثر من عشرة قتلى بضربات باكستانية في شرق أفغانستان"
+  "brief": "قائد الثورة: راية إيران الإسلامية تُعدّ اليوم لواءً للإسلام"
  },
  {
-  "title": "إثيوبيا",
-  "traffic": "5000+",
-  "score": 7207.2,
-  "published": "2026-12-23T20:20:00-08:00",
+  "title": "مرتفع جوي",
+  "traffic": "200+",
+  "score": 395.8,
+  "published": "2026-12-24T03:00:00-08:00",
   "news": [
    {
-    "title": "الجيش السودانى يغلق 265 كيلومترا من الحدود مع إثيوبيا ويعزز انتشاره شرق البلاد",
-    "url": "https://www.youm7.com/story/2026/12/23/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%89-%D9%8A%D8%BA%D9%84%D9%82-265-%D9%83%D9%8A%D9%84%D9%88%D9%85%D8%AA%D8%B1%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D9%85%D8%B9-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D9%88%D9%8A%D8%B9%D8%B2%D8%B2/7666261",
+    "title": "الإسماعيلية تسجل 30 درجة اليوم الخميس وتحذيرات من انخفاض الرؤية الأفقية",
+    "url": "https://www.youm7.com/story/2026/12/24/%D8%A7%D9%84%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-30-%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9/7666949",
     "source": "اليوم السابع"
    },
    {
-    "title": "الجيش السوداني: استهداف أراضينا من داخل إثيوبيا اعتداء على السيادة",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=24122026&id=db597b49-43c9-418a-a987-46d22cbaa052",
-    "source": "بوابة الشروق"
-   },
-   {
-    "title": "مسيرات أثيوبية تقصف مواقع عسكرية ومدنية سودانية وبيان عاجل من القوات المسلحة",
-    "url": "https://www.elbalad.news/7229972",
-    "source": "صدى البلد"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "الجيش السودانى يغلق 265 كيلومترا من الحدود مع إثيوبيا ويعزز انتشاره شرق البلاد"
- },
- {
-  "title": "المصري اليوم",
-  "traffic": "2000+",
-  "score": 3160.7,
-  "published": "2026-12-23T21:50:00-08:00",
-  "news": [
-   {
-    "title": "بعد 4 سنوات من الإنكار.. عيّنات قدمتها طالبان تؤكد وفاة أميركي متهم بكشف مقر الظواهري",
-    "url": "https://www.alarabiya.net/arab-and-world/2026/12/24/%D8%A8%D8%B9%D8%AF-4-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D9%83%D8%A7%D8%B1-%D8%B9%D9%8A-%D9%86%D8%A7%D8%AA-%D9%82%D8%AF%D9%85%D8%AA%D9%87%D8%A7-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D9%86-%D8%AA%D8%A4%D9%83%D8%AF-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%85%D8%AA%D9%87%D9%85-%D8%A8%D9%83%D8%B4%D9%81-%D9%85%D9%82%D8%B1-%D8%A7%D9%84%D8%B8%D9%88%D8%A7%D9%87%D8%B1%D9%8A",
-    "source": "العربية"
-   },
-   {
-    "title": "أمريكا تعلن وفاة محمود حبيبي",
-    "url": "https://www.almasryalyoum.com/news/details/4446967",
+    "title": "الأرصاد تكشف موعد انتهاء الأتربة العالقة وملوثات الهواء.. ماذا يحدث في طقس مصر؟",
+    "url": "https://www.almasryalyoum.com/news/details/4446930",
     "source": "المصري اليوم"
    },
    {
-    "title": "الولايات المتحدة تؤكد وفاة مواطن أمريكي من أصل أفغاني كان مفقودا منذ 2022",
-    "url": "https://www.albawabhnews.com/5452641",
-    "source": "البوابة نيوز"
-   }
-  ]
- },
- {
-  "title": "معتمد جمال",
-  "traffic": "2000+",
-  "score": 2855.0,
-  "published": "2026-12-23T20:10:00-08:00",
-  "news": [
-   {
-    "title": "5 مطالب للزمالك من اتحاد الكرة.. تعرف عليها",
-    "url": "https://www.youm7.com/story/2026/12/24/5-%D9%85%D8%B7%D8%A7%D9%84%D8%A8-%D9%84%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%85%D9%86-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%8A%D9%87%D8%A7/7666798",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "شوبير ينتقد بيانات الزمالك: الأهلى أفرط فى البيانات ولم يحصد البطولات",
-    "url": "https://www.youm7.com/story/2026/12/24/%D8%B4%D9%88%D8%A8%D9%8A%D8%B1-%D9%8A%D9%86%D8%AA%D9%82%D8%AF-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%89-%D8%A3%D9%81%D8%B1%D8%B7-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D9%84%D9%85-%D9%8A%D8%AD%D8%B5%D8%AF/7666822",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "عبد الناصر محمد: معتمد جمال لم يطلب من اللاعبين الانسحاب.. وكيف سننسحب ونحن متقدمون؟",
-    "url": "https://www.filgoal.com/articles/544787",
-    "source": "FilGoal"
+    "title": "الأرصاد: استمرار انخفاض مستوى الرؤية الأفقية على مناطق من شمال البلاد وحتى القاهرة الكبرى",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=24122026&id=83c6a68d-fa85-40b6-a5c4-e081ca20ef94",
+    "source": "بوابة الشروق"
    }
   ],
   "status": "needs_draft",
-  "brief": "5 مطالب للزمالك من اتحاد الكرة.. تعرف عليها"
- },
- {
-  "title": "ناقلة نفط",
-  "traffic": "500+",
-  "score": 713.7,
-  "published": "2026-12-23T20:10:00-08:00",
-  "news": [
-   {
-    "title": "إيران مباشر.. آيزنكوت وترمب يحددان الخطوط الحمراء لطهران وإصابة 3 ناقلات نفط بألغام بحرية",
-    "url": "https://www.ajnet.me/news/liveblog/2026/12/23/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D9%87%D9%85-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0",
-    "source": "الجزيرة نت"
-   },
-   {
-    "title": "مقذوف مجهول يستهدف ناقلة نفط قبالة سواحل عمان",
-    "url": "https://www.skynewsarabia.com/middle-east/1913343-%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%AC%D9%87%D9%88%D9%84-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D8%B9%D9%85%D8%A7%D9%86",
-    "source": "سكاي نيوز عربية"
-   },
-   {
-    "title": "رواية إيران حول الألغام بهرمز تتكشف.. تقارير دولية تثبت تناقضاتها",
-    "url": "https://www.alarabiya.net/iran/2026/12/23/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D9%84%D8%BA%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D9%8A-%D8%B1%D8%A7%D8%AA-%D8%AA%D9%86%D8%A7%D9%82%D8%B6%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D8%B7%D9%87%D8%B1%D8%A7%D9%86",
-    "source": "العربية"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "إيران مباشر.. آيزنكوت وترمب يحددان الخطوط الحمراء لطهران وإصابة 3 ناقلات نفط بألغام بحرية"
+  "brief": "الإسماعيلية تسجل 30 درجة اليوم الخميس وتحذيرات من انخفاض الرؤية الأفقية"
  },
  {
   "title": "24 ديسمبر",
   "traffic": "200+",
-  "score": 381.4,
+  "score": 329.5,
   "published": "2026-12-24T00:30:00-08:00",
   "news": [
    {
@@ -134,9 +61,9 @@
     "source": "اليوم السابع"
    },
    {
-    "title": "أسعار الذهب في مصر مع بداية تعاملات الخميس.. وعيار21 يسجل 5625 جنيهاً",
-    "url": "https://www.mubasher.info/news/21594670/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D9%88%D8%B9%D9%8A%D8%A7%D8%B121-%D9%8A%D8%B3%D8%AC%D9%84-5625-%D8%AC%D9%86%D9%8A%D9%87%D8%A7",
-    "source": "مباشر"
+    "title": "الجنيه الذهب يخسر 1700 جنيها.. مفاجأة في أسعار الذهب اليوم بمصر",
+    "url": "https://www.elbalad.news/7230054",
+    "source": "صدى البلد"
    },
    {
     "title": "عيار 21 الآن بعد الارتفاع الجديد.. سعر الذهب اليوم الخميس 24 ديسمبر 2026 بالصاغة محليًا وعالميًا",
@@ -148,14 +75,9 @@
  {
   "title": "بيل بولتي",
   "traffic": "200+",
-  "score": 345.7,
+  "score": 302.5,
   "published": "2026-12-23T23:10:00-08:00",
   "news": [
-   {
-    "title": "\"سأدمرك\".. تفاصيل مواجهة حادة بين مسؤوليْن داخل منتجع ترامب",
-    "url": "https://www.skynewsarabia.com/world/1913275-%D8%B3%D8%A3%D8%AF%D9%85%D8%B1%D9%83-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AD%D8%A7%D8%AF%D8%A9-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D9%86-%D8%AF%D8%A7%D8%AE%D9%84-%D9%85%D9%86%D8%AA%D8%AC%D8%B9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
-    "source": "سكاي نيوز عربية"
-   },
    {
     "title": "مواجهة حادة في مارالاغو.. مدير CIA يهدد مسؤولاً في إدارة ترامب: \"سأدمرك\"",
     "url": "https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/24/%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AD%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D9%85%D8%A7%D8%B1%D8%A7%D9%84%D8%A7%D8%BA%D9%88-%D9%85%D8%AF%D9%8A%D8%B1-cia-%D9%8A%D9%87%D8%AF%D8%AF-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D8%A7-%D9%81%D9%8A-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B3%D8%A7%D8%AF%D9%85%D8%B1%D9%83",
@@ -165,65 +87,145 @@
     "title": "\"سأدمرك\".. مدير \"سي آي إيه\" يهدد مسؤولا أمريكيا في منتجع ترمب",
     "url": "https://www.ajnet.me/news/2026/12/24/%D8%B3%D8%A3%D8%AF%D9%85%D8%B1%D9%83-%D9%85%D8%AF%D9%8A%D8%B1-%D8%B3%D9%8A-%D8%A2%D9%8A-%D8%A5%D9%8A%D9%87-%D9%8A%D9%87%D8%AF%D8%AF-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D8%A7",
     "source": "الجزيرة نت"
+   },
+   {
+    "title": "مشادة حادة بين مدير المخابرات المركزية الأمريكية ومسئول بارز في إدارة ترامب",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=24122026&id=8f96b10d-389c-426d-9678-45d2c3cf1d3a",
+    "source": "بوابة الشروق"
    }
   ],
   "status": "needs_draft",
-  "brief": "\"سأدمرك\".. تفاصيل مواجهة حادة بين مسؤوليْن داخل منتجع ترامب"
+  "brief": "مواجهة حادة في مارالاغو.. مدير CIA يهدد مسؤولاً في إدارة ترامب: \"سأدمرك\""
  },
  {
-  "title": "united arab emirates",
-  "traffic": "200+",
-  "score": 303.1,
-  "published": "2026-12-23T21:10:00-08:00",
+  "title": "حكومة",
+  "traffic": "100+",
+  "score": 195.3,
+  "published": "2026-12-24T02:50:00-08:00",
   "news": [
    {
-    "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
-    "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
-    "source": "The Guardian"
+    "title": "مدبولى: الحكومة وضعت عدة سيناريوهات للتعامل مع المتغيرات العالمية الراهنة",
+    "url": "https://www.youm7.com/story/2026/12/24/%D9%85%D8%AF%D8%A8%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%88%D8%B6%D8%B9%D8%AA-%D8%B9%D8%AF%D8%A9-%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%AA%D8%BA%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D9%87%D9%86%D8%A9/7667147",
+    "source": "اليوم السابع"
    },
    {
-    "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
-    "url": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
-    "source": "WSJ"
+    "title": "مصر تستهدف نموا بـ7 بالمئة وتوسيع دور القطاع الخاص",
+    "url": "https://www.skynewsarabia.com/business/1913393-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%86%D9%85%D9%88%D8%A7-%D8%A87-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-%D9%88%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5",
+    "source": "سكاي نيوز عربية"
    },
    {
-    "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-    "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-    "source": "The New York Times"
+    "title": "«المواطن أولا والقادم أفضل للمصريين».. مدبولي: نستهدف رفع النمو الاقتصادي إلى 7% بحلول 2030",
+    "url": "https://www.almasryalyoum.com/news/details/4447097",
+    "source": "المصري اليوم"
    }
   ],
   "status": "needs_draft",
-  "brief": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial"
+  "brief": "مدبولى: الحكومة وضعت عدة سيناريوهات للتعامل مع المتغيرات العالمية الراهنة"
  },
  {
-  "title": "air quality",
-  "traffic": "200+",
-  "score": 277.4,
-  "published": "2026-12-23T19:40:00-08:00",
+  "title": "مرتضى منصور",
+  "traffic": "100+",
+  "score": 187.8,
+  "published": "2026-12-24T02:20:00-08:00",
   "news": [
    {
-    "title": "Egypt set for 28°C Christmas Eve warmth, but air quality may dip - Society - Egypt",
-    "url": "https://english.ahram.org.eg/News/586547.aspx",
+    "title": "«قال لي بلاش أنا».. النص الكامل لأقوال إلهام شاهين في تحقيقات سب مرتضى منصور",
+    "url": "https://www.almasryalyoum.com/news/details/4447058",
+    "source": "المصري اليوم"
+   },
+   {
+    "title": "وصول دان آدم لمحكمة شمال الجيزة لحضور محاكمة مرتضى منصور",
+    "url": "https://gate.ahram.org.eg/News/6038963.aspx",
+    "source": "بوابة الأهرام"
+   },
+   {
+    "title": "ماذا قال مرتضى منصور أمام النيابة بشأن سب وقذف إلهام شاهين؟ -(نص تحقيقات)",
+    "url": "https://www.masrawy.com/news/news_cases/details/2026/12/24/3098589/%D9%85%D8%A7%D8%B0%D8%A7-%D9%82%D8%A7%D9%84-%D9%85%D8%B1%D8%AA%D8%B6%D9%89-%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B3%D8%A8-%D9%88%D9%82%D8%B0%D9%81-%D8%A5%D9%84%D9%87%D8%A7%D9%85-%D8%B4%D8%A7%D9%87%D9%8A%D9%86-%D9%86%D8%B5-%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7%D8%AA-",
+    "source": "Masrawy"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "«قال لي بلاش أنا».. النص الكامل لأقوال إلهام شاهين في تحقيقات سب مرتضى منصور"
+ },
+ {
+  "title": "catherine pollard",
+  "traffic": "100+",
+  "score": 185.5,
+  "published": "2026-12-24T02:10:00-08:00",
+  "news": [
+   {
+    "title": "Catherine Pollard sworn in as UN interim leader - International - World",
+    "url": "https://english.ahram.org.eg/NewsContentP/2/586612/World/Catherine-Pollard-sworn-in-as-UN-interim-leader.aspx",
     "source": "Ahram Online"
    },
    {
-    "title": "Air Pollution: 6 Tips to Protect Yourself and Your Family",
-    "url": "https://see.news/air-pollution-6-tips-to-protect-yourself-and-your-family",
-    "source": "Sada Elbalad English"
+    "title": "The Fight to Pick a New United Nations Secretary-General",
+    "url": "https://www.newyorker.com/news/global-notes/the-fight-to-pick-a-new-united-nations-secretary-general",
+    "source": "The New Yorker"
    },
    {
-    "title": "Egyptians urged to exercise caution as thermal inversion traps pollutants, reduce air quality",
-    "url": "https://www.egypttoday.com/Article/1/151284/Egyptians-urged-to-exercise-caution-as-thermal-inversion-traps-pollutants",
-    "source": "Egypt Today"
+    "title": "Waa tuma gabadha sida KMG ah u sii hogaamin doonta Qaramada Midoobay?",
+    "url": "https://www.bbc.com/somali/articles/ck9qqv897512o",
+    "source": "BBC"
    }
   ],
   "status": "needs_draft",
-  "brief": "Egypt set for 28°C Christmas Eve warmth, but air quality may dip - Society - Egypt"
+  "brief": "Catherine Pollard sworn in as UN interim leader - International - World"
+ },
+ {
+  "title": "الهيئة القومية للتأمين الاجتماعي مصر",
+  "traffic": "100+",
+  "score": 164.8,
+  "published": "2026-12-24T00:30:00-08:00",
+  "news": [
+   {
+    "title": "تفاصيل رفع الحد الأدنى للمعاش إلى 2080 جنيها اعتبارا من يناير 2027",
+    "url": "https://www.youm7.com/story/2026/12/23/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AD%D8%AF-%D8%A7%D9%84%D8%A3%D8%AF%D9%86%D9%89-%D9%84%D9%84%D9%85%D8%B9%D8%A7%D8%B4-%D8%A5%D9%84%D9%89-2080-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7-%D9%85%D9%86/7665980",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "رئيس التأمينات المصرية يكشف سبب رفع الحد الأدنى للاشتراك",
+    "url": "https://www.mubasher.info/news/21594629/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%A8%D8%A8-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AD%D8%AF-%D8%A7%D9%84%D8%A3%D8%AF%D9%86%D9%89-%D9%84%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83",
+    "source": "مباشر"
+   },
+   {
+    "title": "\"التأمينات\": رفع الحدين الأدنى والأقصى لأجر الاشتراك التأميني بدءًا من أول يناير",
+    "url": "https://gate.ahram.org.eg/Massai/News/6037960.aspx",
+    "source": "بوابة الأهرام"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "تفاصيل رفع الحد الأدنى للمعاش إلى 2080 جنيها اعتبارا من يناير 2027"
+ },
+ {
+  "title": "christmas",
+  "traffic": "100+",
+  "score": 162.9,
+  "published": "2026-12-24T00:20:00-08:00",
+  "news": [
+   {
+    "title": "Thousands without power as major Christmas Eve storm moves into Philadelphia region | Live updates",
+    "url": "https://6abc.com/live-updates/christmas-eve-storm-bring-heavy-rain-gusty-winds-philadelphia-region/20187987/",
+    "source": "6abc Philadelphia"
+   },
+   {
+    "title": "Winter storm disrupts holiday travel across parts of US",
+    "url": "https://www.cnn.com/2026/12/24/weather/video/winter-storm-disrupts-holiday-travel-across-parts-of-us-ldn-digvid",
+    "source": "CNN"
+   },
+   {
+    "title": "Weather blog: Coastal flood warning hits NYC, LI; NJ issues state of emergency",
+    "url": "https://www.nbcnewyork.com/weather/weather-stories/live-updates-christmas-eve-storm-moves-toward-nyc/6587868/",
+    "source": "NBC New York"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Thousands without power as major Christmas Eve storm moves into Philadelphia region | Live updates"
  },
  {
   "title": "شعير",
   "traffic": "100+",
-  "score": 177.0,
+  "score": 154.4,
   "published": "2026-12-23T23:30:00-08:00",
   "news": [
    {
