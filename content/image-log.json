@@ -1154,5 +1154,18 @@
   "retrieved": "2026-12-24",
   "reuse_basis": "Free licence (CC BY-SA 4.0, own work). Cairo University is where the programme was announced, so the photograph records the venue; it does not show the event itself.",
   "changes": "Cropped from the 4032x2268 original to a 1200x675 frame and converted to WebP. Nothing added or removed, no watermark present."
+ },
+ {
+  "slug": "minimum-wage-8500-vs-15000-dec24",
+  "file": "minimum-wage-dec24.webp",
+  "what": "Hands holding Egyptian 100-pound banknotes",
+  "source_page": "https://www.cairomubasher.com/266976",
+  "source_file": "https://www.cairomubasher.com/img/26/12/11/266976_4faecf.jpg",
+  "owner": "Cairo Mubasher (القاهرة مباشر)",
+  "licence": "Publisher photograph, credited in Arabic; no licence statement on the source page",
+  "retrieved": "2026-12-24",
+  "credit_line": "صورة: القاهرة مباشر",
+  "reuse_basis": "Clean publisher photograph with no watermark, logo or URL burned in, used under the standing rule that clean publisher photographs may run with an Arabic credit and an image-log entry. Chosen because the story is about wage amounts in Egyptian pounds.",
+  "changes": "Centre-cropped from the 1920x1080 original to 1200x675 and converted to WebP. Nothing added or removed, no watermark present."
  }
 ]
