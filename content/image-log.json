@@ -1167,5 +1167,18 @@
   "credit_line": "صورة: القاهرة مباشر",
   "reuse_basis": "Clean publisher photograph with no watermark, logo or URL burned in, used under the standing rule that clean publisher photographs may run with an Arabic credit and an image-log entry. Chosen because the story is about wage amounts in Egyptian pounds.",
   "changes": "Centre-cropped from the 1920x1080 original to 1200x675 and converted to WebP. Nothing added or removed, no watermark present."
+ },
+ {
+  "slug": "ahly-ceramica-draw-dec24",
+  "file": "ahly-ceramica-dec24.webp",
+  "what": "Al Ahly's starting eleven lined up on the pitch before the Ceramica Cleopatra match",
+  "source_page": "https://www.alahlyegypt.com/ar/news/article/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%D8%A7-%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-2",
+  "source_file": "https://alahly-images.s3.us-east-2.amazonaws.com/Article/original/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-6b2bedbd1797c.jpg",
+  "owner": "Al Ahly SC official website (الموقع الرسمي للنادي الأهلي)",
+  "licence": "Club photograph, credited in Arabic; no licence statement on the source page",
+  "retrieved": "2026-12-24",
+  "credit_line": "صورة: الموقع الرسمي للنادي الأهلي",
+  "reuse_basis": "Clean official-source photograph with no watermark, logo or URL burned in, used under the standing rule that clean publisher photographs may run with an Arabic credit and an image-log entry. It shows the actual subject, Al Ahly's squad before this fixture.",
+  "changes": "Scaled from the 1080x720 original to 1200 wide and centre-cropped to 1200x675, then converted to WebP. Nothing added or removed, no watermark present."
  }
 ]
