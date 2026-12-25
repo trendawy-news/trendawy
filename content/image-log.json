@@ -1181,5 +1181,31 @@
   "credit_line": "صورة: الموقع الرسمي للنادي الأهلي",
   "reuse_basis": "Clean official-source photograph with no watermark, logo or URL burned in, used under the standing rule that clean publisher photographs may run with an Arabic credit and an image-log entry. It shows the actual subject, Al Ahly's squad before this fixture.",
   "changes": "Scaled from the 1080x720 original to 1200 wide and centre-cropped to 1200x675, then converted to WebP. Nothing added or removed, no watermark present."
+ },
+ {
+  "slug": "fuel-prices-january-denial-dec25",
+  "file": "fuel-prices-january-dec25.webp",
+  "what": "An attendant at an Egyptian fuel station filling a car's tank",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Fueling_workers_in_egypt.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Fueling_workers_in_egypt.jpg",
+  "owner": "Mekkiees",
+  "licence": "CC BY-SA 4.0",
+  "retrieved": "2026-12-25",
+  "credit_line": "تصوير: Mekkiees / ويكيميديا كومنز، رخصة CC BY-SA 4.0",
+  "reuse_basis": "Free licence (CC BY-SA 4.0, own work). The picture shows an Egyptian fuel station, which is the subject of the story; it was taken before today and does not record yesterday's conference.",
+  "changes": "Scaled from the 3264x2448 original to 1200 wide and centre-cropped to 1200x675, converted to WebP. Nothing added or removed, no watermark present."
+ },
+ {
+  "slug": "supermoon-december-2026-dec25",
+  "file": "supermoon-dec25.webp",
+  "what": "A full moon over Moez Street in Cairo; it is a full moon over the city, not a photograph of the 24 December supermoon itself",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Moez_Street,_Full_moon.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Moez_Street%2C_Full_moon.jpg",
+  "owner": "Moataz mohamed el shamy",
+  "licence": "CC BY-SA 4.0",
+  "retrieved": "2026-12-25",
+  "credit_line": "تصوير: Moataz mohamed el shamy / ويكيميديا كومنز، رخصة CC BY-SA 4.0",
+  "reuse_basis": "Free licence (CC BY-SA 4.0, own work). Chosen for the Cairo setting of a full moon; the article says plainly that the supermoon rose over the capital.",
+  "changes": "Scaled from the 5184x3456 original to 1200 wide and centre-cropped to 1200x675, converted to WebP. Nothing added or removed, no watermark present."
  }
 ]
