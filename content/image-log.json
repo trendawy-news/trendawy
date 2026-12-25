@@ -1233,5 +1233,18 @@
   "credit_line": "صورة: مصراوي",
   "reuse_basis": "Clean publisher photograph with no watermark, logo or URL burned in, used under the standing rule that clean publisher photographs may run with an Arabic credit and an image-log entry. It shows the subject of the obituary.",
   "changes": "Downloaded at 1200x675 and converted to WebP without recropping. Nothing added or removed, no watermark present."
+ },
+ {
+  "slug": "azhar-moaeed-jobs-3009-dec25",
+  "file": "azhar-moaeed-jobs-dec25.webp",
+  "what": "The gate of Al-Azhar University in Cairo carrying the university's name",
+  "source_page": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg",
+  "source_file": "https://upload.wikimedia.org/wikipedia/commons/8/82/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg",
+  "owner": "Kareem torky",
+  "licence": "CC BY-SA 3.0",
+  "retrieved": "2026-12-25",
+  "credit_line": "تصوير: Kareem torky / ويكيميديا كومنز، رخصة CC BY-SA 3.0",
+  "reuse_basis": "Free licence (CC BY-SA 3.0, own work). It shows the university the jobs are at.",
+  "changes": "Scaled from the 2560x1536 original to 1200 wide and centre-cropped to 1200x675, converted to WebP. Nothing added or removed, no watermark present."
  }
 ]

@@ -1,134 +1,9 @@
 [
  {
-  "title": "محمد صلاح",
-  "traffic": "2000+",
-  "score": 3385.6,
-  "published": "2026-12-25T00:40:00-08:00",
-  "news": [
-   {
-    "title": "بعد استقبال مولوده الجديد.. محمد صلاح يحتفل بالكريسماس مع أسرته",
-    "url": "https://www.youm7.com/story/2026/12/25/%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D9%85%D9%88%D9%84%D9%88%D8%AF%D9%87-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D9%8A%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D9%85%D8%A7%D8%B3-%D9%85%D8%B9-%D8%A3%D8%B3%D8%B1%D8%AA%D9%87/7668030",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "هكذا يقضي نجوم الرياضة عيد الميلاد.. مغامرات وسفر واحتفالات عائلية ومبادرات إنسانية",
-    "url": "https://www.dw.com/ar/%D9%81%D9%8A-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A3%D9%8A%D9%86-%D9%88%D9%83%D9%8A%D9%81-%D9%8A%D8%AD%D8%AA%D9%81%D9%84-%D9%86%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/a-80292872",
-    "source": "DW.com"
-   },
-   {
-    "title": "صورة واحدة تعيد الجدل.. محمد صلاح يواجه الانتقادات مجددًا بسبب الكريسماس",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B5%D9%88%D8%B1%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AC%D8%AF%D9%84--%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA-%D9%85%D8%AC%D8%AF%D8%AF%D9%8B%D8%A7-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D9%85%D8%A7%D8%B3/bltd073eabf1bbdd730",
-    "source": "Kooora"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "بعد استقبال مولوده الجديد.. محمد صلاح يحتفل بالكريسماس مع أسرته"
- },
- {
-  "title": "مرتضى أحمد محمد منصور",
+  "title": "هلال رمضان",
   "traffic": "1000+",
-  "score": 1989.4,
-  "published": "2026-12-25T02:50:00-08:00",
-  "news": [
-   {
-    "title": "مفاجآت محاكمة مرتضى منصور.. طلب رد المحكمة وتعويضات بـ20 مليون جنيه وتصريحات دان آدم",
-    "url": "https://www.elbalad.news/7230899",
-    "source": "صدى البلد"
-   },
-   {
-    "title": "«قال لي بلاش أنا».. النص الكامل لأقوال إلهام شاهين في تحقيقات سب مرتضى منصور",
-    "url": "https://www.almasryalyoum.com/news/details/4447058",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "التحقيقات مع مرتضى منصور بتهمة سب وقذف إلهام شاهين ودان آدم: المتهم عاود ارتكاب الجريمة",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=24122026&id=256a89a8-44ee-45c1-b5bb-94e4cce61a38",
-    "source": "بوابة الشروق"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "مفاجآت محاكمة مرتضى منصور.. طلب رد المحكمة وتعويضات بـ20 مليون جنيه وتصريحات دان آدم"
- },
- {
-  "title": "الشيخ احمد عامر",
-  "traffic": "1000+",
-  "score": 1692.8,
-  "published": "2026-12-25T00:40:00-08:00",
-  "news": [
-   {
-    "title": "رحيل الشيخ أحمد عامر.. معلم أحكام التلاوة وصاحب رحلة طويلة في تعليم القرآن",
-    "url": "https://www.youm7.com/story/2026/12/25/%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D8%A7%D9%85%D8%B1-%D9%85%D8%B9%D9%84%D9%85-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D9%84%D8%A7%D9%88%D8%A9-%D9%88%D8%B5%D8%A7%D8%AD%D8%A8-%D8%B1%D8%AD%D9%84%D8%A9-%D8%B7%D9%88%D9%8A%D9%84%D8%A9/7668282",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "رحل فجر اليوم.. موعد ومكان تشييع جثمان الشيخ أحمد عامر بالقاهرة",
-    "url": "https://www.mobtada.com/egypt/1682039/%D8%B1%D8%AD%D9%84-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%85%D9%88%D8%B9%D8%AF-%D9%88%D9%85%D9%83%D8%A7%D9%86-%D8%AA%D8%B4%D9%8A%D9%8A%D8%B9-%D8%AC%D8%AB%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D8%A7%D9%85%D8%B1-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
-    "source": "مبتدا"
-   },
-   {
-    "title": "وفاة معلم القراءات الشيخ أحمد عامر",
-    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/25/3099065/%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D8%A7%D9%85%D8%B1",
-    "source": "Masrawy"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "رحيل الشيخ أحمد عامر.. معلم أحكام التلاوة وصاحب رحلة طويلة في تعليم القرآن"
- },
- {
-  "title": "النادي الأهلي السعودي لكرة القدم",
-  "traffic": "500+",
-  "score": 827.4,
-  "published": "2026-12-25T00:20:00-08:00",
-  "news": [
-   {
-    "title": "إيفان توني يحدد موقفه من الانتقال إلى مانشستر يونايتد",
-    "url": "https://www.yallakora.com/epl/3033/news/579342/%D8%A5%D9%8A%D9%81%D8%A7%D9%86-%D8%AA%D9%88%D9%86%D9%8A-%D9%8A%D8%AD%D8%AF%D8%AF-%D9%85%D9%88%D9%82%D9%81%D9%87-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A5%D9%84%D9%89-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF",
-    "source": "يلاكورة"
-   },
-   {
-    "title": "مانشستر يونايتد يعترف بأخطائه مع توني.. ومخاوف من ثورة برونو فرنانديز",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D8%B9%D8%AA%D8%B1%D9%81-%D8%A8%D8%A7%D9%94%D8%AE%D8%B7%D8%A7%D9%8A%D9%94%D9%87-%D9%85%D8%B9-%D8%AA%D9%88%D9%86%D9%8A--%D9%88%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AB%D9%88%D8%B1%D8%A9-%D8%A8%D8%B1%D9%88%D9%86%D9%88-%D9%81%D8%B1%D9%86%D8%A7%D9%86%D8%AF%D9%8A%D8%B2/blt4e2a22791f7c2aae",
-    "source": "Kooora"
-   },
-   {
-    "title": "واتكينز: لا أرغب في العودة إلى الدوري الإنجليزي",
-    "url": "https://www.filgoal.com/articles/544641/%D9%88%D8%A7%D8%AA%D9%83%D9%8A%D9%86%D8%B2-%D9%84%D8%A7-%D8%A3%D8%B1%D8%BA%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A",
-    "source": "FilGoal"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "إيفان توني يحدد موقفه من الانتقال إلى مانشستر يونايتد"
- },
- {
-  "title": "مسلسل harry potter",
-  "traffic": "200+",
-  "score": 372.8,
-  "published": "2026-12-25T02:00:00-08:00",
-  "news": [
-   {
-    "title": "مسلسل Harry Potter يبدأ عرضه بحلقتين يوم عيد الميلاد على HBO Max",
-    "url": "https://www.arageek.com/art/%D9%85%D8%B3%D9%84%D8%B3%D9%84-harry-potter-%D9%8A%D8%A8%D8%AF%D8%A3-%D8%B9%D8%B1%D8%B6%D9%87-%D8%A8%D8%AD%D9%84%D9%82%D8%AA%D9%8A%D9%86-%D9%8A%D9%88%D9%85-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A",
-    "source": "Arageek"
-   },
-   {
-    "title": "قبل عرض المسلسل الجديد.. تفاصيل خفية من رواية هاري بوتر غابت عن السينما",
-    "url": "https://akhbarelyom.com/news/newdetails/4927643/1/%D9%82%D8%A8%D9%84-%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AE%D9%81%D9%8A%D8%A9-%D9%85%D9%86-%D8%B1%D9%88",
-    "source": "بوابة أخبار اليوم الإلكترونية"
-   },
-   {
-    "title": "هاري بوتر يفتتح رحلته التلفزيونية",
-    "url": "https://elfann.com/international-celebrities/1431445/%D9%87%D8%A7%D8%B1%D9%8A-%D8%A8%D9%88%D8%AA%D8%B1-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D8%B1%D8%AD%D9%84%D8%AA%D9%87-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9",
-    "source": "Elfann"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "مسلسل Harry Potter يبدأ عرضه بحلقتين يوم عيد الميلاد على HBO Max"
- },
- {
-  "title": "عيد الفطر",
-  "traffic": "200+",
-  "score": 372.8,
-  "published": "2026-12-25T02:00:00-08:00",
+  "score": 1667.9,
+  "published": "2026-12-25T04:40:00-08:00",
   "news": [
    {
     "title": "فلنبدأ بالتحضيرات.. موعد بدء شهر رمضان وأول أيام عيد الفطر",
@@ -150,103 +25,148 @@
   "brief": "فلنبدأ بالتحضيرات.. موعد بدء شهر رمضان وأول أيام عيد الفطر"
  },
  {
-  "title": "أصالة نصري محمد منير",
-  "traffic": "200+",
-  "score": 320.2,
-  "published": "2026-12-24T23:50:00-08:00",
+  "title": "الاتحاد الدولي لكرة القدم",
+  "traffic": "500+",
+  "score": 883.9,
+  "published": "2026-12-25T05:30:00-08:00",
   "news": [
    {
-    "title": "مفاجأة جديدة.. محمد منير شاهد فيديو أصالة منذ 13 عاماً وهذا كان رده",
-    "url": "https://www.alarabiya.net/culture-and-art/2026/12/24/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D8%B4%D8%A7%D9%87%D8%AF-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D8%B5%D8%A7%D9%84%D8%A9-%D9%85%D9%86%D8%B0-15-%D8%B9%D8%A7%D9%85%D8%A7-%D9%88%D9%87%D8%B0%D8%A7-%D9%83%D8%A7%D9%86-%D8%B1%D8%AF%D9%87",
-    "source": "العربية"
-   },
-   {
-    "title": "مدونة اليوم - هند الإرياني: لسانك حصانك",
-    "url": "https://www.mc-doualiya.com/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%85%D8%AF%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/20261225-%D9%87%D9%86%D8%AF-%D8%A7%D9%84%D8%A5%D8%B1%D9%8A%D8%A7%D9%86%D9%8A-%D9%84%D8%B3%D8%A7%D9%86%D9%83-%D8%AD%D8%B5%D8%A7%D9%86%D9%83",
-    "source": "مونت كارلو الدولية"
-   },
-   {
-    "title": "مصادر بالإذاعة المصرية توضح حقيقة منع بث أغانى أصالة بعد أزمة فيديو محمد منير",
-    "url": "https://www.youm7.com/story/2026/12/23/%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D8%A8%D8%A7%D9%84%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D8%B6%D8%AD-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D9%85%D9%86%D8%B9-%D8%A8%D8%AB-%D8%A3%D8%BA%D8%A7%D9%86%D9%89-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D8%A8%D8%B9%D8%AF/7666582",
-    "source": "اليوم السابع"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "مفاجأة جديدة.. محمد منير شاهد فيديو أصالة منذ 13 عاماً وهذا كان رده"
- },
- {
-  "title": "خادم الحرمين الشريفين",
-  "traffic": "100+",
-  "score": 191.2,
-  "published": "2026-12-25T02:20:00-08:00",
-  "news": [
-   {
-    "title": "في ظل التصعيد مع الحوثيين.. وزير دفاع السعودية يزور الصين وهذا ما سيبحثه",
-    "url": "https://arabic.cnn.com/middle-east/article/2026/12/24/saudi-minister-of-defense-visits-china",
-    "source": "CNN Arabic"
-   },
-   {
-    "title": "رسالة من خادم الحرمين الشريفين إلى الرئيس الصيني",
-    "url": "https://www.mubasher.info/news/21594879/%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%85%D9%86-%D8%AE%D8%A7%D8%AF%D9%85-%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%D9%8A%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A",
-    "source": "مباشر"
-   },
-   {
-    "title": "رئيس «الخليج للأبحاث»: العلاقات السعودية الصينية تطورت تطورا ملحوظا",
-    "url": "https://ajel.sa/local/ef0l1n675",
-    "source": "صحيفة عاجل"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "في ظل التصعيد مع الحوثيين.. وزير دفاع السعودية يزور الصين وهذا ما سيبحثه"
- },
- {
-  "title": "est",
-  "traffic": "100+",
-  "score": 184.1,
-  "published": "2026-12-25T01:50:00-08:00",
-  "news": [
-   {
-    "title": "« Le Hellfest, c’est mon univers » : un festival de musique métal, punk et rock va naître dans les Deux-Sèvres, 2 500 spectateurs espérés",
-    "url": "https://www.ouest-france.fr/festivals/le-hellfest-cest-mon-univers-un-festival-de-musique-metal-punk-et-rock-va-naitre-dans-les-deux-sevres-2-500-spectateurs-esperes-7a43cec4-feee-11f1-83ca-55352d6cd7ec",
-    "source": "Ouest-France"
-   },
-   {
-    "title": "Ancienne chroniqueuse de Canal+... Qui est cette humoriste qui rejoint le nouveau festival albigeois",
-    "url": "https://www.ladepeche.fr/2026/12/25/ancienne-chroniqueuse-de-canal-qui-est-cette-humoriste-qui-rejoint-le-nouveau-festival-albigeois-13717228.php",
-    "source": "ladepeche.fr"
-   },
-   {
-    "title": "Grand format Fan des 24 Heures du Mans enfant, il en est depuis 30 ans le peintre officiel : « Ma passion ne s’est jamais tarie »",
-    "url": "https://actu.fr/pays-de-la-loire/le-mans_72181/fan-des-24-heures-du-mans-enfant-il-en-est-depuis-30-ans-le-peintre-officiel-ma-passion-ne-sest-jamais-tarie_65118318.html",
-    "source": "Actu.fr"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "« Le Hellfest, c’est mon univers » : un festival de musique métal, punk et rock va naître dans les Deux-Sèvres, 2 500 spectateurs espérés"
- },
- {
-  "title": "مسعود بزشكيان",
-  "traffic": "100+",
-  "score": 173.3,
-  "published": "2026-12-25T01:00:00-08:00",
-  "news": [
-   {
-    "title": "الرئيس الفرنسي يطلب من نظيره الإيراني وضع \"حد للأعمال العدائية\"، وبزشكيان يقول إن طهران لا ترغب في الحرب",
-    "url": "https://www.bbc.com/arabic/articles/c54ggm4ve9nzo",
-    "source": "BBC"
-   },
-   {
-    "title": "ماكرون وبزشكيان \"يتبادلان اللوم\" في مكالمة هاتفية",
-    "url": "https://www.skynewsarabia.com/middle-east/1913489-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%88%D8%A8%D8%B2%D8%B4%D9%83%D9%8A%D8%A7%D9%86-%D9%8A%D8%AA%D8%A8%D8%A7%D8%AF%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D9%84%D9%88%D9%85-%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9-%D9%87%D8%A7%D8%AA%D9%81%D9%8A%D8%A9",
+    "title": "حصاد فيفا 2026.. منتخبان عربيان بين العشرة الكبار",
+    "url": "https://www.skynewsarabia.com/sport/1913611-%D8%AD%D8%B5%D8%A7%D8%AF-%D9%81%D9%8A%D9%81%D8%A7-2026-%D9%85%D9%86%D8%AA%D8%AE%D8%A8%D8%A7%D9%86-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1",
     "source": "سكاي نيوز عربية"
    },
    {
-    "title": "ماكرون يبين ما قاله للرئيس الإيراني مسعود بزشكيان حول النووي وهرمز",
-    "url": "https://arabic.cnn.com/middle-east/article/2026/12/25/macron-talk-iran-president-hurmoz-nuclear",
-    "source": "CNN Arabic"
+    "title": "الفراعنة بين الكبار.. مصر ضمن أكثر المنتخبات حصدا للنقاط في عام المونديال (صور)",
+    "url": "https://www.yallakora.com/world-cup/2866/news/579496/%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%B9%D9%86%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1-%D9%85%D8%B5%D8%B1-%D8%B6%D9%85%D9%86-%D8%A3%D9%83%D8%AB%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AE%D8%A8%D8%A7%D8%AA-%D8%AD%D8%B5%D8%AF%D8%A7-%D9%84%D9%84%D9%86%D9%82%D8%A7%D8%B7-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-%D8%B5%D9%88%D8%B1-",
+    "source": "يلاكورة"
+   },
+   {
+    "title": "قدم.. إسبانيا تتصدر حصاد نقاط فيفا في 2026 والمغرب ومصر ضمن العشرة",
+    "url": "https://aa.com.tr/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%82%D8%AF%D9%85-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AA%D8%B5%D8%AF%D8%B1-%D8%AD%D8%B5%D8%A7%D8%AF-%D9%86%D9%82%D8%A7%D8%B7-%D9%81%D9%8A%D9%81%D8%A7-%D9%81%D9%8A-2026-%D9%88%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D9%85%D8%B5%D8%B1-%D8%B6%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D8%A9/4171067",
+    "source": "Anadolu Ajansı"
    }
   ],
   "status": "needs_draft",
-  "brief": "الرئيس الفرنسي يطلب من نظيره الإيراني وضع \"حد للأعمال العدائية\"، وبزشكيان يقول إن طهران لا ترغب في الحرب"
+  "brief": "حصاد فيفا 2026.. منتخبان عربيان بين العشرة الكبار"
+ },
+ {
+  "title": "مرض",
+  "traffic": "500+",
+  "score": 843.5,
+  "published": "2026-12-25T04:50:00-08:00",
+  "news": [
+   {
+    "title": "مش كل التهاب حلق إنفلونزا.. كيف تفرق بين كورونا الجديد والفيروسات الشتوية؟",
+    "url": "https://www.youm7.com/story/2026/12/25/%D9%85%D8%B4-%D9%83%D9%84-%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8-%D8%AD%D9%84%D9%82-%D8%A5%D9%86%D9%81%D9%84%D9%88%D9%86%D8%B2%D8%A7-%D9%83%D9%8A%D9%81-%D8%AA%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86-%D9%83%D9%88%D8%B1%D9%88%D9%86%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF/7667241",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "هل ما تعانيه نزلة برد أم إنفلونزا أم كوفيد؟ إليك نصائح للتمييز بينها",
+    "url": "https://www.bbc.com/arabic/articles/crpddlpy4l3do",
+    "source": "BBC"
+   },
+   {
+    "title": "كورونا في الشتاء.. كيف تحمي نفسك من الإصابة بهذه العدوى؟.. طبيب يرد",
+    "url": "https://www.elconsolto.com/medical-advice/advice-news/details/2026/12/23/3098136/%D9%83%D9%88%D8%B1%D9%88%D9%86%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D9%85%D9%8A-%D9%86%D9%81%D8%B3%D9%83-%D9%85%D9%86-%D8%A7%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A8%D9%87%D8%B0%D9%87-%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D9%89-%D8%B7%D8%A8%D9%8A%D8%A8-%D9%8A%D8%B1%D8%AF",
+    "source": "الكونسلتو"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "مش كل التهاب حلق إنفلونزا.. كيف تفرق بين كورونا الجديد والفيروسات الشتوية؟"
+ },
+ {
+  "title": "عاصفة",
+  "traffic": "200+",
+  "score": 371.3,
+  "published": "2026-12-25T06:10:00-08:00",
+  "news": [
+   {
+    "title": "عاصفة شتوية تقطع الكهرباء وتلغي مئات الرحلات في أميركا",
+    "url": "https://www.skynewsarabia.com/world/1913615-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%B4%D8%AA%D9%88%D9%8A%D8%A9-%D8%AA%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%88%D8%AA%D9%84%D8%BA%D9%8A-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
+    "source": "سكاي نيوز عربية"
+   },
+   {
+    "title": "ظلام وفيضانات وإلغاء رحلات.. طقس الكريسماس يضع 121 مليون أمريكي في أزمة",
+    "url": "https://www.youm7.com/story/2026/12/25/%D8%B8%D9%84%D8%A7%D9%85-%D9%88%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%A5%D9%84%D8%BA%D8%A7%D8%A1-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D9%85%D8%A7%D8%B3-%D9%8A%D8%B6%D8%B9-121-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A/7668277",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "عاصفة شديدة تعرقل حركة السفر في الولايات المتحدة خلال موسم الأعياد",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=25122026&id=c6fa9ef8-15bc-4f63-9115-8c15a0ec7825",
+    "source": "بوابة الشروق"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "عاصفة شتوية تقطع الكهرباء وتلغي مئات الرحلات في أميركا"
+ },
+ {
+  "title": "عبد الملك الحوثي",
+  "traffic": "200+",
+  "score": 296.7,
+  "published": "2026-12-25T05:40:00-08:00",
+  "news": [
+   {
+    "title": "تحليل: ما الذي تكشفه خطابات عبد الملك الحوثي عن تحول لغته تجاه السعودية؟",
+    "url": "https://www.bbc.com/arabic/articles/ck1llgz9zg7no",
+    "source": "BBC"
+   },
+   {
+    "title": "تحليل بي بي سي لخطاب عبد الملك الحوثي قبل استئناف الحرب مع السعودية",
+    "url": "https://www.akhbrna.ae/news/thlyl-by-by-sy-lkhtab/",
+    "source": "صحيفة اخبارنا"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "تحليل: ما الذي تكشفه خطابات عبد الملك الحوثي عن تحول لغته تجاه السعودية؟"
+ },
+ {
+  "title": "شيخوخة",
+  "traffic": "100+",
+  "score": 193.0,
+  "published": "2026-12-25T06:40:00-08:00",
+  "news": [
+   {
+    "title": "دراسة: تلوث الهواء يرتبط بشيخوخة بيولوجية أسرع لدى النساء",
+    "url": "https://elghad.news/317553/",
+    "source": "بوابة الغد"
+   },
+   {
+    "title": "أخبار دولية - دراسة: النساء قرب محطات الفحم في الهند يشخن أسرع بـ2–7 سنوات",
+    "url": "https://www.sawt-alasima.net/news/130500",
+    "source": "www.sawt-alasima.net"
+   },
+   {
+    "title": "هل يتسبب تلوث الهواء في الشيخوخة المبكرة لدى النساء؟",
+    "url": "https://www.elwatannews.com/news/details/8422348",
+    "source": "الوطن"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "دراسة: تلوث الهواء يرتبط بشيخوخة بيولوجية أسرع لدى النساء"
+ },
+ {
+  "title": "معيد",
+  "traffic": "100+",
+  "score": 174.7,
+  "published": "2026-12-25T05:20:00-08:00",
+  "news": [
+   {
+    "title": "التنظيم والإدارة يعلن عن مسابقة لتعيين 3009 معيد بجامعة الأزهر",
+    "url": "https://www.youm7.com/story/2026/12/24/%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D9%84%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-3009-%D9%85%D8%B9%D9%8A%D8%AF-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1/7667544",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "8 آلاف وظيفة معلم بالأزهر",
+    "url": "https://gate.ahram.org.eg/daily/News/205812/27/1039687/%D9%85%D8%B5%D8%B1/-%D8%A2%D9%84%D8%A7%D9%81-%D9%88%D8%B8%D9%8A%D9%81%D8%A9-%D9%85%D8%B9%D9%84%D9%85-%D8%A8%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1.aspx",
+    "source": "بوابة الأهرام"
+   },
+   {
+    "title": "رئيس جامعة الأزهر لمصراوي: التقديم لمسابقة تعيين معيدين ورقيًا بمقار الكليات",
+    "url": "https://www.masrawy.com/news/education-alazhareducation/details/2026/12/25/3099185/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D9%84%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%85%D8%B9%D9%8A%D8%AF%D9%8A%D9%86-%D9%88%D8%B1%D9%82%D9%8A-%D8%A7-%D8%A8%D9%85%D9%82%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D9%84%D9%8A%D8%A7%D8%AA",
+    "source": "Masrawy"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "التنظيم والإدارة يعلن عن مسابقة لتعيين 3009 معيد بجامعة الأزهر"
  }
 ]
