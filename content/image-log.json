@@ -1220,5 +1220,18 @@
   "credit_line": "تصوير: Mohamed Hozyen / ويكيميديا كومنز، رخصة CC BY-SA 4.0",
   "reuse_basis": "Free licence (CC BY-SA 4.0, own work). Chosen because it shows the reduced visibility in Cairo that the article describes; the log records that it is not a photograph of today.",
   "changes": "Scaled from the 3543x2362 original to 1200 wide and centre-cropped to 1200x675, converted to WebP. Nothing added or removed, no watermark present."
+ },
+ {
+  "slug": "ahmed-amer-death-dec25",
+  "file": "ahmed-amer-death-dec25.webp",
+  "what": "A portrait of Sheikh Ahmed Amer, the recitation teacher who died today",
+  "source_page": "https://www.masrawy.com/news/news_egypt/details/2026/12/25/3099065/%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D8%A7%D9%85%D8%B1",
+  "source_file": "https://media.gemini.media/img/large/2026/12/25/2026_12_25_10_58_0_993.webp",
+  "owner": "Masrawy (مصراوي)",
+  "licence": "Publisher photograph, credited in Arabic; no licence statement on the source page",
+  "retrieved": "2026-12-25",
+  "credit_line": "صورة: مصراوي",
+  "reuse_basis": "Clean publisher photograph with no watermark, logo or URL burned in, used under the standing rule that clean publisher photographs may run with an Arabic credit and an image-log entry. It shows the subject of the obituary.",
+  "changes": "Downloaded at 1200x675 and converted to WebP without recropping. Nothing added or removed, no watermark present."
  }
 ]
