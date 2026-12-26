@@ -1,152 +1,252 @@
 [
  {
-  "title": "أستون فيلا ضد ليدز",
-  "traffic": "2000+",
-  "score": 3623.9,
-  "published": "2026-12-26T03:40:00-08:00",
+  "title": "توتنهام ضد بورنموث",
+  "traffic": "5000+",
+  "score": 9406.6,
+  "published": "2026-12-26T06:10:00-08:00",
   "news": [
    {
-    "title": "التشكيل الرسمى لمباراة أستون فيلا ضد ليدز يونايتد فى الدورى الإنجليزي",
-    "url": "https://www.youm7.com/story/2026/12/26/%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%89-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A3%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7-%D8%B6%D8%AF-%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%89/7669239",
-    "source": "اليوم السابع"
+    "title": "للمرة الأولى.. استبعاد مرموش من قائمة توتنهام لمواجهة بورنموث في البريميرليج",
+    "url": "https://www.yallakora.com/epl/3033/news/579636/%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D8%A8%D8%B9%D8%A7%D8%AF-%D9%85%D8%B1%D9%85%D9%88%D8%B4-%D9%85%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1%D9%84%D9%8A%D8%AC",
+    "source": "يلاكورة"
    },
    {
-    "title": "فيلا بارك يحتضن صراع الأعلى هجومًا أستون فيلا وضيفه ليدز الخامس السبت المقبل في الجولة 17",
-    "url": "https://ajel.sa/sports/v631mjdil",
+    "title": "فرصة جديدة لمرموش.. الموعد والتشكيل المتوقع لمباراة لتوتنهام وبورنموث",
+    "url": "https://www.almasryalyoum.com/news/details/4448790",
+    "source": "المصري اليوم"
+   },
+   {
+    "title": "تغطية مباشرة لمباراة توتنهام وبورنموث في الدوري الإنجليزي الممتاز",
+    "url": "https://ajel.sa/sports/n26ju17oa",
     "source": "صحيفة عاجل"
-   },
-   {
-    "title": "جاكسون يقود هجوم أستون فيلا أمام ليدز يونايتد في الدوري الإنجليزي",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=26122026&id=f9fef50f-5e35-497a-bc63-89a837aa2e11",
-    "source": "بوابة الشروق"
    }
   ],
   "status": "needs_draft",
-  "brief": "التشكيل الرسمى لمباراة أستون فيلا ضد ليدز يونايتد فى الدورى الإنجليزي"
+  "brief": "للمرة الأولى.. استبعاد مرموش من قائمة توتنهام لمواجهة بورنموث في البريميرليج"
  },
  {
-  "title": "aston villa vs leeds",
+  "title": "spurs vs bournemouth",
   "traffic": "2000+",
-  "score": 3623.9,
-  "published": "2026-12-26T03:40:00-08:00",
+  "score": 3762.6,
+  "published": "2026-12-26T06:10:00-08:00",
   "news": [
    {
-    "title": "Aston Villa vs Leeds United: Premier League preview, team news, stats & head-to-head",
-    "url": "https://www.bbc.com/sport/football/live/cwkggn2xvxzxt",
+    "title": "Live score: Tottenham v Bournemouth (English Premier League) - Talents Abroad - Sports",
+    "url": "https://english.ahram.org.eg/NewsContentP/6/586716/Sports/Live-score-Tottenham-v-Bournemouth-English-Premier.aspx",
+    "source": "Ahram Online"
+   },
+   {
+    "title": "Team news | Luca available, latest on Tosin and Savio",
+    "url": "https://www.tottenhamhotspur.com/news/1272068/team-news-luca-available-latest-on-tosin-and-savio",
+    "source": "Tottenham Hotspur"
+   },
+   {
+    "title": "Predicted XI: How Should AFCB Line Up For The Boxing Day Clash At Spurs?",
+    "url": "https://roundtable.io/sports/soccer/premier-league/afc-bournemouth/opinion/predicted-xi-how-should-afcb-line-up-for-the-boxing-day-clash-at-spurs",
+    "source": "roundtable.io"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Live score: Tottenham v Bournemouth (English Premier League) - Talents Abroad - Sports"
+ },
+ {
+  "title": "فولهام ضد برايتون",
+  "traffic": "500+",
+  "score": 952.8,
+  "published": "2026-12-26T06:20:00-08:00",
+  "news": [
+   {
+    "title": "فولهام يواجه برايتون المتألق بتشكيل دولاك هجومي",
+    "url": "https://ajel.sa/sports/kg2e9tkcq",
+    "source": "صحيفة عاجل"
+   },
+   {
+    "title": "أربيلوا ينفجر غضبًا: تعلمت الدرس.. وهؤلاء أفضل حكام في المجرة!",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%94%D8%B1%D8%A8%D9%8A%D9%84%D9%88%D8%A7-%D9%8A%D9%86%D9%81%D8%AC%D8%B1-%D8%BA%D8%B6%D8%A8%D9%8B%D8%A7-%D8%AA%D8%B9%D9%84%D9%85%D8%AA-%D8%A7%D9%84%D8%AF%D8%B1%D8%B3--%D9%88%D9%87%D9%88%D9%94%D9%84%D8%A7%D8%A1-%D8%A7%D9%94%D9%81%D8%B6%D9%84-%D8%AD%D9%83%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AC%D8%B1%D8%A9/blta38561275fd59359",
+    "source": "Kooora"
+   },
+   {
+    "title": "مثاليون ولا يرتكبون أخطاء.. أربيلوا يسخر من التحكيم في الدوري الإنجليزي",
+    "url": "https://www.yallakora.com/epl/3033/news/578792/%D9%85%D8%AB%D8%A7%D9%84%D9%8A%D9%88%D9%86-%D9%88%D9%84%D8%A7-%D9%8A%D8%B1%D8%AA%D9%83%D8%A8%D9%88%D9%86-%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1-%D8%A3%D8%B1%D8%A8%D9%8A%D9%84%D9%88%D8%A7-%D9%8A%D8%B3%D8%AE%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%8A%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A",
+    "source": "يلاكورة"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "فولهام يواجه برايتون المتألق بتشكيل دولاك هجومي"
+ },
+ {
+  "title": "إيفرتون ضد سندرلاند",
+  "traffic": "500+",
+  "score": 952.8,
+  "published": "2026-12-26T06:20:00-08:00",
+  "news": [
+   {
+    "title": "مشاهدة مباراة إيفرتون وسندرلاند في الدوري الإنجليزي الممتاز بث مباشر",
+    "url": "https://www.sadaelomma.com/2026/12/blog-post_2314.html",
+    "source": "صدى الأمة"
+   },
+   {
+    "title": "توقعات مباراة إيفرتون وسندرلاند: كلا الفريقين متعطشان للفوز.",
+    "url": "https://www.vietnam.vn/ar/nhan-dinh-everton-vs-sunderland-ca-hai-cung-khat-thang",
+    "source": "Vietnam.vn"
+   },
+   {
+    "title": "إيفرتون يستضيف سندرلاند السبت باحثًا عن أول فوز في 5 جولات بالمركز 14 لروشن الإنجليزي",
+    "url": "https://ajel.sa/sports/4k50f9u6c",
+    "source": "صحيفة عاجل"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "مشاهدة مباراة إيفرتون وسندرلاند في الدوري الإنجليزي الممتاز بث مباشر"
+ },
+ {
+  "title": "إيبسويتش تاون ضد برينتفورد",
+  "traffic": "500+",
+  "score": 952.8,
+  "published": "2026-12-26T06:20:00-08:00",
+  "news": [
+   {
+    "title": "أندروز يثق بقدرة فالديمارسون على تعويض غياب كيليهر عن برينتفورد",
+    "url": "https://www.fotmob.com/ar/news/1c6xa35t81h8r15dk2jodxjlk1_ar-",
+    "source": "FotMob"
+   },
+   {
+    "title": "مشاهدة مباراة إيبسويتش وبرينتفورد في الدوري الإنجليزي الممتاز بث مباشر",
+    "url": "https://www.sadaelomma.com/2026/12/blog-post_651.html",
+    "source": "صدى الأمة"
+   },
+   {
+    "title": "أول مدرب أفريقي في الدوري الإنجليزي يكتب التاريخ",
+    "url": "https://www.vetogate.com/5799299",
+    "source": "فيتو"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "أندروز يثق بقدرة فالديمارسون على تعويض غياب كيليهر عن برينتفورد"
+ },
+ {
+  "title": "سيلتك ضد ماذرويل",
+  "traffic": "200+",
+  "score": 396.5,
+  "published": "2026-12-26T06:50:00-08:00",
+  "news": [
+   {
+    "title": "للمباراة السابعة على التوالي.. استبعاد هيثم حسن من قائمة سلتيك لمواجهة ماذرويل",
+    "url": "https://www.yallakora.com/friendly-matches-club/2541/news/579639/%D9%84%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D9%84%D9%8A-%D8%A7%D8%B3%D8%AA%D8%A8%D8%B9%D8%A7%D8%AF-%D9%87%D9%8A%D8%AB%D9%85-%D8%AD%D8%B3%D9%86-%D9%85%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%B3%D9%84%D8%AA%D9%8A%D9%83-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D8%A7%D8%B0%D8%B1%D9%88%D9%8A%D9%84-",
+    "source": "يلاكورة"
+   },
+   {
+    "title": "هيثم حسن يغيب عن المشاركة مع سيلتيك للمرة السابعة على التوالى",
+    "url": "https://www.youm7.com/story/2026/12/26/%D9%87%D9%8A%D8%AB%D9%85-%D8%AD%D8%B3%D9%86-%D9%8A%D8%BA%D9%8A%D8%A8-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%85%D8%B9-%D8%B3%D9%8A%D9%84%D8%AA%D9%8A%D9%83-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%D8%A9-%D8%B9%D9%84%D9%89/7669519",
+    "source": "اليوم السابع"
+   },
+   {
+    "title": "\"بسبب هيثم حسن\".. تصريحات مارتن أونيل تضع صحيفة بريطانية شهيرة في أزمة",
+    "url": "https://www.btolat.com/news/418811",
+    "source": "بطولات"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "للمباراة السابعة على التوالي.. استبعاد هيثم حسن من قائمة سلتيك لمواجهة ماذرويل"
+ },
+ {
+  "title": "fulham vs brighton",
+  "traffic": "200+",
+  "score": 391.2,
+  "published": "2026-12-26T06:40:00-08:00",
+  "news": [
+   {
+    "title": "Fulham vs Brighton LIVE! Premier League match updates, team news and score",
+    "url": "https://www.skysports.com/football/live-blog/13626716/fulham-vs-brighton-live-premier-league-match-updates-team-news-and-score",
+    "source": "Sky Sports"
+   },
+   {
+    "title": "December 30, 2026: Estoril Praia vs FC Alverca Soccer Prediction Market",
+    "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/e8370838-3d13-4be5-a776-a0198bfd752d/",
+    "source": "Robinhood"
+   },
+   {
+    "title": "Teams In: Brighton and Hove Albion Unchanged vs Fulham",
+    "url": "https://sports.yahoo.com/soccer/articles/teams-brighton-hove-albion-unchanged-135739366.html",
+    "source": "Yahoo Sports"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Fulham vs Brighton LIVE! Premier League match updates, team news and score"
+ },
+ {
+  "title": "everton vs sunderland",
+  "traffic": "200+",
+  "score": 391.2,
+  "published": "2026-12-26T06:40:00-08:00",
+  "news": [
+   {
+    "title": "Everton boss Moyes hoping for transfer window boost - World - Sports",
+    "url": "https://english.ahram.org.eg/NewsContentP/6/586640/Sports/Everton-boss-Moyes-hoping-for-transfer-window-boos.aspx",
+    "source": "Ahram Online"
+   },
+   {
+    "title": "RLB’s Sunderland vs Everton fitness update",
+    "url": "https://www.safc.com/news/2026/december/23/rlb-s-sunderland-vs-everton-fitness-update/",
+    "source": "Sunderland AFC"
+   },
+   {
+    "title": "Everton vs Sunderland LIVE: Latest Premier League updates",
+    "url": "https://www.thesun.co.uk/sport/41466732/everton-vs-sunderland-live-score-result-premier-league-updates/",
+    "source": "The Sun"
+   }
+  ],
+  "status": "needs_draft",
+  "brief": "Everton boss Moyes hoping for transfer window boost - World - Sports"
+ },
+ {
+  "title": "ipswich town vs brentford",
+  "traffic": "200+",
+  "score": 391.2,
+  "published": "2026-12-26T06:40:00-08:00",
+  "news": [
+   {
+    "title": "Confirmed Ipswich Town v Brentford team news: Balcombe makes Premier League debut",
+    "url": "https://www.brentfordfc.com/en/news/confirmed-ipswich-town-v-brentford-team-news-balcombe-premier-league-debut",
+    "source": "Brentford FC"
+   },
+   {
+    "title": "SONE | FULL FOCUS ON BOXING DAY",
+    "url": "https://www.itfc.co.uk/news/2026/december/24/sone-Aluko-pre-match-press-conference-Brentford-Premier-League/",
+    "source": "Ipswich Town FC"
+   },
+   {
+    "title": "Staying in the Premier League is 'hard' - Aluko",
+    "url": "https://www.bbc.com/sport/football/videos/cq0779xnx1gmo",
     "source": "BBC"
-   },
-   {
-    "title": "Daniel Farke reveals fresh injury doubts along with possible good news for Aston Villa clash",
-    "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-    "source": "Leeds United | Official Website"
-   },
-   {
-    "title": "Preview: Aston Villa vs Leeds United - prediction, team news, lineups",
-    "url": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html",
-    "source": "Sports Mole"
    }
   ],
   "status": "needs_draft",
-  "brief": "Aston Villa vs Leeds United: Premier League preview, team news, stats & head-to-head"
+  "brief": "Confirmed Ipswich Town v Brentford team news: Balcombe makes Premier League debut"
  },
  {
-  "title": "عازف",
-  "traffic": "1000+",
-  "score": 1811.9,
-  "published": "2026-12-26T03:40:00-08:00",
-  "news": [
-   {
-    "title": "وفاة محمد صلاح عازف التشيللو بأوركسترا القاهرة السيمفوني.. موعد ومكان الجنازة",
-    "url": "https://www.almasryalyoum.com/news/details/4448806",
-    "source": "المصري اليوم"
-   },
-   {
-    "title": "رئيس الأوبرا ينعى محمد صلاح قائد مجموعة التشيللو بأوركسترا القاهرة السيمفونى",
-    "url": "https://www.youm7.com/story/2026/12/26/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A3%D9%88%D8%A8%D8%B1%D8%A7-%D9%8A%D9%86%D8%B9%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D9%82%D8%A7%D8%A6%D8%AF-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%84%D9%84%D9%88-%D8%A8%D8%A3%D9%88%D8%B1%D9%83%D8%B3%D8%AA%D8%B1%D8%A7-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/7669113",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "المايسترو سعيد كمال يعلن وفاة عازف التشيللو محمد صلاح",
-    "url": "https://www.masrawy.com/arts/zoom/details/2026/12/26/3099485/%D8%A7%D9%84%D9%85%D8%A7%D9%8A%D8%B3%D8%AA%D8%B1%D9%88-%D8%B3%D8%B9%D9%8A%D8%AF-%D9%83%D9%85%D8%A7%D9%84-%D9%8A%D8%B9%D9%84%D9%86-%D9%88%D9%81%D8%A7%D8%A9-%D8%B9%D8%A7%D8%B2%D9%81-%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%84%D9%84%D9%88-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD",
-    "source": "Masrawy"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "وفاة محمد صلاح عازف التشيللو بأوركسترا القاهرة السيمفوني.. موعد ومكان الجنازة"
- },
- {
-  "title": "المريخ",
-  "traffic": "200+",
-  "score": 396.5,
-  "published": "2026-12-26T04:50:00-08:00",
-  "news": [
-   {
-    "title": "كائنات فضائية قديمة مختبئة على المريخ.. اكتشاف يثير العلماء وقد يقلب الموازين",
-    "url": "https://www.alarabiya.net/science/2026/12/26/-%D9%83%D8%A7%D8%A6%D9%86%D8%A7%D8%AA-%D9%81%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9-%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D9%82%D8%AF-%D8%AA%D9%83%D9%88%D9%86-%D9%85%D8%AE%D8%AA%D8%A8%D8%A6%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1",
-    "source": "العربية"
-   },
-   {
-    "title": "دببة الماء.. كائنات مجهرية قد تصمد على المريخ ألف عام",
-    "url": "https://www.okaz.com.sa/variety/na/2281481",
-    "source": "عكاظ"
-   },
-   {
-    "title": "كهوف غامضة على المريخ.. هل تخفي أدلة على وجود حياة قديمة؟ - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-    "url": "https://shabiba.com/article/216965-%D9%83%D9%87%D9%88%D9%81-%D8%BA%D8%A7%D9%85%D8%B6%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE-%D9%87%D9%84-%D8%AA%D8%AE%D9%81%D9%8A-%D8%A3%D8%AF%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D9%88%D8%AC%D9%88%D8%AF-%D8%AD%D9%8A%D8%A7%D8%A9-%D9%82%D8%AF%D9%8A%D9%85%D8%A9",
-    "source": "Shabiba"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "كائنات فضائية قديمة مختبئة على المريخ.. اكتشاف يثير العلماء وقد يقلب الموازين"
- },
- {
-  "title": "استون فيلا",
-  "traffic": "200+",
-  "score": 396.5,
-  "published": "2026-12-26T04:50:00-08:00",
-  "news": [
-   {
-    "title": "الدوري الإنجليزي الممتاز: إعلام ياباني: أستون فيلا مهتم بالياباني ساكاموتو لاعب كوفنتري سيتي",
-    "url": "https://m.dongqiudi.com/ar/article/100105702",
-    "source": "懂球帝"
-   },
-   {
-    "title": "التشكيل الرسمى لمباراة أستون فيلا ضد ليدز يونايتد فى الدورى الإنجليزي",
-    "url": "https://www.youm7.com/story/2026/12/26/%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%89-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A3%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7-%D8%B6%D8%AF-%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%89/7669239",
-    "source": "اليوم السابع"
-   },
-   {
-    "title": "فيلا بارك يحتضن صراع الأعلى هجومًا أستون فيلا وضيفه ليدز الخامس السبت المقبل في الجولة 17",
-    "url": "https://ajel.sa/sports/v631mjdil",
-    "source": "صحيفة عاجل"
-   }
-  ],
-  "status": "needs_draft",
-  "brief": "الدوري الإنجليزي الممتاز: إعلام ياباني: أستون فيلا مهتم بالياباني ساكاموتو لاعب كوفنتري سيتي"
- },
- {
-  "title": "ميدان رمسيس",
+  "title": "تركيا",
   "traffic": "100+",
-  "score": 183.4,
-  "published": "2026-12-26T03:50:00-08:00",
+  "score": 195.6,
+  "published": "2026-12-26T06:40:00-08:00",
   "news": [
    {
-    "title": "غلق كلي لجزء من شارع الجلاء 30 يوما بسبب أعمال توسعة مطلع كوبري 6 أكتوبر",
-    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=26122026&id=dcf81c65-d4ad-4485-9aa3-a24efeb10347",
-    "source": "بوابة الشروق"
+    "title": "من إس-400 إلى إف-35.. أنقرة تختبر توازنها مع موسكو",
+    "url": "https://www.skynewsarabia.com/program/studio_one/1913675-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%AA%D8%AE%D9%84%D9%89-%D8%A5%D8%B3-400-%D9%84%D9%81%D8%AA%D8%AD-%D8%B5%D9%81%D8%AD%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
+    "source": "سكاي نيوز عربية"
    },
    {
-    "title": "لمدة 30 يومًا.. تعرّف على التحويلات المرورية بميدان رمسيس وشارع الجلاء بسبب توسعة مطلع كوبري 6 أكتوبر",
-    "url": "https://www.almasryalyoum.com/news/details/4448786",
-    "source": "المصري اليوم"
+    "title": "إندونيسيا تنفي اعتزامها شراء منظومة الدفاع الجوي \"إس-400\" من تركيا",
+    "url": "https://www.youm7.com/story/2026/12/26/%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7-%D8%AA%D9%86%D9%81%D9%8A-%D8%A7%D8%B9%D8%AA%D8%B2%D8%A7%D9%85%D9%87%D8%A7-%D8%B4%D8%B1%D8%A7%D8%A1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A5%D8%B3-400-%D9%85%D9%86/7669490",
+    "source": "اليوم السابع"
    },
    {
-    "title": "ماذا يحدث في كوبري أكتوبر بمنطقة رمسيس؟.. نائب المحافظ يكشف لمصراوي",
-    "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/26/3099498/%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%AD%D8%AF%D8%AB-%D9%81%D9%8A-%D9%83%D9%88%D8%A8%D8%B1%D9%8A-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D8%A8%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%B1%D9%85%D8%B3%D9%8A%D8%B3-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D9%8A%D9%83%D8%B4%D9%81-%D9%84%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A",
-    "source": "Masrawy"
+    "title": "تركيا تبدأ إجراءات نقل منظومة صواريخ \"إس-400\" إلى إندونيسيا",
+    "url": "https://www.ajnet.me/news/2026/12/25/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%A8%D8%AF%D8%A1-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D9%86%D9%82%D9%84-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D8%B3-400-%D8%A5%D9%84%D9%89",
+    "source": "الجزيرة نت"
    }
   ],
   "status": "needs_draft",
-  "brief": "غلق كلي لجزء من شارع الجلاء 30 يوما بسبب أعمال توسعة مطلع كوبري 6 أكتوبر"
+  "brief": "من إس-400 إلى إف-35.. أنقرة تختبر توازنها مع موسكو"
  }
 ]
