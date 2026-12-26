@@ -34,6 +34,9 @@ def ar_time(dt):
     ampm = "ص" if dt.hour < 12 else "م"
     return f"{h}:{dt.minute:02d} {ampm}"
 
+def stamp(dt):
+    return f"{ar_date(dt)}، {ar_time(dt)}"
+
 def rel(dt, now):
     diff = (now - dt).total_seconds()
     if diff < 3600:
@@ -152,7 +155,7 @@ def header(active=""):
     ticker_html = (f'<div class="ticker"><div class="wrap ticker-inner"><span class="ticker-label">ترند دلوقتي</span>'
                    f'<div class="ticker-track">{ticker}{ticker}</div></div></div>') if ticker else ""
     return f'''<header class="site-head">
-  <div class="topbar"><div class="wrap"><span>{ar_date(now)}</span><span class="topbar-note">محتوى أصلي بمصادر معلنة</span></div></div>
+  <div class="topbar"><div class="wrap"><span data-today data-build="{ar_date(now)}">{ar_date(now)}</span><span class="topbar-note">محتوى أصلي بمصادر معلنة</span></div></div>
   <div class="wrap masthead">
     <a class="brand" href="/"><span class="brand-name">{esc(CFG["name"])}</span><span class="brand-dot"></span></a>
     <p class="tagline">{esc(CFG["tagline"])}</p>
@@ -185,7 +188,7 @@ def card(p, now, size="md"):
     {chip(p)}
     <h3 class="card-title"><a href="/article/{p["slug"]}.html">{esc(p["title"])}</a></h3>
     <p class="card-sum">{esc(p["summary"])}</p>
-    <div class="meta"><span>{rel(p["dt"], now)}</span><span class="dot"></span><span>{p["read"]} دقائق قراءة</span></div>
+    <div class="meta"><span>{stamp(p["dt"])}</span><span class="dot"></span><span>{p["read"]} دقائق قراءة</span></div>
   </div>
 </article>'''
 
@@ -205,7 +208,7 @@ def build_index(posts, now):
       {chip(hero)}
       <h1 class="lead-title"><a href="/article/{hero["slug"]}.html">{esc(hero["title"])}</a></h1>
       <p class="lead-sum">{esc(hero["summary"])}</p>
-      <div class="meta"><span>{esc(hero["author"])}</span><span class="dot"></span><span>{rel(hero["dt"], now)}</span><span class="dot"></span><span>{hero["read"]} دقائق</span></div>
+      <div class="meta"><span>{esc(hero["author"])}</span><span class="dot"></span><span>{stamp(hero["dt"])}</span><span class="dot"></span><span>{hero["read"]} دقائق</span></div>
     </article>
     <div class="hero-side">{"".join(card(p, now, "sm") for p in top)}</div>
   </section>
